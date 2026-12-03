@@ -1,0 +1,3 @@
+[hpc_env] python: <package>/.venv/bin/python3 (3.13.18 numpy 2.4.6 astropy 7.2.1)
+[hpc_run] Wed Nov 25 11:46:11 CST 2026 on n185.cluster: cd B1608+656 && python3 run_faraday_forecast.py --stage cost
+  +session X (10) + 2nd component in 25%           n_par  252  E/N95(16 h) 1.523  no floor 1.485 (x1.029)  offsets A,C,D x[1.064 1.045 1.031]

@@ -1,0 +1,77 @@
+== B1152+199
+  total        [4.1e+10 K, d=1] 0.3409  [4.1e+10 K, d=10] 0.1078  [1.0e+12 K, d=1] 0.0690  [1.0e+12 K, d=10] 0.0218
+  pol          [4.1e+10 K, d=1] 0.1333  [4.1e+10 K, d=10] 0.0422  [1.0e+12 K, d=1] 0.0270  [1.0e+12 K, d=10] 0.0085
+  vlbi max    tangential 0.694, radial 2.128
+== B1608+656  (mu_total = 13.6)
+  total        [4.1e+10 K, d=1] 0.2221  [4.1e+10 K, d=10] 0.0702  [1.0e+12 K, d=1] 0.0450  [1.0e+12 K, d=10] 0.0142
+  total_1p7GHz [4.1e+10 K, d=1] 1.0214  [4.1e+10 K, d=10] 0.3230  [1.0e+12 K, d=1] 0.2068  [1.0e+12 K, d=10] 0.0654
+  pol          [4.1e+10 K, d=1] 0.0194  [4.1e+10 K, d=10] 0.0061  [1.0e+12 K, d=1] 0.0039  [1.0e+12 K, d=10] 0.0012
+  vlbi max    A: 1.550/9.083  B: 3.336/8.784  C: 3.131/9.035  D: 6.474/8.834  (strong/weak axis)
+== B1608+656_SIS  (mu_total = 57.5)
+  total        [4.1e+10 K, d=1] 0.1079  [4.1e+10 K, d=10] 0.0341  [1.0e+12 K, d=1] 0.0218  [1.0e+12 K, d=10] 0.0069
+  total_1p7GHz [4.1e+10 K, d=1] 0.4962  [4.1e+10 K, d=10] 0.1569  [1.0e+12 K, d=1] 0.1005  [1.0e+12 K, d=10] 0.0318
+  pol          [4.1e+10 K, d=1] 0.0094  [4.1e+10 K, d=10] 0.0030  [1.0e+12 K, d=1] 0.0019  [1.0e+12 K, d=10] 0.0006
+  vlbi max    A: 0.507/9.027  B: 0.852/9.005  C: 0.445/9.620  D: 1.187/9.643  (strong/weak axis)
+wrote caches/common/inputs/survey_target_inputs.npz
+  no microlensing                static floor A,B,C,D = [0.0167 0.0167 0.0167 0.0167] deg;  E/N95 at 4/16/64 h = [2.89 1.46 0.75]
+  ordered, sigma = 1 pc          static floor A,B,C,D = [0.0274 0.0274 0.028  0.0308] deg;  E/N95 at 4/16/64 h = [2.91 1.48 0.79]
+  ordered, sigma = 0.1 pc        static floor A,B,C,D = [0.2165 0.2168 0.2241 0.2569] deg;  E/N95 at 4/16/64 h = [3.95 3.05 2.78]
+  tangled thick, sigma = 1 pc    static floor A,B,C,D = [0.1879 0.1846 0.1941 0.2188] deg;  E/N95 at 4/16/64 h = [3.7  2.71 2.4 ]
+  tangled thin, sigma = 1 pc     static floor A,B,C,D = [1.1634 1.1504 1.2048 1.367 ] deg;  E/N95 at 4/16/64 h = [14.59 14.37 14.32]
+  coverage X+Ku+K in A and B, 4.4 yr, 21 usable epochs
+    16 h, no microlensing, tau 0: E/N95 freq 1.46 Bayes 1.22  Zw 3.14
+     ordered_two       E/N95 freq  sigma 0.03: 8.44;  sigma 0.1: 3.05;  sigma 0.3: 1.69;  sigma 1: 1.48
+     ordered_gradient  E/N95 freq  sigma 0.03: 11.22;  sigma 0.1: 3.99;  sigma 0.3: 1.88;  sigma 1: 1.50
+     tangled_thick     E/N95 freq  sigma 0.03: 54.89;  sigma 0.1: 20.32;  sigma 0.3: 7.37;  sigma 1: 2.71
+     tangled_thin      E/N95 freq  sigma 0.03: 116.66;  sigma 0.1: 91.52;  sigma 0.3: 37.38;  sigma 1: 14.37
+    64 h, no microlensing, tau 0: E/N95 freq 0.75 Bayes 0.61  Zw 5.40
+     ordered_two       E/N95 freq  sigma 0.03: 8.34;  sigma 0.1: 2.78;  sigma 0.3: 1.13;  sigma 1: 0.79
+     ordered_gradient  E/N95 freq  sigma 0.03: 11.15;  sigma 0.1: 3.79;  sigma 0.3: 1.40;  sigma 1: 0.83
+     tangled_thick     E/N95 freq  sigma 0.03: 54.88;  sigma 0.1: 20.28;  sigma 0.3: 7.26;  sigma 1: 2.40
+     tangled_thin      E/N95 freq  sigma 0.03: 116.66;  sigma 0.1: 91.52;  sigma 0.3: 37.36;  sigma 1: 14.32
+[conditional] 14 s
+  C2: +0.2030 +/- 0.0401 deg, median 5.2 sigma
+  C2t: +0.2080 +/- 0.1920 deg, median 6.2 sigma
+K_cal = 2.90 (per image A 2.80, B 2.96, C 2.86, D 2.94); sigma_base = 0.0167 deg
+  B1608+656    4 h/band/epoch, no microlensing: proxy E/N95 2.86, full 2.89
+  B1608+656   16 h/band/epoch, no microlensing: proxy E/N95 1.44, full 1.46
+  B1608+656   64 h/band/epoch, no microlensing: proxy E/N95 0.74, full 0.75
+  CLASS B1608+656    E/N95 now   2.62 -> after   2.62;  Z_id(faint) now   0.75 -> after   0.75   [ordered 1 pc, micro 0.022 deg]
+      after, none              : E/N95 2.61, Z_id(faint) 0.75
+      after, ordered 0.1 pc    : E/N95 3.54, Z_id(faint) 0.55
+      after, tangled 0.2, 1 pc : E/N95 3.33, Z_id(faint) 0.59
+  JVAS B1422+231     E/N95 now   4.31 -> after   2.17;  Z_id(faint) now   0.45 -> after   0.90   [ordered 1 pc, micro 0.030 deg]
+      after, none              : E/N95 2.15, Z_id(faint) 0.91
+      after, ordered 0.1 pc    : E/N95 3.86, Z_id(faint) 0.51
+      after, tangled 0.2, 1 pc : E/N95 3.54, Z_id(faint) 0.55
+  MG J0414+0534      E/N95 now     -- -> after   0.87;  Z_id(faint) now     -- -> after   2.24   [ordered 1 pc, micro 0.020 deg]
+      after, none              : E/N95 0.85, Z_id(faint) 2.32
+      after, ordered 0.1 pc    : E/N95 2.30, Z_id(faint) 0.85
+      after, tangled 0.2, 1 pc : E/N95 2.03, Z_id(faint) 0.97
+  CLASS B1933+503    E/N95 now     -- -> after   3.44;  Z_id(faint) now     -- -> after   0.57   [ordered 1 pc, micro 0.022 deg]
+      after, none              : E/N95 3.43, Z_id(faint) 0.57
+      after, ordered 0.1 pc    : E/N95 4.30, Z_id(faint) 0.46
+      after, tangled 0.2, 1 pc : E/N95 4.11, Z_id(faint) 0.48
+  CLASS B0712+472    E/N95 now     -- -> after  14.00;  Z_id(faint) now     -- -> after   0.14   [ordered 1 pc, micro 0.029 deg]
+      after, none              : E/N95 14.00, Z_id(faint) 0.14
+      after, ordered 0.1 pc    : E/N95 14.34, Z_id(faint) 0.14
+      after, tangled 0.2, 1 pc : E/N95 14.26, Z_id(faint) 0.14
+  CLASS B2045+265    E/N95 now     -- -> after  82.81;  Z_id(faint) now     -- -> after   0.02   [ordered 1 pc, micro 0.015 deg]
+      after, none              : E/N95 82.81, Z_id(faint) 0.02
+      after, ordered 0.1 pc    : E/N95 82.83, Z_id(faint) 0.02
+      after, tangled 0.2, 1 pc : E/N95 82.82, Z_id(faint) 0.02
+  B1608 baseline (rho 0.05 deg/d)           : E/N95 none 2.61, ordered 1 pc 2.62, ordered 0.1 pc 3.54, tangled 0.2 3.33; Z_id(D) 0.75
+  B1608 drift rate measured 0.01 deg/d      : E/N95 none 2.61, ordered 1 pc 2.62, ordered 0.1 pc 3.54, tangled 0.2 3.33; Z_id(D) 0.75
+  B1608 drift rate measured 0.1 deg/d       : E/N95 none 2.63, ordered 1 pc 2.64, ordered 0.1 pc 3.56, tangled 0.2 3.35; Z_id(D) 0.74
+  B1608 p_D half of A-C                     : E/N95 none 5.18, ordered 1 pc 5.18, ordered 0.1 pc 5.70, tangled 0.2 5.58; Z_id(D) 0.38
+  B1608 p_D twice A-C                       : E/N95 none 1.35, ordered 1 pc 1.38, ordered 0.1 pc 2.75, tangled 0.2 2.47; Z_id(D) 1.42
+  B1608 p (all) 0.5 per cent at 10-22 GHz   : E/N95 none 8.48, ordered 1 pc 8.48, ordered 0.1 pc 8.82, tangled 0.2 8.74; Z_id(D) 0.23
+BLOCK S: single target
+   no microlensing                  lambda_c(16 h) 13.28  eff=0.5 at E/N 1.08  E/N95 (conditional) 1.46
+   ordered, 1 pc                    lambda_c(16 h) 13.17  eff=0.5 at E/N 1.18  E/N95 (conditional) 1.48
+   ordered, 0.1 pc                  lambda_c(16 h) 13.51  eff=0.5 at E/N 4.62  E/N95 (conditional) 3.05
+   tangled thick, 1 pc              lambda_c(16 h) 13.45  eff=0.5 at E/N 4.04  E/N95 (conditional) 2.71
+   tangled thin, 1 pc               lambda_c(16 h) 13.51  eff=0.5 at E/N 23.34  E/N95 (conditional) 14.37
+   ordered, 1 pc, tau = 0.25 deg    lambda_c(16 h) 13.34  eff=0.5 at E/N 1.70  E/N95 (conditional) 1.60
+   ordered, 1 pc, tau = 0.7 deg     lambda_c(16 h) 13.48  eff=0.5 at E/N 3.36  E/N95 (conditional) 2.22
+post_table done

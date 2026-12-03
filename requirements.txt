@@ -1,0 +1,11 @@
+# gravlensax -- Python dependencies (one file for the whole package).
+# Tested combination (Python 3.13; numpy 2.4 needs Python >= 3.11):
+#   python3 -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt
+# or with conda:  conda env create -f environment.yml
+numpy==2.4.6
+scipy==1.18.0
+astropy==7.2.1
+matplotlib==3.11.0
+pandas==3.0.3
+numba==0.65.1
+emcee==3.1.6

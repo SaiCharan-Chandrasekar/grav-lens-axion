@@ -1,0 +1,441 @@
+{
+ "system": "CLASS B1152+199",
+ "fit": "Q,U",
+ "amplitudes": {
+  "N4": {
+   "deg": 8.190130151840645,
+   "role": "per epoch, independent",
+   "source": "faraday_joint.joint_posterior_c('flat (rev. 3 grid)', 'diff', 41)['inflation_median_deg']",
+   "range_over_priors_deg": [
+    3.4506848984075646,
+    8.190130151840645
+   ],
+   "by_prior_deg": {
+    "flat (rev. 3 grid)": 8.190130151840645,
+    "flat, grid x0.5": 7.580258056492254,
+    "flat, grid x2": 8.0,
+    "log-uniform": 3.4506848984075646,
+    "half-normal (quoted scale)": 4.708333277753019,
+    "half-Cauchy (quoted scale)": 4.839256374113329,
+    "half-normal (3x quoted)": 7.170662609159386
+   }
+  },
+  "A1": {
+   "deg": 0.684569092692953,
+   "high_deg": 3.0406678503298545,
+   "role": "per epoch, OU-correlated",
+   "source": "rough source: OU, sigma_inf 1.0915 deg, tau_c 120 d source frame (b1152_data); whisker: smooth source SE 6.0 deg, 50.1 d (unified_nuisances.SOURCE_HIGH); delay 35.9/h d, z_s 1.019",
+   "epoch_spacing_obs_days": 20.0
+  },
+  "C2": {
+   "deg": 0.04560105442381791,
+   "upper_deg": 32.72316891399563,
+   "central_lower_deg": 0.11169931507123942,
+   "central_upper_deg": 29.561683205493264,
+   "role": "static",
+   "source": "cache/stokes_table_double.json, ../cache/size_bounds.json",
+   "lower_at": {
+    "family": "ordered_two",
+    "sigma_pc": 0.34093446673808686,
+    "f_star": 0.1,
+    "M_msun": 0.1
+   },
+   "upper_at": {
+    "family": "ordered_gradient_1",
+    "sigma_pc": 0.008536570305021866,
+    "f_star": 0.3,
+    "M_msun": 0.3
+   }
+  },
+  "C1": {
+   "deg": 1.2,
+   "role": "line fit only, in no total",
+   "source": "b1152_data (closure test)"
+  },
+  "A2": {
+   "deg": 0.0,
+   "role": "not a term of a same-epoch contrast",
+   "source": "unified_nuisances (M2/U9)"
+  },
+  "C3": {
+   "deg": 0.08,
+   "source": "b1152_data.NUISANCE_AMPLITUDES",
+   "role": "per epoch, independent"
+  },
+  "N2": {
+   "deg": 0.02,
+   "source": "b1152_data.NUISANCE_AMPLITUDES",
+   "role": "per epoch, independent"
+  },
+  "N3": {
+   "deg": 0.01,
+   "source": "b1152_data.NUISANCE_AMPLITUDES",
+   "role": "per epoch, independent"
+  },
+  "A3": {
+   "deg": 0.0,
+   "source": "b1152_data.NUISANCE_AMPLITUDES",
+   "role": "static"
+  },
+  "A4": {
+   "deg": 1e-07,
+   "source": "b1152_data.NUISANCE_AMPLITUDES",
+   "role": "static"
+  },
+  "N1": {
+   "deg": 0.0,
+   "source": "b1152_data.NUISANCE_AMPLITUDES",
+   "role": "static"
+  }
+ },
+ "A1_mean_deg": {
+  "1": 0.684569092692953,
+  "5": 0.4357637725045998,
+  "100": 0.04484840600114664
+ },
+ "totals_deg": {
+  "c2_lower": {
+   "1": 8.219236351567236,
+   "5": 3.6890372595583614,
+   "100": 0.8215486319910162
+  },
+  "c2_upper": {
+   "1": 33.73958432643546,
+   "5": 32.93042210813787,
+   "100": 32.73344843539177
+  }
+ },
+ "rows_one_epoch": [
+  {
+   "term": "N1",
+   "family": "N",
+   "name": "Faraday rotation, lambda^2",
+   "stochastic": false,
+   "amplitude_deg": 0.0,
+   "effective_deg": 0.0,
+   "in_quanta": 0.0,
+   "averages_down": false,
+   "in_total": true
+  },
+  {
+   "term": "N2",
+   "family": "N",
+   "name": "non-RM plasma dispersion",
+   "stochastic": true,
+   "amplitude_deg": 0.02,
+   "effective_deg": 0.02,
+   "in_quanta": 0.09566917511081696,
+   "averages_down": true,
+   "in_total": true
+  },
+  {
+   "term": "N3",
+   "family": "N",
+   "name": "Serkowski dust birefringence",
+   "stochastic": true,
+   "amplitude_deg": 0.01,
+   "effective_deg": 0.01,
+   "in_quanta": 0.04783458755540848,
+   "averages_down": true,
+   "in_total": true
+  },
+  {
+   "term": "N4",
+   "family": "N",
+   "name": "unmodelled part of the time-variable Faraday screen",
+   "stochastic": true,
+   "amplitude_deg": 8.190130151840645,
+   "effective_deg": 8.190130151840645,
+   "in_quanta": 39.17714978384122,
+   "averages_down": true,
+   "in_total": true
+  },
+  {
+   "term": "A3",
+   "family": "A",
+   "name": "absolute polarization-angle calibration",
+   "stochastic": false,
+   "amplitude_deg": 0.0,
+   "effective_deg": 0.0,
+   "in_quanta": 0.0,
+   "averages_down": false,
+   "in_total": true
+  },
+  {
+   "term": "A4",
+   "family": "A",
+   "name": "gravitational (Skrotskii) rotation",
+   "stochastic": false,
+   "amplitude_deg": 1e-07,
+   "effective_deg": 1e-07,
+   "in_quanta": 4.783458755540848e-07,
+   "averages_down": false,
+   "in_total": true
+  },
+  {
+   "term": "A1",
+   "family": "A",
+   "name": "intrinsic source PA variability over the delay",
+   "stochastic": true,
+   "amplitude_deg": 0.6846,
+   "effective_deg": 0.684569092692953,
+   "in_quanta": 3.2746080202147603,
+   "averages_down": true,
+   "in_total": true
+  },
+  {
+   "term": "C3",
+   "family": "C",
+   "name": "bandwidth and beam depolarization",
+   "stochastic": true,
+   "amplitude_deg": 0.08,
+   "effective_deg": 0.08,
+   "in_quanta": 0.38267670044326785,
+   "averages_down": true,
+   "in_total": true
+  },
+  {
+   "term": "C1",
+   "family": "C",
+   "name": "Faraday complexity / multiple screens",
+   "stochastic": false,
+   "amplitude_deg": 1.2,
+   "effective_deg": 1.2,
+   "in_quanta": 5.740150506649017,
+   "averages_down": false,
+   "in_total": false
+  },
+  {
+   "term": "C2",
+   "family": "C",
+   "name": "microlensing of unresolved polarized structure",
+   "stochastic": false,
+   "amplitude_deg": 0.04560105442381791,
+   "effective_deg": 0.04560105442381791,
+   "in_quanta": 0.21813076304550652,
+   "averages_down": false,
+   "in_total": true
+  }
+ ],
+ "formula": "total(N) = sqrt((N4^2 + C3^2 + N2^2 + N3^2)/N + A1_mean(N)^2 + C2^2 + A4^2); C1 excluded",
+ "verification": {
+  "c2_lower": {
+   "1": {
+    "budget_unified": 8.219236351567236,
+    "per_term": 8.219236351567236,
+    "monte_carlo": 8.222044776614602,
+    "monte_carlo_err": 0.028962170684531132
+   },
+   "5": {
+    "budget_unified": 3.6890372595583614,
+    "per_term": 3.689037259558362,
+    "monte_carlo": 3.6969473148604286,
+    "monte_carlo_err": 0.013077111375859768
+   },
+   "100": {
+    "budget_unified": 0.8215486319910162,
+    "per_term": 0.8215486319910164,
+    "monte_carlo": 0.8199645508004034,
+    "monte_carlo_err": 0.0029014700161229773
+   }
+  },
+  "c2_upper": {
+   "1": {
+    "budget_unified": 33.73958432643546,
+    "per_term": 33.73958432643546,
+    "monte_carlo": 33.755115611154054,
+    "monte_carlo_err": 0.040474765124565534
+   },
+   "5": {
+    "budget_unified": 32.93042210813787,
+    "per_term": 32.93042210813787,
+    "monte_carlo": 32.90950413160616,
+    "monte_carlo_err": 0.018440134692191447
+   },
+   "100": {
+    "budget_unified": 32.73344843539177,
+    "per_term": 32.733448435391765,
+    "monte_carlo": 32.72907669751589,
+    "monte_carlo_err": 0.0040938489987464455
+   }
+  }
+ },
+ "expected_values": {
+  "N4 8.2, C2 0.05": {
+   "computed": [
+    8.229096842465184,
+    3.693476690792491,
+    0.822788174149856
+   ],
+   "expected": [
+    8.23,
+    3.7,
+    0.82
+   ],
+   "max_abs_diff": 0.006523309207508987
+  },
+  "N4 8.07, C2 0.05": {
+   "computed": [
+    8.099563867435732,
+    3.6357599020600153,
+    0.8098329330922853
+   ],
+   "expected": [
+    8.1,
+    3.64,
+    0.81
+   ],
+   "max_abs_diff": 0.0042400979399848104
+  },
+  "N4 8.2, C2 32.7": {
+   "computed": [
+    33.719512672081585,
+    32.90789069608424,
+    32.71031152984516
+   ],
+   "expected": [
+    33.7,
+    32.9,
+    32.7
+   ],
+   "max_abs_diff": 0.01951267208158214
+  }
+ },
+ "panel_a": {
+  "rungs": [
+   "N1",
+   "N2",
+   "N3",
+   "N4",
+   "A3",
+   "A4",
+   "A1",
+   "C3",
+   "C1",
+   "C2"
+  ],
+  "line_minus_injected_deg": {
+   "N1": -0.025970451328536703,
+   "N2": -0.025987816112579387,
+   "N3": -0.025996486294577514,
+   "N4": -0.029922320217597664,
+   "A3": -0.029922320217597664,
+   "A4": -0.02992231879383367,
+   "A1": -0.02990134032961861,
+   "C3": -0.028747623250924892,
+   "C1": 4.26129340825629,
+   "C2": 4.415695435313833
+  },
+  "qu_minus_injected_deg": {
+   "N1": -0.025950228224065675,
+   "N2": -0.025967513585446134,
+   "N3": -0.02597614423962502,
+   "N4": -0.029866021643489282,
+   "A3": -0.029866021643489282,
+   "A4": -0.02986601742287276,
+   "A1": -0.02984549814582066,
+   "C3": -0.028696509127630054,
+   "C1": -0.03232711509088232,
+   "C2": -0.03152086740775245
+  },
+  "line_offset_at_C1_deg": 4.26129340825629,
+  "line_offset_at_last_rung_deg": 4.415695435313833,
+  "last_rung": "C2",
+  "max_abs_qu_offset_deg": 0.03232711509088232,
+  "source": "cache/run_b1152_plot_cache.pkl (run_b1152.py, section 3), A2 rung dropped"
+ },
+ "superseded_totals_deg": {
+  "revision 3 / v1.2 (C1 1.20 static, A2 0.062, C2 0.117, N4 8.07, A1/sqrt(N))": {
+   "1": 8.188895539692762,
+   "5": 3.8187888697858123,
+   "100": 1.456148609036866
+  },
+  "revision 3 (C2 0.091 instead of 0.117)": {
+   "1": 8.188565329775418,
+   "5": 3.818080726228821,
+   "100": 1.454290470160621
+  },
+  "code before Dec 2026 (A2 0, C2 0.046; still C1 static, N4 8.07, A1/sqrt(N))": {
+   "1": 8.1879541498472,
+   "5": 3.816769764080616,
+   "100": 1.4508451921552485
+  }
+ },
+ "old_to_new": [
+  {
+   "quantity": "N4 [deg]",
+   "old": "8.07 (mean of revision-3 per-epoch inflations, hard-coded)",
+   "new": "8.19 (flat-prior fit, computed)"
+  },
+  {
+   "quantity": "A2 [deg]",
+   "old": "0.062 static (revision 3); rung in panel (a), row in panel (b)",
+   "new": "0, not a term; rung and row removed"
+  },
+  {
+   "quantity": "C1 [deg]",
+   "old": "1.20 counted as a static floor",
+   "new": "1.20 shown open (line fit only), in no total"
+  },
+  {
+   "quantity": "C2 lower end [deg]",
+   "old": "0.091 (rev. 3) / 0.117 (v1.2) / 0.046 hard-coded",
+   "new": "0.046 from the Stokes-map table"
+  },
+  {
+   "quantity": "C2 upper end [deg]",
+   "old": "32.7 hard-coded",
+   "new": "32.72 from the Stokes-map table"
+  },
+  {
+   "quantity": "A1 epoch mean, N = 5 [deg]",
+   "old": "0.685/sqrt(5) = 0.306",
+   "new": "0.436 (OU covariance, 20-d spacing)"
+  },
+  {
+   "quantity": "A1 epoch mean, N = 100 [deg]",
+   "old": "0.0685",
+   "new": "0.045"
+  },
+  {
+   "quantity": "total, N = 1, C2 lower end [deg]",
+   "old": "8.19 (text) / 8.19 (code before)",
+   "new": "8.22"
+  },
+  {
+   "quantity": "total, N = 5, C2 lower end [deg]",
+   "old": "3.82 (text) / 3.82 (code before)",
+   "new": "3.69"
+  },
+  {
+   "quantity": "total, N = 100, C2 lower end [deg]",
+   "old": "1.46 (text) / 1.45 (code before)",
+   "new": "0.82"
+  },
+  {
+   "quantity": "total, N = 1, C2 upper end [deg]",
+   "old": "-",
+   "new": "33.74"
+  },
+  {
+   "quantity": "total, N = 5, C2 upper end [deg]",
+   "old": "-",
+   "new": "32.93"
+  },
+  {
+   "quantity": "total, N = 100, C2 upper end [deg]",
+   "old": "-",
+   "new": "32.73"
+  },
+  {
+   "quantity": "panel (a): line fit above injected, last rung [deg]",
+   "old": "+4.4 (text)",
+   "new": "+4.42"
+  },
+  {
+   "quantity": "panel (a): line fit above injected, C1 rung [deg]",
+   "old": "4.26 (Sec. II C)",
+   "new": "+4.26"
+  }
+ ]
+}

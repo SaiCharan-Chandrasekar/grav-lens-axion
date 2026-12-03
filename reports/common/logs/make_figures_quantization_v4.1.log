@@ -1,0 +1,18 @@
+figure 14: quad image coordinates [theta_E] and f1 (code | hull formula)
+   cross (+1.0500, +0.0000), (+0.0000, +0.9500), (-1.0500, +0.0000), (-0.0000, -0.9500)   f1 = 0.58755 | 0.58755
+   fold  (+1.1000, +0.0000), (-0.2588, +0.9659), (-0.7660, +0.6428), (-0.2200, -0.8210)   f1 = 0.60325 | 0.60325
+   cusp  (+0.2588, +0.9659), (-0.0915, +1.0460), (-0.4226, +0.9063), (-0.0000, -0.7000)   f1 = 0.80341 | 0.80341
+figure 15: slope of log10(1 - AUC) vs log10(sigma/sigma_a), lowest decade with 1 - AUC > 1e-4
+   configuration   n_img expected   slope   fit range sigma/sigma_a
+   cross               4        2   1.943   0.0079-0.0794 (6 points)
+   fold                4        2   2.032   0.0050-0.0501 (6 points)
+   cusp                4        2   1.883   0.0050-0.0501 (6 points)
+   ring4+center        5        3   2.580   0.0316-0.3162 (6 points)
+   ring6               6        4   2.787   0.0501-0.5012 (6 points)
+   ring8               8        6   2.700   0.1259-1.2589 (6 points)
+figure 16: N_t at which AUC first reaches 0.9 (log-linear interpolation; first grid point)
+   q/sigma =  8.35:  N_t =   3.05  (first grid point 5)
+   q/sigma =  4.00:  N_t =   7.52  (first grid point 8)
+   q/sigma =  3.00:  N_t =  12.24  (first grid point 20)
+   q/sigma =  2.00:  N_t =  25.72  (first grid point 30)
+figures redrawn: [13, 14, 15, 16, 17]

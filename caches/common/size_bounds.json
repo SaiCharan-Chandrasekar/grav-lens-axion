@@ -1,0 +1,336 @@
+{
+ "B1152+199": {
+  "lens": "B1152+199",
+  "image": "A",
+  "mu": 3.07,
+  "convention": "per-axis Gaussian width sigma (pc)",
+  "total": [
+   {
+    "T_b": 41000000000.0,
+    "doppler": 1.0,
+    "flux_mJy": 33.95,
+    "nu_GHz": 8.4,
+    "source": "VLBI core of image A (Zhang et al. 2022, Table 3)",
+    "sigma_min_pc": 0.34093446673808686
+   },
+   {
+    "T_b": 41000000000.0,
+    "doppler": 10.0,
+    "flux_mJy": 33.95,
+    "nu_GHz": 8.4,
+    "source": "VLBI core of image A (Zhang et al. 2022, Table 3)",
+    "sigma_min_pc": 0.10781294477472712
+   },
+   {
+    "T_b": 1000000000000.0,
+    "doppler": 1.0,
+    "flux_mJy": 33.95,
+    "nu_GHz": 8.4,
+    "source": "VLBI core of image A (Zhang et al. 2022, Table 3)",
+    "sigma_min_pc": 0.06903396797960645
+   },
+   {
+    "T_b": 1000000000000.0,
+    "doppler": 10.0,
+    "flux_mJy": 33.95,
+    "nu_GHz": 8.4,
+    "source": "VLBI core of image A (Zhang et al. 2022, Table 3)",
+    "sigma_min_pc": 0.02183045747346887
+   }
+  ],
+  "pol": [
+   {
+    "T_b": 41000000000.0,
+    "doppler": 1.0,
+    "flux_mJy": 1.241,
+    "nu_GHz": 4.107,
+    "sigma_min_pc": 0.133318829816183
+   },
+   {
+    "T_b": 41000000000.0,
+    "doppler": 10.0,
+    "flux_mJy": 1.241,
+    "nu_GHz": 4.107,
+    "sigma_min_pc": 0.04215911572075055
+   },
+   {
+    "T_b": 1000000000000.0,
+    "doppler": 1.0,
+    "flux_mJy": 1.241,
+    "nu_GHz": 4.107,
+    "sigma_min_pc": 0.026995005570027413
+   },
+   {
+    "T_b": 1000000000000.0,
+    "doppler": 10.0,
+    "flux_mJy": 1.241,
+    "nu_GHz": 4.107,
+    "sigma_min_pc": 0.008536570305021866
+   }
+  ],
+  "vlbi": {
+   "nu_GHz": 8.4,
+   "beam_mas": [
+    2.1,
+    0.7
+   ],
+   "criterion": "deconvolved FWHM < beam/2 (core size not reported)",
+   "sigma_max_tangential_pc": 0.6937652565730282,
+   "sigma_max_radial_pc": 2.1281142839663447
+  }
+ },
+ "B1608+656": {
+  "lens": "B1608+656",
+  "macro_model": "two-deflector",
+  "mu_total": 13.565034574015389,
+  "convention": "per-axis Gaussian width sigma (pc)",
+  "total": [
+   {
+    "T_b": 41000000000.0,
+    "doppler": 1.0,
+    "flux_mJy": 49.7,
+    "nu_GHz": 8.46,
+    "source": "sum of the four images (Fassnacht et al. 2002)",
+    "sigma_min_pc": 0.22205773086329186
+   },
+   {
+    "T_b": 41000000000.0,
+    "doppler": 10.0,
+    "flux_mJy": 49.7,
+    "nu_GHz": 8.46,
+    "source": "sum of the four images (Fassnacht et al. 2002)",
+    "sigma_min_pc": 0.07022082015766704
+   },
+   {
+    "T_b": 1000000000000.0,
+    "doppler": 1.0,
+    "flux_mJy": 49.7,
+    "nu_GHz": 8.46,
+    "source": "sum of the four images (Fassnacht et al. 2002)",
+    "sigma_min_pc": 0.04496326355239709
+   },
+   {
+    "T_b": 1000000000000.0,
+    "doppler": 10.0,
+    "flux_mJy": 49.7,
+    "nu_GHz": 8.46,
+    "source": "sum of the four images (Fassnacht et al. 2002)",
+    "sigma_min_pc": 0.014218632386000846
+   }
+  ],
+  "total_1p7GHz": [
+   {
+    "T_b": 41000000000.0,
+    "doppler": 1.0,
+    "flux_mJy": 40.0,
+    "nu_GHz": 1.65,
+    "sigma_min_pc": 1.021419436402401
+   },
+   {
+    "T_b": 41000000000.0,
+    "doppler": 10.0,
+    "flux_mJy": 40.0,
+    "nu_GHz": 1.65,
+    "sigma_min_pc": 0.32300118653970894
+   },
+   {
+    "T_b": 1000000000000.0,
+    "doppler": 1.0,
+    "flux_mJy": 40.0,
+    "nu_GHz": 1.65,
+    "sigma_min_pc": 0.20682167262519788
+   },
+   {
+    "T_b": 1000000000000.0,
+    "doppler": 10.0,
+    "flux_mJy": 40.0,
+    "nu_GHz": 1.65,
+    "sigma_min_pc": 0.06540275549813214
+   }
+  ],
+  "pol": [
+   {
+    "T_b": 41000000000.0,
+    "doppler": 1.0,
+    "flux_mJy": 0.37772,
+    "nu_GHz": 8.46,
+    "sigma_min_pc": 0.019358544169300843
+   },
+   {
+    "T_b": 41000000000.0,
+    "doppler": 10.0,
+    "flux_mJy": 0.37772,
+    "nu_GHz": 8.46,
+    "sigma_min_pc": 0.006121709175996289
+   },
+   {
+    "T_b": 1000000000000.0,
+    "doppler": 1.0,
+    "flux_mJy": 0.37772,
+    "nu_GHz": 8.46,
+    "sigma_min_pc": 0.0039198064399336915
+   },
+   {
+    "T_b": 1000000000000.0,
+    "doppler": 10.0,
+    "flux_mJy": 0.37772,
+    "nu_GHz": 8.46,
+    "sigma_min_pc": 0.001239551633718646
+   }
+  ],
+  "vlbi": {
+   "nu_GHz": 1.65,
+   "beam_mas": [
+    5.3,
+    4.8
+   ],
+   "criterion": "deconvolved FWHM < beam/2; images B, C, D reported unresolved, A possibly extended (Spingola & Barnacka 2020)",
+   "per_image": {
+    "A": {
+     "sigma_max_strong_axis_pc": 1.549602707549154,
+     "sigma_max_weak_axis_pc": 9.082736232060343
+    },
+    "B": {
+     "sigma_max_strong_axis_pc": 3.3364897683016776,
+     "sigma_max_weak_axis_pc": 8.784460519223977
+    },
+    "C": {
+     "sigma_max_strong_axis_pc": 3.1307610521332636,
+     "sigma_max_weak_axis_pc": 9.034696590560374
+    },
+    "D": {
+     "sigma_max_strong_axis_pc": 6.473945802255876,
+     "sigma_max_weak_axis_pc": 8.833577897114907
+    }
+   }
+  },
+  "SB20_note": "0.08 pc = 9 microarcsec centroid precision (localisation), not a size"
+ },
+ "B1608+656_SIS": {
+  "lens": "B1608+656",
+  "macro_model": "SIS+shear (v1.2)",
+  "mu_total": 57.484976604828475,
+  "convention": "per-axis Gaussian width sigma (pc)",
+  "total": [
+   {
+    "T_b": 41000000000.0,
+    "doppler": 1.0,
+    "flux_mJy": 49.7,
+    "nu_GHz": 8.46,
+    "source": "sum of the four images (Fassnacht et al. 2002)",
+    "sigma_min_pc": 0.10786962541510339
+   },
+   {
+    "T_b": 41000000000.0,
+    "doppler": 10.0,
+    "flux_mJy": 49.7,
+    "nu_GHz": 8.46,
+    "source": "sum of the four images (Fassnacht et al. 2002)",
+    "sigma_min_pc": 0.034111370666091274
+   },
+   {
+    "T_b": 1000000000000.0,
+    "doppler": 1.0,
+    "flux_mJy": 49.7,
+    "nu_GHz": 8.46,
+    "source": "sum of the four images (Fassnacht et al. 2002)",
+    "sigma_min_pc": 0.021841934428410495
+   },
+   {
+    "T_b": 1000000000000.0,
+    "doppler": 10.0,
+    "flux_mJy": 49.7,
+    "nu_GHz": 8.46,
+    "source": "sum of the four images (Fassnacht et al. 2002)",
+    "sigma_min_pc": 0.00690702612978251
+   }
+  ],
+  "total_1p7GHz": [
+   {
+    "T_b": 41000000000.0,
+    "doppler": 1.0,
+    "flux_mJy": 40.0,
+    "nu_GHz": 1.65,
+    "sigma_min_pc": 0.49617787035869765
+   },
+   {
+    "T_b": 41000000000.0,
+    "doppler": 10.0,
+    "flux_mJy": 40.0,
+    "nu_GHz": 1.65,
+    "sigma_min_pc": 0.15690521949052316
+   },
+   {
+    "T_b": 1000000000000.0,
+    "doppler": 1.0,
+    "flux_mJy": 40.0,
+    "nu_GHz": 1.65,
+    "sigma_min_pc": 0.10046836138994901
+   },
+   {
+    "T_b": 1000000000000.0,
+    "doppler": 10.0,
+    "flux_mJy": 40.0,
+    "nu_GHz": 1.65,
+    "sigma_min_pc": 0.03177088547771591
+   }
+  ],
+  "pol": [
+   {
+    "T_b": 41000000000.0,
+    "doppler": 1.0,
+    "flux_mJy": 0.37772,
+    "nu_GHz": 8.46,
+    "sigma_min_pc": 0.009403855925240448
+   },
+   {
+    "T_b": 41000000000.0,
+    "doppler": 10.0,
+    "flux_mJy": 0.37772,
+    "nu_GHz": 8.46,
+    "sigma_min_pc": 0.002973760351182991
+   },
+   {
+    "T_b": 1000000000000.0,
+    "doppler": 1.0,
+    "flux_mJy": 0.37772,
+    "nu_GHz": 8.46,
+    "sigma_min_pc": 0.0019041356980976634
+   },
+   {
+    "T_b": 1000000000000.0,
+    "doppler": 10.0,
+    "flux_mJy": 0.37772,
+    "nu_GHz": 8.46,
+    "sigma_min_pc": 0.0006021405780023361
+   }
+  ],
+  "vlbi": {
+   "nu_GHz": 1.65,
+   "beam_mas": [
+    5.3,
+    4.8
+   ],
+   "criterion": "deconvolved FWHM < beam/2; images B, C, D reported unresolved, A possibly extended (Spingola & Barnacka 2020)",
+   "per_image": {
+    "A": {
+     "sigma_max_strong_axis_pc": 0.5070055481466088,
+     "sigma_max_weak_axis_pc": 9.027434132297884
+    },
+    "B": {
+     "sigma_max_strong_axis_pc": 0.8523292403977353,
+     "sigma_max_weak_axis_pc": 9.004562314104835
+    },
+    "C": {
+     "sigma_max_strong_axis_pc": 0.4452449937202517,
+     "sigma_max_weak_axis_pc": 9.6202707306467
+    },
+    "D": {
+     "sigma_max_strong_axis_pc": 1.1871688178390147,
+     "sigma_max_weak_axis_pc": 9.642557296078472
+    }
+   }
+  },
+  "SB20_note": "0.08 pc = 9 microarcsec centroid precision (localisation), not a size"
+ }
+}

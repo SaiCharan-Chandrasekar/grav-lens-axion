@@ -1,0 +1,153 @@
+{
+ "version": "v2.3",
+ "system": "CLASS B1608+656",
+ "quantum_deg": 0.20905375191991882,
+ "pattern": "0001",
+ "pattern_crofton_share": 0.2621468992073363,
+ "setup": {
+  "t_per_band_epoch_h": 16.0,
+  "hours_on_source": 1008.0,
+  "n_epoch": 21,
+  "coverage": "X+Ku+K in A and B",
+  "years": 4.4,
+  "fisher_calibration": 1.1,
+  "f_star": 0.2,
+  "mass_msun": 0.3,
+  "v_kms": 600.0,
+  "sigma_pc": 1.0
+ },
+ "inputs": {
+  "sigma_base_smooth_deg_paired_mc": 0.016696215563389,
+  "sigma_base_rough_deg_analytic": 0.027848706095341614,
+  "static_offsets_ordered_1pc_deg": [
+   0.021741224398272925,
+   0.021767816644111513,
+   0.022515062186136713,
+   0.025823404098110216
+  ],
+  "static_offsets_tangled_thin_1pc_deg": [
+   1.1633234220827655,
+   1.1502507839833755,
+   1.2046379072033047,
+   1.366898453145064
+  ],
+  "C3_1h_diag_deg2": [
+   0.044914569055909084,
+   0.06937885191204297,
+   0.34500924820294737
+  ],
+  "sigma_pattern_base_no_floor_deg": 0.1539474763295197,
+  "sigma_pattern_adopted_no_floor_deg": 0.15843547402170918
+ },
+ "bars": [
+  {
+   "term": "statistical",
+   "family": null,
+   "deg": 0.1539474709609313,
+   "whisker_deg": null,
+   "assumed": false,
+   "note": "includes N1 (per-epoch RM) and C3 (depolarization) in the model",
+   "A_E95": 1.443346700608417,
+   "A_E95_whisker": null
+  },
+  {
+   "term": "N4",
+   "family": "N",
+   "deg": 0.06299407883487121,
+   "whisker_deg": 0.17638342073763938,
+   "assumed": true,
+   "note": "unmodelled within-epoch width, tau_F / sqrt(N_ep) per image; tau_F = 0.25 deg, whisker 0.7 deg",
+   "A_E95": 0.5906059727817944,
+   "A_E95_whisker": 1.653696723789024
+  },
+  {
+   "term": "N4 treatment cost",
+   "family": "N",
+   "deg": 0.037442942729647474,
+   "whisker_deg": null,
+   "assumed": false,
+   "note": "adopted Faraday treatment (session screen 10 rad m^-2 + second component in 25% of image-epochs) against the baseline per-epoch RM fit, in quadrature; not in Table S4",
+   "A_E95": 0.3510492735773596,
+   "A_E95_whisker": null
+  },
+  {
+   "term": "A2",
+   "family": "A",
+   "deg": 0.019279129099941315,
+   "whisker_deg": 0.0321569159214565,
+   "assumed": false,
+   "note": "sigma_base: smooth benchmark, paired Monte Carlo; whisker rough benchmark, analytic campaign floor",
+   "A_E95": 0.1807530010289406,
+   "A_E95_whisker": 0.3014897107907367
+  },
+  {
+   "term": "C2",
+   "family": "C",
+   "deg": 0.0287779902067105,
+   "whisker_deg": 1.5252276879290985,
+   "assumed": false,
+   "note": "two components, 1 pc; whisker tangled, p_obs/p_loc = 0.03, 1 pc",
+   "A_E95": 0.2698103252734699,
+   "A_E95_whisker": 14.29989292651483
+  },
+  {
+   "term": "total",
+   "family": null,
+   "deg": 0.15805602353670134,
+   "whisker_deg": 0.1624305406519659,
+   "assumed": false,
+   "note": "all terms, tau_F = 0, baseline Faraday treatment (Table S4); whisker: with the adopted treatment",
+   "A_E95": 1.4818667605191045,
+   "A_E95_whisker": 1.5228803920238048
+  }
+ ],
+ "all_patterns_total_deg": {
+  "0001": 0.15805602353670134,
+  "0010": 0.06515524171077168,
+  "0100": 0.0666843877072729,
+  "1000": 0.054626982343009646,
+  "0101": 0.06347186568887979,
+  "0110": 0.05496546128616389
+ },
+ "negligible": {
+  "A1": "absorbed by the delay alignment",
+  "A3": "cancels in every contrast",
+  "A4": "~1e-7 deg",
+  "N2, N3": "< 1e-3 deg",
+  "C1": "absorbed by the second Faraday component"
+ },
+ "panel_c": {
+  "z_s": 1.394,
+  "dt_days": [
+   1.0,
+   1.5,
+   2.0
+  ],
+  "rough_deg": [
+   0.0909930484201655,
+   0.11139482438136646,
+   0.12857176475930174
+  ],
+  "smooth_deg": [
+   0.04999956597538239,
+   0.0749985351801044,
+   0.09999652787825133
+  ],
+  "rough_source": {
+   "label": "OU, 1.09 deg, 120 d (source frame)",
+   "kernel": "ou",
+   "sigma_inf_deg": 1.0915,
+   "tau_src_days": 120.0
+  },
+  "smooth_source": {
+   "label": "SE, 6.0 deg, 50.1 d (source frame)",
+   "kernel": "se",
+   "sigma_inf_deg": 6.0,
+   "tau_src_days": 50.125313283208015
+  },
+  "published_delay_error_band_days": [
+   1.0,
+   2.0
+  ]
+ }
+}

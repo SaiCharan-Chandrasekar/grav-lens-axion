@@ -1,0 +1,264 @@
+{
+ "lam2_m2": [
+  0.0014043049667762774,
+  0.0011605826171704773,
+  0.000975211782483526,
+  0.0008309496844830046,
+  0.000716482125906264,
+  0.0006241355407894568,
+  0.0006241355407894568,
+  0.0005158144965202122,
+  0.00043342745888156714,
+  0.00036931097088133537,
+  0.000318436500402784,
+  0.0002773935736842029,
+  0.0002773935736842029,
+  0.0002315842146761879,
+  0.00019625189508621228,
+  0.00016842922335353868,
+  0.00014612954909222448,
+  0.00012798222552322074
+ ],
+ "cases": {
+  "A|fine|uniform, RM gradient 300 rad/m2 per sigma": {
+   "sigma_RE": 1.0,
+   "fit_theta0_rms_deg": 0.13602341164762657,
+   "lambda0_rms_deg": 4.398739289700808e-15,
+   "p_obs_over_p0_15GHz": 0.9757513945349702
+  },
+  "A|fine|uniform, random RM 600 rad/m2, cells sigma/3": {
+   "sigma_RE": 1.0,
+   "fit_theta0_rms_deg": 0.2666080056861408,
+   "lambda0_rms_deg": 4.398739289700808e-15,
+   "p_obs_over_p0_15GHz": 0.8984669962955582
+  },
+  "A|fine|uniform, random RM 600 rad/m2, cells sigma": {
+   "sigma_RE": 1.0,
+   "fit_theta0_rms_deg": 0.2303865078237614,
+   "lambda0_rms_deg": 4.398739289700808e-15,
+   "p_obs_over_p0_15GHz": 0.9503991628211899
+  },
+  "A|fine|two components, no screen": {
+   "sigma_RE": 1.0,
+   "fit_theta0_rms_deg": 2.3378340349341262,
+   "lambda0_rms_deg": 2.3378340349341262,
+   "p_obs_over_p0_15GHz": 1.0
+  },
+  "A|fine|two components, random RM 600 rad/m2, cells sigma": {
+   "sigma_RE": 1.0,
+   "fit_theta0_rms_deg": 2.3272190103326915,
+   "lambda0_rms_deg": 2.3378340349341262,
+   "p_obs_over_p0_15GHz": 0.9885508914460618
+  },
+  "A|wide|uniform, RM gradient 300 rad/m2 per sigma": {
+   "sigma_RE": 4.0,
+   "fit_theta0_rms_deg": 0.059152746258266435,
+   "lambda0_rms_deg": 4.1500778758613905e-15,
+   "p_obs_over_p0_15GHz": 0.9757513945349702
+  },
+  "A|wide|uniform, random RM 600 rad/m2, cells sigma/3": {
+   "sigma_RE": 4.0,
+   "fit_theta0_rms_deg": 0.10418550286267583,
+   "lambda0_rms_deg": 4.1500778758613905e-15,
+   "p_obs_over_p0_15GHz": 0.9243123952860974
+  },
+  "A|wide|uniform, random RM 600 rad/m2, cells sigma": {
+   "sigma_RE": 4.0,
+   "fit_theta0_rms_deg": 0.18248914809641262,
+   "lambda0_rms_deg": 4.1500778758613905e-15,
+   "p_obs_over_p0_15GHz": 0.9392176876309936
+  },
+  "A|wide|two components, no screen": {
+   "sigma_RE": 4.0,
+   "fit_theta0_rms_deg": 0.6742654116496151,
+   "lambda0_rms_deg": 0.674265411649615,
+   "p_obs_over_p0_15GHz": 1.0
+  },
+  "A|wide|two components, random RM 600 rad/m2, cells sigma": {
+   "sigma_RE": 4.0,
+   "fit_theta0_rms_deg": 0.7584367194703299,
+   "lambda0_rms_deg": 0.674265411649615,
+   "p_obs_over_p0_15GHz": 0.8206532873732153
+  },
+  "B|fine|uniform, RM gradient 300 rad/m2 per sigma": {
+   "sigma_RE": 1.0,
+   "fit_theta0_rms_deg": 0.09583566282609003,
+   "lambda0_rms_deg": 4.707786743096166e-15,
+   "p_obs_over_p0_15GHz": 0.9757513945349702
+  },
+  "B|fine|uniform, random RM 600 rad/m2, cells sigma/3": {
+   "sigma_RE": 1.0,
+   "fit_theta0_rms_deg": 0.20608302853262675,
+   "lambda0_rms_deg": 4.707786743096166e-15,
+   "p_obs_over_p0_15GHz": 0.9075374413585923
+  },
+  "B|fine|uniform, random RM 600 rad/m2, cells sigma": {
+   "sigma_RE": 1.0,
+   "fit_theta0_rms_deg": 0.07195775037921283,
+   "lambda0_rms_deg": 4.707786743096166e-15,
+   "p_obs_over_p0_15GHz": 0.9717032644217521
+  },
+  "B|fine|two components, no screen": {
+   "sigma_RE": 1.0,
+   "fit_theta0_rms_deg": 2.037270207723071,
+   "lambda0_rms_deg": 2.037270207723071,
+   "p_obs_over_p0_15GHz": 1.0
+  },
+  "B|fine|two components, random RM 600 rad/m2, cells sigma": {
+   "sigma_RE": 1.0,
+   "fit_theta0_rms_deg": 2.1054950516791013,
+   "lambda0_rms_deg": 2.037270207723071,
+   "p_obs_over_p0_15GHz": 0.9913939288119807
+  },
+  "B|wide|uniform, RM gradient 300 rad/m2 per sigma": {
+   "sigma_RE": 4.0,
+   "fit_theta0_rms_deg": 0.04926383607157321,
+   "lambda0_rms_deg": 3.947556908489609e-15,
+   "p_obs_over_p0_15GHz": 0.9757513945349702
+  },
+  "B|wide|uniform, random RM 600 rad/m2, cells sigma/3": {
+   "sigma_RE": 4.0,
+   "fit_theta0_rms_deg": 0.14300511279500522,
+   "lambda0_rms_deg": 3.947556908489609e-15,
+   "p_obs_over_p0_15GHz": 0.9044345921361602
+  },
+  "B|wide|uniform, random RM 600 rad/m2, cells sigma": {
+   "sigma_RE": 4.0,
+   "fit_theta0_rms_deg": 0.13372524300654537,
+   "lambda0_rms_deg": 3.947556908489609e-15,
+   "p_obs_over_p0_15GHz": 0.9351648232731774
+  },
+  "B|wide|two components, no screen": {
+   "sigma_RE": 4.0,
+   "fit_theta0_rms_deg": 0.7547688871579604,
+   "lambda0_rms_deg": 0.7547688871579606,
+   "p_obs_over_p0_15GHz": 1.0
+  },
+  "B|wide|two components, random RM 600 rad/m2, cells sigma": {
+   "sigma_RE": 4.0,
+   "fit_theta0_rms_deg": 0.5396370989557561,
+   "lambda0_rms_deg": 0.7547688871579606,
+   "p_obs_over_p0_15GHz": 0.82141129759719
+  },
+  "C|fine|uniform, RM gradient 300 rad/m2 per sigma": {
+   "sigma_RE": 1.0,
+   "fit_theta0_rms_deg": 0.2495810741747095,
+   "lambda0_rms_deg": 4.674510452644737e-15,
+   "p_obs_over_p0_15GHz": 0.9757513945349702
+  },
+  "C|fine|uniform, random RM 600 rad/m2, cells sigma/3": {
+   "sigma_RE": 1.0,
+   "fit_theta0_rms_deg": 0.3953205433420952,
+   "lambda0_rms_deg": 4.674510452644737e-15,
+   "p_obs_over_p0_15GHz": 0.8984397807947576
+  },
+  "C|fine|uniform, random RM 600 rad/m2, cells sigma": {
+   "sigma_RE": 1.0,
+   "fit_theta0_rms_deg": 0.4681372900997031,
+   "lambda0_rms_deg": 4.674510452644737e-15,
+   "p_obs_over_p0_15GHz": 0.9375306804114177
+  },
+  "C|fine|two components, no screen": {
+   "sigma_RE": 1.0,
+   "fit_theta0_rms_deg": 3.221110787427335,
+   "lambda0_rms_deg": 3.221110787427335,
+   "p_obs_over_p0_15GHz": 1.0
+  },
+  "C|fine|two components, random RM 600 rad/m2, cells sigma": {
+   "sigma_RE": 1.0,
+   "fit_theta0_rms_deg": 3.004557981035139,
+   "lambda0_rms_deg": 3.221110787427335,
+   "p_obs_over_p0_15GHz": 0.9300703336235182
+  },
+  "C|wide|uniform, RM gradient 300 rad/m2 per sigma": {
+   "sigma_RE": 4.0,
+   "fit_theta0_rms_deg": 0.06839528507293788,
+   "lambda0_rms_deg": 4.062054145719633e-15,
+   "p_obs_over_p0_15GHz": 0.9757513945349702
+  },
+  "C|wide|uniform, random RM 600 rad/m2, cells sigma/3": {
+   "sigma_RE": 4.0,
+   "fit_theta0_rms_deg": 0.2008305498084239,
+   "lambda0_rms_deg": 4.062054145719633e-15,
+   "p_obs_over_p0_15GHz": 0.9165066108131804
+  },
+  "C|wide|uniform, random RM 600 rad/m2, cells sigma": {
+   "sigma_RE": 4.0,
+   "fit_theta0_rms_deg": 0.11185230541632046,
+   "lambda0_rms_deg": 4.062054145719633e-15,
+   "p_obs_over_p0_15GHz": 0.9543100194113242
+  },
+  "C|wide|two components, no screen": {
+   "sigma_RE": 4.0,
+   "fit_theta0_rms_deg": 0.9440041172287044,
+   "lambda0_rms_deg": 0.9440041172287041,
+   "p_obs_over_p0_15GHz": 1.0
+  },
+  "C|wide|two components, random RM 600 rad/m2, cells sigma": {
+   "sigma_RE": 4.0,
+   "fit_theta0_rms_deg": 0.8845070655047798,
+   "lambda0_rms_deg": 0.9440041172287041,
+   "p_obs_over_p0_15GHz": 1.0239224540054348
+  },
+  "D|fine|uniform, RM gradient 300 rad/m2 per sigma": {
+   "sigma_RE": 1.0,
+   "fit_theta0_rms_deg": 0.23033516030048087,
+   "lambda0_rms_deg": 4.990456490290589e-15,
+   "p_obs_over_p0_15GHz": 0.9757513945349702
+  },
+  "D|fine|uniform, random RM 600 rad/m2, cells sigma/3": {
+   "sigma_RE": 1.0,
+   "fit_theta0_rms_deg": 0.21706566278444525,
+   "lambda0_rms_deg": 4.990456490290589e-15,
+   "p_obs_over_p0_15GHz": 0.9129574377366823
+  },
+  "D|fine|uniform, random RM 600 rad/m2, cells sigma": {
+   "sigma_RE": 1.0,
+   "fit_theta0_rms_deg": 0.3829624074930184,
+   "lambda0_rms_deg": 4.990456490290589e-15,
+   "p_obs_over_p0_15GHz": 0.9205620526650893
+  },
+  "D|fine|two components, no screen": {
+   "sigma_RE": 1.0,
+   "fit_theta0_rms_deg": 3.263547322201886,
+   "lambda0_rms_deg": 3.263547322201886,
+   "p_obs_over_p0_15GHz": 1.0
+  },
+  "D|fine|two components, random RM 600 rad/m2, cells sigma": {
+   "sigma_RE": 1.0,
+   "fit_theta0_rms_deg": 3.189492329904559,
+   "lambda0_rms_deg": 3.263547322201886,
+   "p_obs_over_p0_15GHz": 1.0006826138378027
+  },
+  "D|wide|uniform, RM gradient 300 rad/m2 per sigma": {
+   "sigma_RE": 4.0,
+   "fit_theta0_rms_deg": 0.06053256756535988,
+   "lambda0_rms_deg": 4.084629709019797e-15,
+   "p_obs_over_p0_15GHz": 0.9757513945349702
+  },
+  "D|wide|uniform, random RM 600 rad/m2, cells sigma/3": {
+   "sigma_RE": 4.0,
+   "fit_theta0_rms_deg": 0.19116043641046973,
+   "lambda0_rms_deg": 4.084629709019797e-15,
+   "p_obs_over_p0_15GHz": 0.9124096879659234
+  },
+  "D|wide|uniform, random RM 600 rad/m2, cells sigma": {
+   "sigma_RE": 4.0,
+   "fit_theta0_rms_deg": 0.17959690727391178,
+   "lambda0_rms_deg": 4.084629709019797e-15,
+   "p_obs_over_p0_15GHz": 0.9381363778910976
+  },
+  "D|wide|two components, no screen": {
+   "sigma_RE": 4.0,
+   "fit_theta0_rms_deg": 0.8480793126118629,
+   "lambda0_rms_deg": 0.8480793126118628,
+   "p_obs_over_p0_15GHz": 1.0
+  },
+  "D|wide|two components, random RM 600 rad/m2, cells sigma": {
+   "sigma_RE": 4.0,
+   "fit_theta0_rms_deg": 0.9884104509466961,
+   "lambda0_rms_deg": 0.8480793126118628,
+   "p_obs_over_p0_15GHz": 0.8761943636634976
+  }
+ }
+}

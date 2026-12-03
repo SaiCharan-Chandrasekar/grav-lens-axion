@@ -1,0 +1,140 @@
+{
+  "slope": 1.0026616443246974,
+  "sigma_6ep": 4.329915698242898,
+  "measured_median": 1.9168513255018376,
+  "quanta": 9.169179256041845,
+  "rows": [
+    {
+      "nuisance_deg": -6.0,
+      "recovered": -4.251462181615393
+    },
+    {
+      "nuisance_deg": -5.5,
+      "recovered": -3.791768945723317
+    },
+    {
+      "nuisance_deg": -5.0,
+      "recovered": -3.3349637389240585
+    },
+    {
+      "nuisance_deg": -4.5,
+      "recovered": -2.7287373205210104
+    },
+    {
+      "nuisance_deg": -4.0,
+      "recovered": -2.3099446021320063
+    },
+    {
+      "nuisance_deg": -3.5,
+      "recovered": -1.8240400376547607
+    },
+    {
+      "nuisance_deg": -3.0,
+      "recovered": -1.213742158005945
+    },
+    {
+      "nuisance_deg": -2.5,
+      "recovered": -0.7297210210845908
+    },
+    {
+      "nuisance_deg": -2.0,
+      "recovered": -0.1621085246177871
+    },
+    {
+      "nuisance_deg": -1.5,
+      "recovered": 0.19494846572449445
+    },
+    {
+      "nuisance_deg": -1.0,
+      "recovered": 0.8126187098447843
+    },
+    {
+      "nuisance_deg": -0.5,
+      "recovered": 1.2649805168008799
+    },
+    {
+      "nuisance_deg": 0.0,
+      "recovered": 1.7162726745114274
+    },
+    {
+      "nuisance_deg": 0.5,
+      "recovered": 2.2763816314971272
+    },
+    {
+      "nuisance_deg": 1.0,
+      "recovered": 2.8253437658294946
+    },
+    {
+      "nuisance_deg": 1.5,
+      "recovered": 3.34909595705248
+    },
+    {
+      "nuisance_deg": 2.0,
+      "recovered": 3.7891374100838364
+    },
+    {
+      "nuisance_deg": 2.5,
+      "recovered": 4.311395706906553
+    },
+    {
+      "nuisance_deg": 3.0,
+      "recovered": 4.732324925814286
+    },
+    {
+      "nuisance_deg": 3.5,
+      "recovered": 5.231383771054997
+    },
+    {
+      "nuisance_deg": 4.0,
+      "recovered": 5.737657090852005
+    },
+    {
+      "nuisance_deg": 4.5,
+      "recovered": 6.232016858262465
+    },
+    {
+      "nuisance_deg": 5.0,
+      "recovered": 6.828158236330174
+    },
+    {
+      "nuisance_deg": 5.5,
+      "recovered": 7.243348004356822
+    },
+    {
+      "nuisance_deg": 6.0,
+      "recovered": 7.674432086001676
+    }
+  ],
+  "auc_scan": [
+    {
+      "sigma_pair_deg": 2.0,
+      "AUC": 0.78218368
+    },
+    {
+      "sigma_pair_deg": 1.0,
+      "AUC": 0.8736297399999999
+    },
+    {
+      "sigma_pair_deg": 0.5,
+      "AUC": 0.9372038675
+    },
+    {
+      "sigma_pair_deg": 0.3,
+      "AUC": 0.9736711349999999
+    },
+    {
+      "sigma_pair_deg": 0.2,
+      "AUC": 0.9887229774999999
+    },
+    {
+      "sigma_pair_deg": 0.1,
+      "AUC": 0.9970133300000001
+    },
+    {
+      "sigma_pair_deg": 0.05,
+      "AUC": 0.9990199499999999
+    }
+  ],
+  "auc_at_0p2deg": 0.9877789825,
+  "ceiling_cross": 0.7062245680994563
+}

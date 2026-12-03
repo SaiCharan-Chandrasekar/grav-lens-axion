@@ -1,0 +1,432 @@
+  A_0.1_wide_0.npz    13.3 s   (elapsed     13 s)
+  A_0.1_wide_1.npz    13.4 s   (elapsed     13 s)
+  A_0.2_wide_0.npz    29.7 s   (elapsed     43 s)
+  A_0.2_wide_1.npz    30.7 s   (elapsed     44 s)
+  A_0.2_wide_2.npz    24.7 s   (elapsed     68 s)
+  A_0.2_wide_3.npz    24.7 s   (elapsed     69 s)
+  A_0.3_wide_0.npz    43.8 s   (elapsed    111 s)
+  A_0.3_wide_1.npz    42.9 s   (elapsed    112 s)
+  C_0.1_wide_0.npz    23.5 s   (elapsed    135 s)
+  C_0.1_wide_1.npz    24.2 s   (elapsed    136 s)
+  C_0.2_wide_0.npz    45.0 s   (elapsed    180 s)
+  C_0.2_wide_1.npz    44.9 s   (elapsed    181 s)
+  C_0.2_wide_2.npz    43.0 s   (elapsed    223 s)
+  C_0.2_wide_3.npz    43.3 s   (elapsed    224 s)
+  C_0.3_wide_0.npz    59.3 s   (elapsed    282 s)
+  C_0.3_wide_1.npz    59.7 s   (elapsed    284 s)
+  B_0.1_wide_0.npz    12.1 s   (elapsed    294 s)
+  B_0.1_wide_1.npz    11.9 s   (elapsed    296 s)
+  B_0.2_wide_0.npz    37.9 s   (elapsed    332 s)
+  B_0.2_wide_1.npz    39.7 s   (elapsed    335 s)
+  B_0.2_wide_2.npz    43.6 s   (elapsed    376 s)
+  B_0.2_wide_3.npz    41.9 s   (elapsed    377 s)
+  B_0.3_wide_0.npz    62.0 s   (elapsed    438 s)
+  B_0.3_wide_1.npz    61.6 s   (elapsed    439 s)
+  D_0.1_wide_0.npz    53.0 s   (elapsed    491 s)
+  D_0.1_wide_1.npz    53.6 s   (elapsed    492 s)
+  D_0.2_wide_0.npz   165.7 s   (elapsed    657 s)
+  D_0.2_wide_1.npz   167.1 s   (elapsed    660 s)
+  D_0.2_wide_3.npz   158.9 s   (elapsed    819 s)
+  D_0.2_wide_2.npz   163.1 s   (elapsed    820 s)
+  D_0.3_wide_0.npz   132.9 s   (elapsed    951 s)
+  D_0.3_wide_1.npz   132.7 s   (elapsed    952 s)
+  A_0.1_fine_0.npz    29.8 s   (elapsed    981 s)
+  A_0.1_fine_1.npz    31.3 s   (elapsed    984 s)
+  A_0.2_fine_0.npz    84.5 s   (elapsed   1066 s)
+  A_0.2_fine_1.npz    84.4 s   (elapsed   1068 s)
+  A_0.2_fine_2.npz    73.8 s   (elapsed   1140 s)
+  A_0.2_fine_3.npz    73.3 s   (elapsed   1141 s)
+  A_0.3_fine_0.npz    56.6 s   (elapsed   1196 s)
+  A_0.3_fine_1.npz    57.3 s   (elapsed   1199 s)
+  C_0.1_fine_0.npz    35.2 s   (elapsed   1231 s)
+  C_0.1_fine_1.npz    36.0 s   (elapsed   1235 s)
+  C_0.2_fine_0.npz    62.0 s   (elapsed   1293 s)
+  C_0.2_fine_1.npz    63.3 s   (elapsed   1298 s)
+  C_0.2_fine_2.npz    62.1 s   (elapsed   1356 s)
+  C_0.2_fine_3.npz    60.4 s   (elapsed   1359 s)
+  B_0.1_fine_0.npz    19.2 s   (elapsed   1379 s)
+  B_0.1_fine_1.npz    21.0 s   (elapsed   1400 s)
+  B_0.2_fine_0.npz    34.3 s   (elapsed   1435 s)
+  C_0.3_fine_0.npz    93.5 s   (elapsed   1449 s)
+  B_0.2_fine_1.npz    35.8 s   (elapsed   1470 s)
+  B_0.2_fine_2.npz    32.9 s   (elapsed   1482 s)
+  B_0.2_fine_3.npz    35.5 s   (elapsed   1506 s)
+  B_0.3_fine_0.npz    49.6 s   (elapsed   1531 s)
+  B_0.3_fine_1.npz    47.9 s   (elapsed   1554 s)
+  A_0.1_wide_0.npz     0.0 s   (elapsed      0 s)
+  A_0.1_wide_1.npz     0.0 s   (elapsed      0 s)
+  A_0.2_wide_0.npz     0.0 s   (elapsed      0 s)
+  A_0.2_wide_1.npz     0.0 s   (elapsed      0 s)
+  A_0.2_wide_2.npz     0.0 s   (elapsed      0 s)
+  A_0.2_wide_3.npz     0.0 s   (elapsed      0 s)
+  A_0.3_wide_0.npz     0.0 s   (elapsed      0 s)
+  A_0.3_wide_1.npz     0.0 s   (elapsed      0 s)
+  C_0.1_wide_0.npz     0.0 s   (elapsed      0 s)
+  C_0.1_wide_1.npz     0.0 s   (elapsed      0 s)
+  C_0.2_wide_0.npz     0.0 s   (elapsed      0 s)
+  C_0.2_wide_1.npz     0.0 s   (elapsed      0 s)
+  C_0.2_wide_2.npz     0.0 s   (elapsed      0 s)
+  C_0.2_wide_3.npz     0.0 s   (elapsed      0 s)
+  C_0.3_wide_0.npz     0.0 s   (elapsed      0 s)
+  C_0.3_wide_1.npz     0.0 s   (elapsed      0 s)
+  B_0.1_wide_0.npz     0.0 s   (elapsed      0 s)
+  B_0.1_wide_1.npz     0.0 s   (elapsed      0 s)
+  B_0.2_wide_0.npz     0.0 s   (elapsed      0 s)
+  B_0.2_wide_1.npz     0.0 s   (elapsed      0 s)
+  B_0.2_wide_2.npz     0.0 s   (elapsed      0 s)
+  B_0.2_wide_3.npz     0.0 s   (elapsed      0 s)
+  B_0.3_wide_0.npz     0.0 s   (elapsed      0 s)
+  B_0.3_wide_1.npz     0.0 s   (elapsed      0 s)
+  D_0.1_wide_0.npz     0.0 s   (elapsed      0 s)
+  D_0.1_wide_1.npz     0.0 s   (elapsed      0 s)
+  D_0.2_wide_0.npz     0.0 s   (elapsed      0 s)
+  D_0.2_wide_1.npz     0.0 s   (elapsed      0 s)
+  D_0.2_wide_2.npz     0.0 s   (elapsed      0 s)
+  D_0.2_wide_3.npz     0.0 s   (elapsed      0 s)
+  D_0.3_wide_0.npz     0.0 s   (elapsed      0 s)
+  D_0.3_wide_1.npz     0.0 s   (elapsed      0 s)
+  A_0.1_fine_0.npz     0.0 s   (elapsed      0 s)
+  A_0.1_fine_1.npz     0.0 s   (elapsed      0 s)
+  A_0.2_fine_0.npz     0.0 s   (elapsed      0 s)
+  A_0.2_fine_1.npz     0.0 s   (elapsed      0 s)
+  A_0.2_fine_2.npz     0.0 s   (elapsed      0 s)
+  A_0.2_fine_3.npz     0.0 s   (elapsed      0 s)
+  A_0.3_fine_0.npz     0.0 s   (elapsed      0 s)
+  A_0.3_fine_1.npz     0.0 s   (elapsed      0 s)
+  C_0.1_fine_0.npz     0.0 s   (elapsed      0 s)
+  C_0.2_fine_0.npz     0.0 s   (elapsed      0 s)
+  C_0.2_fine_1.npz     0.0 s   (elapsed      0 s)
+  C_0.2_fine_2.npz     0.0 s   (elapsed      0 s)
+  C_0.2_fine_3.npz     0.0 s   (elapsed      0 s)
+  C_0.3_fine_0.npz     0.0 s   (elapsed      0 s)
+  C_0.1_fine_1.npz     0.0 s   (elapsed      0 s)
+  B_0.1_fine_0.npz     0.0 s   (elapsed      0 s)
+  B_0.1_fine_1.npz     0.0 s   (elapsed      0 s)
+  B_0.2_fine_0.npz     0.0 s   (elapsed      0 s)
+  B_0.2_fine_1.npz     0.0 s   (elapsed      0 s)
+  B_0.2_fine_2.npz     0.0 s   (elapsed      0 s)
+  B_0.2_fine_3.npz     0.0 s   (elapsed      0 s)
+  B_0.3_fine_0.npz     0.0 s   (elapsed      0 s)
+  B_0.3_fine_1.npz     0.0 s   (elapsed      0 s)
+  D_0.1_fine_0.npz    49.2 s   (elapsed     49 s)
+  D_0.1_fine_1.npz    46.4 s   (elapsed     81 s)
+  A_0.1_wide_0.npz     0.0 s   (elapsed      0 s)
+  A_0.1_wide_1.npz     0.0 s   (elapsed      0 s)
+  A_0.2_wide_0.npz     0.0 s   (elapsed      0 s)
+  A_0.2_wide_1.npz     0.0 s   (elapsed      0 s)
+  A_0.2_wide_3.npz     0.0 s   (elapsed      0 s)
+  A_0.3_wide_0.npz     0.0 s   (elapsed      0 s)
+  A_0.3_wide_1.npz     0.0 s   (elapsed      0 s)
+  A_0.2_wide_2.npz     0.0 s   (elapsed      0 s)
+  C_0.1_wide_1.npz     0.0 s   (elapsed      0 s)
+  C_0.2_wide_0.npz     0.0 s   (elapsed      0 s)
+  C_0.1_wide_0.npz     0.0 s   (elapsed      0 s)
+  C_0.2_wide_1.npz     0.0 s   (elapsed      0 s)
+  C_0.2_wide_2.npz     0.0 s   (elapsed      0 s)
+  C_0.2_wide_3.npz     0.0 s   (elapsed      0 s)
+  C_0.3_wide_0.npz     0.0 s   (elapsed      0 s)
+  C_0.3_wide_1.npz     0.0 s   (elapsed      0 s)
+  B_0.1_wide_0.npz     0.0 s   (elapsed      0 s)
+  B_0.1_wide_1.npz     0.0 s   (elapsed      0 s)
+  B_0.2_wide_1.npz     0.0 s   (elapsed      0 s)
+  B_0.2_wide_0.npz     0.0 s   (elapsed      0 s)
+  B_0.2_wide_2.npz     0.0 s   (elapsed      0 s)
+  B_0.2_wide_3.npz     0.0 s   (elapsed      0 s)
+  B_0.3_wide_0.npz     0.0 s   (elapsed      0 s)
+  B_0.3_wide_1.npz     0.0 s   (elapsed      0 s)
+  D_0.1_wide_0.npz     0.0 s   (elapsed      0 s)
+  D_0.1_wide_1.npz     0.0 s   (elapsed      0 s)
+  D_0.2_wide_0.npz     0.0 s   (elapsed      0 s)
+  D_0.2_wide_1.npz     0.0 s   (elapsed      0 s)
+  D_0.2_wide_2.npz     0.0 s   (elapsed      0 s)
+  D_0.2_wide_3.npz     0.0 s   (elapsed      0 s)
+  D_0.3_wide_1.npz     0.0 s   (elapsed      0 s)
+  A_0.1_fine_0.npz     0.0 s   (elapsed      0 s)
+  A_0.1_fine_1.npz     0.0 s   (elapsed      0 s)
+  A_0.2_fine_0.npz     0.0 s   (elapsed      0 s)
+  A_0.2_fine_1.npz     0.0 s   (elapsed      0 s)
+  A_0.2_fine_2.npz     0.0 s   (elapsed      0 s)
+  A_0.2_fine_3.npz     0.0 s   (elapsed      0 s)
+  A_0.3_fine_0.npz     0.0 s   (elapsed      0 s)
+  A_0.3_fine_1.npz     0.0 s   (elapsed      0 s)
+  C_0.1_fine_0.npz     0.0 s   (elapsed      0 s)
+  C_0.1_fine_1.npz     0.0 s   (elapsed      0 s)
+  C_0.2_fine_0.npz     0.0 s   (elapsed      0 s)
+  C_0.2_fine_1.npz     0.0 s   (elapsed      0 s)
+  C_0.2_fine_2.npz     0.0 s   (elapsed      0 s)
+  C_0.2_fine_3.npz     0.0 s   (elapsed      0 s)
+  C_0.3_fine_0.npz     0.0 s   (elapsed      0 s)
+  D_0.3_wide_0.npz     0.0 s   (elapsed      0 s)
+  B_0.1_fine_0.npz     0.0 s   (elapsed      0 s)
+  B_0.1_fine_1.npz     0.0 s   (elapsed      0 s)
+  B_0.2_fine_0.npz     0.0 s   (elapsed      0 s)
+  B_0.2_fine_1.npz     0.0 s   (elapsed      0 s)
+  B_0.2_fine_2.npz     0.0 s   (elapsed      0 s)
+  B_0.2_fine_3.npz     0.0 s   (elapsed      0 s)
+  B_0.3_fine_0.npz     0.0 s   (elapsed      0 s)
+  B_0.3_fine_1.npz     0.0 s   (elapsed      0 s)
+  D_0.1_fine_0.npz     0.0 s   (elapsed      0 s)
+  D_0.1_fine_1.npz     0.0 s   (elapsed      0 s)
+  A_0.1_wide_0.npz     0.0 s   (elapsed      0 s)
+  A_0.1_wide_1.npz     0.0 s   (elapsed      0 s)
+  A_0.2_wide_0.npz     0.0 s   (elapsed      0 s)
+  A_0.2_wide_1.npz     0.0 s   (elapsed      0 s)
+  A_0.2_wide_2.npz     0.0 s   (elapsed      0 s)
+  A_0.2_wide_3.npz     0.0 s   (elapsed      0 s)
+  A_0.3_wide_0.npz     0.0 s   (elapsed      0 s)
+  A_0.3_wide_1.npz     0.0 s   (elapsed      0 s)
+  C_0.1_wide_0.npz     0.0 s   (elapsed      0 s)
+  C_0.1_wide_1.npz     0.0 s   (elapsed      0 s)
+  C_0.2_wide_0.npz     0.0 s   (elapsed      0 s)
+  C_0.2_wide_1.npz     0.0 s   (elapsed      0 s)
+  C_0.2_wide_2.npz     0.0 s   (elapsed      0 s)
+  C_0.2_wide_3.npz     0.0 s   (elapsed      0 s)
+  C_0.3_wide_0.npz     0.0 s   (elapsed      0 s)
+  C_0.3_wide_1.npz     0.0 s   (elapsed      0 s)
+  B_0.1_wide_0.npz     0.0 s   (elapsed      0 s)
+  B_0.1_wide_1.npz     0.0 s   (elapsed      0 s)
+  B_0.2_wide_0.npz     0.0 s   (elapsed      0 s)
+  B_0.2_wide_1.npz     0.0 s   (elapsed      0 s)
+  B_0.2_wide_2.npz     0.0 s   (elapsed      0 s)
+  B_0.2_wide_3.npz     0.0 s   (elapsed      0 s)
+  B_0.3_wide_0.npz     0.0 s   (elapsed      0 s)
+  B_0.3_wide_1.npz     0.0 s   (elapsed      0 s)
+  D_0.1_wide_0.npz     0.0 s   (elapsed      0 s)
+  D_0.1_wide_1.npz     0.0 s   (elapsed      0 s)
+  D_0.2_wide_0.npz     0.0 s   (elapsed      0 s)
+  D_0.2_wide_1.npz     0.0 s   (elapsed      0 s)
+  D_0.2_wide_2.npz     0.0 s   (elapsed      0 s)
+  D_0.2_wide_3.npz     0.0 s   (elapsed      0 s)
+  D_0.3_wide_0.npz     0.0 s   (elapsed      0 s)
+  D_0.3_wide_1.npz     0.0 s   (elapsed      0 s)
+  A_0.1_fine_0.npz     0.0 s   (elapsed      0 s)
+  A_0.1_fine_1.npz     0.0 s   (elapsed      0 s)
+  A_0.2_fine_0.npz     0.0 s   (elapsed      0 s)
+  A_0.2_fine_1.npz     0.0 s   (elapsed      0 s)
+  A_0.2_fine_2.npz     0.0 s   (elapsed      0 s)
+  A_0.2_fine_3.npz     0.0 s   (elapsed      0 s)
+  A_0.3_fine_0.npz     0.0 s   (elapsed      0 s)
+  A_0.3_fine_1.npz     0.0 s   (elapsed      0 s)
+  C_0.1_fine_0.npz     0.0 s   (elapsed      0 s)
+  C_0.1_fine_1.npz     0.0 s   (elapsed      0 s)
+  C_0.2_fine_0.npz     0.0 s   (elapsed      0 s)
+  C_0.2_fine_1.npz     0.0 s   (elapsed      0 s)
+  C_0.2_fine_2.npz     0.0 s   (elapsed      0 s)
+  C_0.2_fine_3.npz     0.0 s   (elapsed      0 s)
+  C_0.3_fine_0.npz     0.0 s   (elapsed      0 s)
+  C_0.3_fine_1.npz    96.6 s   (elapsed     97 s)
+  B_0.1_fine_0.npz     0.0 s   (elapsed     97 s)
+  B_0.1_fine_1.npz     0.0 s   (elapsed     97 s)
+  B_0.2_fine_0.npz     0.0 s   (elapsed     97 s)
+  B_0.2_fine_1.npz     0.0 s   (elapsed     97 s)
+  B_0.2_fine_2.npz     0.0 s   (elapsed     97 s)
+  B_0.2_fine_3.npz     0.0 s   (elapsed     97 s)
+  B_0.3_fine_0.npz     0.0 s   (elapsed     97 s)
+  B_0.3_fine_1.npz     0.0 s   (elapsed     97 s)
+  D_0.1_fine_0.npz     0.0 s   (elapsed     97 s)
+  D_0.1_fine_1.npz     0.0 s   (elapsed     97 s)
+  D_0.2_fine_0.npz     0.0 s   (elapsed     97 s)
+/bin/bash: line 23:  1212 Killed                  python3 -c "
+import os, run_stokes as R
+lm=R.lensmodel('cache_2def')
+IM='ABCD'
+for i,img in enumerate(IM):
+  for fs in R.FSTARS:
+    for sc in R.SCALES:
+      for k in range(R.N_REAL[fs]):
+        seed=620000+10000*i+1000*int(round(10*fs))+100*(sc=='wide')+k
+        p,dt=R._one_map(('cache_2def',img,fs,sc,k,lm[img]['kappa'],lm[img]['gamma'],seed))
+        if dt>0: print(os.path.basename(p), round(dt,1), flush=True)
+"
+/bin/bash: line 21:  1618 Killed                  python3 -c "
+import os, run_stokes as R
+lm=R.lensmodel('cache_2def')
+for i,img in enumerate('ABCD'):
+  for fs in R.FSTARS:
+    for sc in R.SCALES:
+      for k in range(R.N_REAL[fs]):
+        seed=620000+10000*i+1000*int(round(10*fs))+100*(sc=='wide')+k
+        p,dt=R._one_map(('cache_2def',img,fs,sc,k,lm[img]['kappa'],lm[img]['gamma'],seed))
+        if dt>0: print(os.path.basename(p), round(dt,1), flush=True)
+"
+D_0.2_fine_1.npz 53.0
+D_0.2_fine_2.npz 51.6
+D_0.2_fine_3.npz 48.3
+D_0.3_fine_0.npz 70.9
+D_0.3_fine_1.npz 71.2
+  A: done (190 s)
+  A: done (135 s)
+  B: done (276 s)
+  C: done (413 s)
+  D: done (551 s)
+  A two|5|1|30     FO/scalar at phi 0/45/90/135: 1.05 1.08 0.66 1.08   max/min over phi 1.64
+  A two|2.5|1|30   FO/scalar at phi 0/45/90/135: 1.19 1.06 0.58 1.06   max/min over phi 2.06
+  A two|10|0.3|90  FO/scalar at phi 0/45/90/135: 1.01 1.02 0.80 1.02   max/min over phi 1.28
+  A grad|0.35      FO/scalar at phi 0/45/90/135: 1.35 0.98 0.53 0.98   max/min over phi 2.52
+  A grad|1         FO/scalar at phi 0/45/90/135: 1.63 0.77 0.49 0.77   max/min over phi 3.31
+  A tangled sigma/ell  2.5: FO/scalar 1.00, p_obs/p_loc median 0.165
+  A tangled sigma/ell    6: FO/scalar 1.00, p_obs/p_loc median 0.056
+  A tangled sigma/ell   16: FO/scalar 1.00, p_obs/p_loc median 0.024
+  B two|5|1|30     FO/scalar at phi 0/45/90/135: 1.04 1.04 0.86 1.04   max/min over phi 1.21
+  B two|2.5|1|30   FO/scalar at phi 0/45/90/135: 1.13 1.03 0.78 1.03   max/min over phi 1.45
+  B two|10|0.3|90  FO/scalar at phi 0/45/90/135: 1.01 1.01 0.94 1.01   max/min over phi 1.07
+  B grad|0.35      FO/scalar at phi 0/45/90/135: 1.23 0.99 0.73 0.99   max/min over phi 1.68
+  B grad|1         FO/scalar at phi 0/45/90/135: 1.38 0.91 0.68 0.91   max/min over phi 2.03
+  B tangled sigma/ell  2.5: FO/scalar 1.00, p_obs/p_loc median 0.165
+  B tangled sigma/ell    6: FO/scalar 1.00, p_obs/p_loc median 0.056
+  B tangled sigma/ell   16: FO/scalar 1.00, p_obs/p_loc median 0.024
+  C two|5|1|30     FO/scalar at phi 0/45/90/135: 1.01 1.09 0.71 1.09   max/min over phi 1.53
+  C two|2.5|1|30   FO/scalar at phi 0/45/90/135: 1.12 1.06 0.70 1.06   max/min over phi 1.59
+  C two|10|0.3|90  FO/scalar at phi 0/45/90/135: 1.00 1.02 0.83 1.02   max/min over phi 1.22
+  C grad|0.35      FO/scalar at phi 0/45/90/135: 1.26 0.97 0.73 0.97   max/min over phi 1.73
+  C grad|1         FO/scalar at phi 0/45/90/135: 1.53 0.76 0.78 0.76   max/min over phi 2.02
+  C tangled sigma/ell  2.5: FO/scalar 1.01, p_obs/p_loc median 0.165
+  C tangled sigma/ell    6: FO/scalar 1.00, p_obs/p_loc median 0.056
+  C tangled sigma/ell   16: FO/scalar 1.00, p_obs/p_loc median 0.024
+  D two|5|1|30     FO/scalar at phi 0/45/90/135: 0.95 1.08 0.86 1.08   max/min over phi 1.25
+  D two|2.5|1|30   FO/scalar at phi 0/45/90/135: 1.01 1.05 0.88 1.05   max/min over phi 1.20
+  D two|10|0.3|90  FO/scalar at phi 0/45/90/135: 0.98 1.03 0.94 1.03   max/min over phi 1.10
+  D grad|0.35      FO/scalar at phi 0/45/90/135: 1.10 0.98 0.94 0.98   max/min over phi 1.17
+  D grad|1         FO/scalar at phi 0/45/90/135: 1.28 0.79 1.05 0.79   max/min over phi 1.62
+  D tangled sigma/ell  2.5: FO/scalar 1.01, p_obs/p_loc median 0.165
+  D tangled sigma/ell    6: FO/scalar 1.00, p_obs/p_loc median 0.056
+  D tangled sigma/ell   16: FO/scalar 1.00, p_obs/p_loc median 0.024
+[fo] 551 s
+  A_0.1_fine_0.npz: 245 configurations (60 s)
+  A_0.1_fine_1.npz: 245 configurations (60 s)
+  A_0.1_wide_0.npz: 188 configurations (115 s)
+  A_0.1_wide_1.npz: 188 configurations (116 s)
+  A_0.2_fine_0.npz: 245 configurations (175 s)
+  A_0.2_fine_1.npz: 245 configurations (177 s)
+  A_0.2_fine_2.npz: 245 configurations (237 s)
+  A_0.2_fine_3.npz: 245 configurations (239 s)
+  A_0.2_wide_0.npz: 188 configurations (291 s)
+  A_0.2_wide_1.npz: 188 configurations (293 s)
+  A_0.2_wide_2.npz: 188 configurations (345 s)
+  A_0.2_wide_3.npz: 188 configurations (347 s)
+  A_0.3_fine_0.npz: 245 configurations (404 s)
+  A_0.3_fine_1.npz: 245 configurations (406 s)
+  A_0.3_wide_0.npz: 188 configurations (457 s)
+  A_0.3_wide_1.npz: 188 configurations (459 s)
+  0 maps from parts, 64 to compute
+  A_0.1_fine_1.npz: 245 configurations (60 s, ~63 min left)
+  A_0.1_fine_0.npz: 245 configurations (60 s, ~31 min left)
+  A_0.1_wide_0.npz: 188 configurations (110 s, ~37 min left)
+  A_0.1_wide_1.npz: 188 configurations (110 s, ~27 min left)
+  A_0.2_fine_0.npz: 245 configurations (167 s, ~33 min left)
+  A_0.2_fine_1.npz: 245 configurations (167 s, ~27 min left)
+  A_0.2_fine_2.npz: 245 configurations (223 s, ~30 min left)
+  A_0.2_fine_3.npz: 245 configurations (224 s, ~26 min left)
+  A_0.2_wide_0.npz: 188 configurations (276 s, ~28 min left)
+  A_0.2_wide_1.npz: 188 configurations (277 s, ~25 min left)
+  A_0.2_wide_2.npz: 188 configurations (331 s, ~27 min left)
+  A_0.2_wide_3.npz: 188 configurations (332 s, ~24 min left)
+  A_0.3_fine_0.npz: 245 configurations (391 s, ~26 min left)
+  A_0.3_fine_1.npz: 245 configurations (393 s, ~23 min left)
+  A_0.3_wide_0.npz: 188 configurations (445 s, ~24 min left)
+  A_0.3_wide_1.npz: 188 configurations (447 s, ~22 min left)
+  B_0.1_fine_0.npz: 245 configurations (506 s, ~23 min left)
+  B_0.1_fine_1.npz: 245 configurations (508 s, ~22 min left)
+  B_0.1_wide_0.npz: 188 configurations (562 s, ~22 min left)
+  B_0.1_wide_1.npz: 188 configurations (563 s, ~21 min left)
+  B_0.2_fine_0.npz: 245 configurations (622 s, ~21 min left)
+  B_0.2_fine_1.npz: 245 configurations (622 s, ~20 min left)
+  B_0.2_fine_2.npz: 245 configurations (678 s, ~20 min left)
+  B_0.2_fine_3.npz: 245 configurations (679 s, ~19 min left)
+  B_0.2_wide_1.npz: 188 configurations (731 s, ~19 min left)
+  B_0.2_wide_0.npz: 188 configurations (732 s, ~18 min left)
+  B_0.2_wide_2.npz: 188 configurations (784 s, ~18 min left)
+  B_0.2_wide_3.npz: 188 configurations (785 s, ~17 min left)
+  B_0.3_fine_0.npz: 245 configurations (845 s, ~17 min left)
+  B_0.3_fine_1.npz: 245 configurations (847 s, ~16 min left)
+  B_0.3_wide_0.npz: 188 configurations (900 s, ~16 min left)
+  B_0.3_wide_1.npz: 188 configurations (901 s, ~15 min left)
+  C_0.1_fine_0.npz: 245 configurations (958 s, ~15 min left)
+  C_0.1_fine_1.npz: 245 configurations (960 s, ~14 min left)
+  C_0.1_wide_0.npz: 188 configurations (1009 s, ~14 min left)
+  C_0.1_wide_1.npz: 188 configurations (1011 s, ~13 min left)
+  C_0.2_fine_0.npz: 245 configurations (1066 s, ~13 min left)
+  C_0.2_fine_1.npz: 245 configurations (1068 s, ~12 min left)
+  C_0.2_fine_2.npz: 245 configurations (1121 s, ~12 min left)
+  C_0.2_fine_3.npz: 245 configurations (1124 s, ~11 min left)
+  C_0.2_wide_0.npz: 188 configurations (1172 s, ~11 min left)
+  C_0.2_wide_1.npz: 188 configurations (1175 s, ~10 min left)
+  C_0.2_wide_2.npz: 188 configurations (1225 s, ~10 min left)
+  C_0.2_wide_3.npz: 188 configurations (1229 s, ~9 min left)
+  C_0.3_fine_0.npz: 245 configurations (1286 s, ~9 min left)
+  C_0.3_fine_1.npz: 245 configurations (1290 s, ~8 min left)
+  C_0.3_wide_0.npz: 188 configurations (1342 s, ~8 min left)
+  C_0.3_wide_1.npz: 188 configurations (1345 s, ~7 min left)
+  D_0.1_fine_0.npz: 245 configurations (1402 s, ~7 min left)
+  D_0.1_fine_1.npz: 245 configurations (1405 s, ~7 min left)
+  D_0.1_wide_0.npz: 188 configurations (1457 s, ~6 min left)
+  D_0.1_wide_1.npz: 188 configurations (1460 s, ~6 min left)
+  D_0.2_fine_0.npz: 245 configurations (1519 s, ~5 min left)
+  D_0.2_fine_1.npz: 245 configurations (1521 s, ~5 min left)
+  D_0.2_fine_2.npz: 245 configurations (1577 s, ~4 min left)
+  D_0.2_fine_3.npz: 245 configurations (1579 s, ~4 min left)
+  D_0.2_wide_0.npz: 188 configurations (1631 s, ~3 min left)
+  D_0.2_wide_1.npz: 188 configurations (1633 s, ~3 min left)
+  D_0.2_wide_2.npz: 188 configurations (1686 s, ~2 min left)
+  D_0.2_wide_3.npz: 188 configurations (1688 s, ~2 min left)
+  D_0.3_fine_0.npz: 245 configurations (1747 s, ~1 min left)
+  D_0.3_fine_1.npz: 245 configurations (1748 s, ~1 min left)
+  D_0.3_wide_0.npz: 188 configurations (1800 s, ~0 min left)
+  D_0.3_wide_1.npz: 188 configurations (1801 s, ~0 min left)
+  zero-rotation control: max |delta Theta| = 1.85e-15 rad over 128 cases
+  dilution check: max |difference| = 6.03e-07 rad over 224 cases
+[stats] 1801 s
+  A fine uniform, RM gradient 300 rad/m2 per sigma           : fitted Theta_0 rms 0.136 deg; lambda->0 rms 0.000 deg; p(15 GHz)/p0 0.98
+  A fine uniform, random RM 600 rad/m2, cells sigma/3        : fitted Theta_0 rms 0.267 deg; lambda->0 rms 0.000 deg; p(15 GHz)/p0 0.90
+  A fine uniform, random RM 600 rad/m2, cells sigma          : fitted Theta_0 rms 0.230 deg; lambda->0 rms 0.000 deg; p(15 GHz)/p0 0.95
+  A fine two components, no screen                           : fitted Theta_0 rms 2.338 deg; lambda->0 rms 2.338 deg; p(15 GHz)/p0 1.00
+  A fine two components, random RM 600 rad/m2, cells sigma   : fitted Theta_0 rms 2.327 deg; lambda->0 rms 2.338 deg; p(15 GHz)/p0 0.99
+  A wide uniform, RM gradient 300 rad/m2 per sigma           : fitted Theta_0 rms 0.059 deg; lambda->0 rms 0.000 deg; p(15 GHz)/p0 0.98
+  A wide uniform, random RM 600 rad/m2, cells sigma/3        : fitted Theta_0 rms 0.104 deg; lambda->0 rms 0.000 deg; p(15 GHz)/p0 0.92
+  A wide uniform, random RM 600 rad/m2, cells sigma          : fitted Theta_0 rms 0.182 deg; lambda->0 rms 0.000 deg; p(15 GHz)/p0 0.94
+  A wide two components, no screen                           : fitted Theta_0 rms 0.674 deg; lambda->0 rms 0.674 deg; p(15 GHz)/p0 1.00
+  A wide two components, random RM 600 rad/m2, cells sigma   : fitted Theta_0 rms 0.758 deg; lambda->0 rms 0.674 deg; p(15 GHz)/p0 0.82
+  B fine uniform, RM gradient 300 rad/m2 per sigma           : fitted Theta_0 rms 0.096 deg; lambda->0 rms 0.000 deg; p(15 GHz)/p0 0.98
+  B fine uniform, random RM 600 rad/m2, cells sigma/3        : fitted Theta_0 rms 0.206 deg; lambda->0 rms 0.000 deg; p(15 GHz)/p0 0.91
+  B fine uniform, random RM 600 rad/m2, cells sigma          : fitted Theta_0 rms 0.072 deg; lambda->0 rms 0.000 deg; p(15 GHz)/p0 0.97
+  B fine two components, no screen                           : fitted Theta_0 rms 2.037 deg; lambda->0 rms 2.037 deg; p(15 GHz)/p0 1.00
+  B fine two components, random RM 600 rad/m2, cells sigma   : fitted Theta_0 rms 2.105 deg; lambda->0 rms 2.037 deg; p(15 GHz)/p0 0.99
+  B wide uniform, RM gradient 300 rad/m2 per sigma           : fitted Theta_0 rms 0.049 deg; lambda->0 rms 0.000 deg; p(15 GHz)/p0 0.98
+  B wide uniform, random RM 600 rad/m2, cells sigma/3        : fitted Theta_0 rms 0.143 deg; lambda->0 rms 0.000 deg; p(15 GHz)/p0 0.90
+  B wide uniform, random RM 600 rad/m2, cells sigma          : fitted Theta_0 rms 0.134 deg; lambda->0 rms 0.000 deg; p(15 GHz)/p0 0.94
+  B wide two components, no screen                           : fitted Theta_0 rms 0.755 deg; lambda->0 rms 0.755 deg; p(15 GHz)/p0 1.00
+  B wide two components, random RM 600 rad/m2, cells sigma   : fitted Theta_0 rms 0.540 deg; lambda->0 rms 0.755 deg; p(15 GHz)/p0 0.82
+  C fine uniform, RM gradient 300 rad/m2 per sigma           : fitted Theta_0 rms 0.250 deg; lambda->0 rms 0.000 deg; p(15 GHz)/p0 0.98
+  C fine uniform, random RM 600 rad/m2, cells sigma/3        : fitted Theta_0 rms 0.395 deg; lambda->0 rms 0.000 deg; p(15 GHz)/p0 0.90
+  C fine uniform, random RM 600 rad/m2, cells sigma          : fitted Theta_0 rms 0.468 deg; lambda->0 rms 0.000 deg; p(15 GHz)/p0 0.94
+  C fine two components, no screen                           : fitted Theta_0 rms 3.221 deg; lambda->0 rms 3.221 deg; p(15 GHz)/p0 1.00
+  C fine two components, random RM 600 rad/m2, cells sigma   : fitted Theta_0 rms 3.005 deg; lambda->0 rms 3.221 deg; p(15 GHz)/p0 0.93
+  C wide uniform, RM gradient 300 rad/m2 per sigma           : fitted Theta_0 rms 0.068 deg; lambda->0 rms 0.000 deg; p(15 GHz)/p0 0.98
+  C wide uniform, random RM 600 rad/m2, cells sigma/3        : fitted Theta_0 rms 0.201 deg; lambda->0 rms 0.000 deg; p(15 GHz)/p0 0.92
+  C wide uniform, random RM 600 rad/m2, cells sigma          : fitted Theta_0 rms 0.112 deg; lambda->0 rms 0.000 deg; p(15 GHz)/p0 0.95
+  C wide two components, no screen                           : fitted Theta_0 rms 0.944 deg; lambda->0 rms 0.944 deg; p(15 GHz)/p0 1.00
+  C wide two components, random RM 600 rad/m2, cells sigma   : fitted Theta_0 rms 0.885 deg; lambda->0 rms 0.944 deg; p(15 GHz)/p0 1.02
+  D fine uniform, RM gradient 300 rad/m2 per sigma           : fitted Theta_0 rms 0.230 deg; lambda->0 rms 0.000 deg; p(15 GHz)/p0 0.98
+  D fine uniform, random RM 600 rad/m2, cells sigma/3        : fitted Theta_0 rms 0.217 deg; lambda->0 rms 0.000 deg; p(15 GHz)/p0 0.91
+  D fine uniform, random RM 600 rad/m2, cells sigma          : fitted Theta_0 rms 0.383 deg; lambda->0 rms 0.000 deg; p(15 GHz)/p0 0.92
+  D fine two components, no screen                           : fitted Theta_0 rms 3.264 deg; lambda->0 rms 3.264 deg; p(15 GHz)/p0 1.00
+  D fine two components, random RM 600 rad/m2, cells sigma   : fitted Theta_0 rms 3.189 deg; lambda->0 rms 3.264 deg; p(15 GHz)/p0 1.00
+  D wide uniform, RM gradient 300 rad/m2 per sigma           : fitted Theta_0 rms 0.061 deg; lambda->0 rms 0.000 deg; p(15 GHz)/p0 0.98
+  D wide uniform, random RM 600 rad/m2, cells sigma/3        : fitted Theta_0 rms 0.191 deg; lambda->0 rms 0.000 deg; p(15 GHz)/p0 0.91
+  D wide uniform, random RM 600 rad/m2, cells sigma          : fitted Theta_0 rms 0.180 deg; lambda->0 rms 0.000 deg; p(15 GHz)/p0 0.94
+  D wide two components, no screen                           : fitted Theta_0 rms 0.848 deg; lambda->0 rms 0.848 deg; p(15 GHz)/p0 1.00
+  D wide two components, random RM 600 rad/m2, cells sigma   : fitted Theta_0 rms 0.988 deg; lambda->0 rms 0.848 deg; p(15 GHz)/p0 0.88
+[faraday] 63 s
+  ordered_two       C(s/R_E): 0.25: 0.33 [0.20-0.58]  0.5: 0.59 [0.41-0.95]  1: 0.80 [0.64-1.10]  2: 0.90 [0.63-1.12]  4: 0.98 [0.83-1.05]  8: 0.98 [0.74-1.08]
+                    static/inst vs L/s: 0.013: 1.00  0.025: 1.00  0.05: 1.00  0.1: 1.00  0.2: 1.00  0.4: 0.99  0.79: 0.98  1.6: 0.96  3.2: 0.90  6.5: 0.78
+  ordered_gradient  C(s/R_E): 0.25: 0.21 [0.12-0.36]  0.5: 0.45 [0.27-0.80]  1: 0.72 [0.51-1.08]  2: 0.86 [0.72-1.06]  4: 0.94 [0.82-1.03]  8: 0.99 [0.85-1.09]
+                    static/inst vs L/s: 0.013: 1.00  0.025: 1.00  0.05: 1.00  0.1: 1.00  0.2: 1.00  0.4: 0.99  0.79: 0.97  1.6: 0.93  3.2: 0.83  6.5: 0.68
+  tangled_thick     C(s/R_E): 0.25: 0.17 [0.06-0.33]  0.5: 0.41 [0.19-0.83]  1: 0.66 [0.35-0.96]  2: 0.84 [0.56-1.14]
+                    static/inst vs L/s: 0.05: 0.97  0.1: 0.96  0.2: 0.95  0.4: 0.93  0.79: 0.89  1.6: 0.81  3.2: 0.71  6.5: 0.58
+  tangled_thin      C(s/R_E): 0.25: 0.26 [0.14-0.48]  1: 0.69 [0.56-0.95]
+                    static/inst vs L/s: 0.1: 0.96  0.2: 0.95  0.4: 0.94  0.79: 0.91  1.6: 0.84  3.2: 0.77  6.5: 0.64
+  ordered_two       static A/B/C/D (deg), f* 0.2, 0.3 Msun, 600 km/s: sigma 0.01 pc: 1.83/1.83/1.89/2.17;  sigma 0.1 pc: 0.216/0.216/0.224/0.256;  sigma 1 pc: 0.0217/0.0218/0.0225/0.0258
+  ordered_gradient  static A/B/C/D (deg), f* 0.2, 0.3 Msun, 600 km/s: sigma 0.01 pc: 2.36/2.33/2.44/2.76;  sigma 0.1 pc: 0.304/0.3/0.314/0.355;  sigma 1 pc: 0.0305/0.0301/0.0315/0.0357
+  tangled_thick     static A/B/C/D (deg), f* 0.2, 0.3 Msun, 600 km/s: sigma 0.01 pc: 7.21/7.08/7.45/8.4;  sigma 0.1 pc: 1.66/1.63/1.72/1.94;  sigma 1 pc: 0.187/0.184/0.193/0.218
+  tangled_thin      static A/B/C/D (deg), f* 0.2, 0.3 Msun, 600 km/s: sigma 0.01 pc: 9.37/9.26/9.7/11;  sigma 0.1 pc: 7.44/7.36/7.71/8.75;  sigma 1 pc: 1.16/1.15/1.2/1.37
+  cut-outs written; uniform control max |dTheta| (deg): {'A': 2.1762331316893015e-14, 'D': 3.061200110673207e-14}

@@ -1,0 +1,285 @@
+[1/144] V2 session change only       seed 760000 q +0.4666 +- 0.0693  53 s  elapsed 0.0 min
+[2/144] V3 complexity only           seed 760000 q +0.3966 +- 0.0613  31 s  elapsed 0.0 min
+[3/144] R0 validated family          seed 760000 q +0.3090 +- 0.0613  30 s  elapsed 0.0 min
+[4/144] R1 wrong session split (5 GH seed 760000 q +0.8201 +- 0.0639  64 s  elapsed 0.0 min
+[5/144] R2 strong near-degenerate co seed 760000 q +0.3334 +- 0.0588  46 s  elapsed 0.0 min
+[6/144] R3 session 30 + complexity 0 seed 760000 q +1.4103 +- 0.0570  41 s  elapsed 0.0 min
+[7/144] V2 session change only       seed 760001 q +0.2065 +- 0.0695  62 s  elapsed 0.0 min
+[8/144] V3 complexity only           seed 760001 q +0.2217 +- 0.0693  40 s  elapsed 0.0 min
+[9/144] R0 validated family          seed 760001 q +0.4510 +- 0.0686  27 s  elapsed 0.0 min
+[10/144] R1 wrong session split (5 GH seed 760001 q +0.2830 +- 0.0636  93 s  elapsed 0.0 min
+[11/144] R2 strong near-degenerate co seed 760001 q +0.1563 +- 0.0534  43 s  elapsed 0.0 min
+[12/144] R3 session 30 + complexity 0 seed 760001 q +0.7101 +- 0.0592  17 s  elapsed 0.0 min
+[13/144] V2 session change only       seed 760002 q +0.1687 +- 0.0708  65 s  elapsed 0.0 min
+[14/144] V3 complexity only           seed 760002 q +0.1737 +- 0.0643  40 s  elapsed 0.0 min
+[15/144] R0 validated family          seed 760002 q +0.0942 +- 0.0601  30 s  elapsed 0.0 min
+[16/144] R1 wrong session split (5 GH seed 760002 q +0.4251 +- 0.0629  60 s  elapsed 0.0 min
+[17/144] R2 strong near-degenerate co seed 760002 q +0.1406 +- 0.0570  36 s  elapsed 0.0 min
+[18/144] R3 session 30 + complexity 0 seed 760002 q +0.0777 +- 0.0559  36 s  elapsed 0.0 min
+[19/144] V2 session change only       seed 760003 q +0.1509 +- 0.0706  49 s  elapsed 0.0 min
+[20/144] V3 complexity only           seed 760003 q +0.1938 +- 0.0629  33 s  elapsed 0.0 min
+[21/144] R0 validated family          seed 760003 q +0.2998 +- 0.0643  29 s  elapsed 0.0 min
+[22/144] R1 wrong session split (5 GH seed 760003 q -0.3090 +- 0.0637  87 s  elapsed 0.0 min
+[23/144] R2 strong near-degenerate co seed 760003 q +0.2050 +- 0.0616  44 s  elapsed 0.0 min
+[24/144] R3 session 30 + complexity 0 seed 760003 q +0.2441 +- 0.0584  46 s  elapsed 0.0 min
+[25/144] V2 session change only       seed 760004 q +0.2829 +- 0.0705  61 s  elapsed 0.0 min
+[26/144] V3 complexity only           seed 760004 q +0.1562 +- 0.0632  29 s  elapsed 0.0 min
+[27/144] R0 session and complexity to seed 760004 q +0.3578 +- 0.0639  29 s  elapsed 0.0 min
+[28/144] R1 wrong session split (5 GH seed 760004 q +0.2645 +- 0.0631  78 s  elapsed 0.0 min
+[29/144] R2 strong near-degenerate co seed 760004 q +0.2008 +- 0.0536  46 s  elapsed 0.0 min
+[30/144] R3 session 30 + complexity 0 seed 760004 q +0.2306 +- 0.0575  25 s  elapsed 0.0 min
+[31/144] V2 session change only       seed 760005 q +0.1337 +- 0.0689  84 s  elapsed 0.0 min
+[32/144] V3 complexity only           seed 760005 q +0.1196 +- 0.0632  28 s  elapsed 0.0 min
+[33/144] R0 session and complexity to seed 760005 q +0.2191 +- 0.0711  27 s  elapsed 0.0 min
+[34/144] R1 wrong session split (5 GH seed 760005 q +0.0673 +- 0.0665  46 s  elapsed 0.0 min
+[35/144] R2 strong near-degenerate co seed 760005 q +0.1516 +- 0.0602  47 s  elapsed 0.0 min
+[36/144] R3 session 30 + complexity 0 seed 760005 q +0.3441 +- 0.0623  35 s  elapsed 0.0 min
+[37/144] V2 session change only       seed 760006 q +0.1811 +- 0.0686  54 s  elapsed 0.0 min
+[38/144] V3 complexity only           seed 760006 q +0.2177 +- 0.0686  49 s  elapsed 0.0 min
+[39/144] R0 session and complexity to seed 760006 q +0.1450 +- 0.0602  22 s  elapsed 0.0 min
+[40/144] R1 wrong session split (5 GH seed 760006 q +0.0747 +- 0.0632  58 s  elapsed 0.0 min
+[41/144] R2 strong near-degenerate co seed 760006 q +0.2059 +- 0.0539  43 s  elapsed 0.0 min
+[42/144] R3 session 30 + complexity 0 seed 760006 q -0.6973 +- 0.0623  30 s  elapsed 0.0 min
+[43/144] V2 session change only       seed 760007 q +0.1361 +- 0.0700  57 s  elapsed 0.0 min
+[44/144] V3 complexity only           seed 760007 q +0.2487 +- 0.0656  31 s  elapsed 0.0 min
+[45/144] R0 session and complexity to seed 760007 q +0.2470 +- 0.0646  33 s  elapsed 0.0 min
+[46/144] R1 wrong session split (5 GH seed 760007 q -0.0801 +- 0.0640  77 s  elapsed 0.0 min
+[47/144] R2 strong near-degenerate co seed 760007 q +0.1609 +- 0.0578  41 s  elapsed 0.0 min
+[48/144] R3 session 30 + complexity 0 seed 760007 q -0.4640 +- 0.0577  27 s  elapsed 0.0 min
+[49/144] V2 session change only       seed 760008 q +0.2200 +- 0.0688  66 s  elapsed 1.1 min
+[50/144] V3 complexity only           seed 760008 q +0.2016 +- 0.0643  32 s  elapsed 1.6 min
+[51/144] R0 session and complexity to seed 760008 q +0.3876 +- 0.0633  50 s  elapsed 2.5 min
+[52/144] R1 wrong session split (5 GH seed 760008 q +0.5000 +- 0.0660  63 s  elapsed 3.5 min
+[53/144] R2 strong near-degenerate co seed 760008 q +0.2283 +- 0.0517  35 s  elapsed 4.1 min
+[54/144] R3 session 30 + complexity 0 seed 760008 q +0.7095 +- 0.0572  40 s  elapsed 4.8 min
+[55/144] V2 session change only       seed 760009 q +0.2483 +- 0.0679  66 s  elapsed 5.9 min
+[56/144] V3 complexity only           seed 760009 q +0.2139 +- 0.0651  41 s  elapsed 6.6 min
+[57/144] R0 session and complexity to seed 760009 q +0.2416 +- 0.0624  34 s  elapsed 7.1 min
+[58/144] R1 wrong session split (5 GH seed 760009 q +0.1898 +- 0.0656  67 s  elapsed 8.3 min
+[59/144] R2 strong near-degenerate co seed 760009 q +0.2106 +- 0.0530  52 s  elapsed 9.1 min
+[60/144] R3 session 30 + complexity 0 seed 760009 q +0.3693 +- 0.0626  40 s  elapsed 9.8 min
+[61/144] V2 session change only       seed 760010 q +0.3103 +- 0.0684  66 s  elapsed 10.9 min
+[62/144] V3 complexity only           seed 760010 q +0.2156 +- 0.0619  43 s  elapsed 11.6 min
+[63/144] R0 session and complexity to seed 760010 q +0.4671 +- 0.0671  44 s  elapsed 12.3 min
+[1/144] V2 session change only       seed 760000 q +0.4666 +- 0.0693  53 s  elapsed 0.0 min
+[2/144] V3 complexity only           seed 760000 q +0.3966 +- 0.0613  31 s  elapsed 0.0 min
+[3/144] R0 validated family          seed 760000 q +0.3090 +- 0.0613  30 s  elapsed 0.0 min
+[4/144] R1 wrong session split (5 GH seed 760000 q +0.8201 +- 0.0639  64 s  elapsed 0.0 min
+[5/144] R2 strong near-degenerate co seed 760000 q +0.3334 +- 0.0588  46 s  elapsed 0.0 min
+[6/144] R3 session 30 + complexity 0 seed 760000 q +1.4103 +- 0.0570  41 s  elapsed 0.0 min
+[7/144] V2 session change only       seed 760001 q +0.2065 +- 0.0695  62 s  elapsed 0.0 min
+[8/144] V3 complexity only           seed 760001 q +0.2217 +- 0.0693  40 s  elapsed 0.0 min
+[9/144] R0 validated family          seed 760001 q +0.4510 +- 0.0686  27 s  elapsed 0.0 min
+[10/144] R1 wrong session split (5 GH seed 760001 q +0.2830 +- 0.0636  93 s  elapsed 0.0 min
+[11/144] R2 strong near-degenerate co seed 760001 q +0.1563 +- 0.0534  43 s  elapsed 0.0 min
+[12/144] R3 session 30 + complexity 0 seed 760001 q +0.7101 +- 0.0592  17 s  elapsed 0.0 min
+[13/144] V2 session change only       seed 760002 q +0.1687 +- 0.0708  65 s  elapsed 0.0 min
+[14/144] V3 complexity only           seed 760002 q +0.1737 +- 0.0643  40 s  elapsed 0.0 min
+[15/144] R0 validated family          seed 760002 q +0.0942 +- 0.0601  30 s  elapsed 0.0 min
+[16/144] R1 wrong session split (5 GH seed 760002 q +0.4251 +- 0.0629  60 s  elapsed 0.0 min
+[17/144] R2 strong near-degenerate co seed 760002 q +0.1406 +- 0.0570  36 s  elapsed 0.0 min
+[18/144] R3 session 30 + complexity 0 seed 760002 q +0.0777 +- 0.0559  36 s  elapsed 0.0 min
+[19/144] V2 session change only       seed 760003 q +0.1509 +- 0.0706  49 s  elapsed 0.0 min
+[20/144] V3 complexity only           seed 760003 q +0.1938 +- 0.0629  33 s  elapsed 0.0 min
+[21/144] R0 validated family          seed 760003 q +0.2998 +- 0.0643  29 s  elapsed 0.0 min
+[22/144] R1 wrong session split (5 GH seed 760003 q -0.3090 +- 0.0637  87 s  elapsed 0.0 min
+[23/144] R2 strong near-degenerate co seed 760003 q +0.2050 +- 0.0616  44 s  elapsed 0.0 min
+[24/144] R3 session 30 + complexity 0 seed 760003 q +0.2441 +- 0.0584  46 s  elapsed 0.0 min
+[25/144] V2 session change only       seed 760004 q +0.2829 +- 0.0705  61 s  elapsed 0.0 min
+[26/144] V3 complexity only           seed 760004 q +0.1562 +- 0.0632  29 s  elapsed 0.0 min
+[27/144] R0 session and complexity to seed 760004 q +0.3578 +- 0.0639  29 s  elapsed 0.0 min
+[28/144] R1 wrong session split (5 GH seed 760004 q +0.2645 +- 0.0631  78 s  elapsed 0.0 min
+[29/144] R2 strong near-degenerate co seed 760004 q +0.2008 +- 0.0536  46 s  elapsed 0.0 min
+[30/144] R3 session 30 + complexity 0 seed 760004 q +0.2306 +- 0.0575  25 s  elapsed 0.0 min
+[31/144] V2 session change only       seed 760005 q +0.1337 +- 0.0689  84 s  elapsed 0.0 min
+[32/144] V3 complexity only           seed 760005 q +0.1196 +- 0.0632  28 s  elapsed 0.0 min
+[33/144] R0 session and complexity to seed 760005 q +0.2191 +- 0.0711  27 s  elapsed 0.0 min
+[34/144] R1 wrong session split (5 GH seed 760005 q +0.0673 +- 0.0665  46 s  elapsed 0.0 min
+[35/144] R2 strong near-degenerate co seed 760005 q +0.1516 +- 0.0602  47 s  elapsed 0.0 min
+[36/144] R3 session 30 + complexity 0 seed 760005 q +0.3441 +- 0.0623  35 s  elapsed 0.0 min
+[37/144] V2 session change only       seed 760006 q +0.1811 +- 0.0686  54 s  elapsed 0.0 min
+[38/144] V3 complexity only           seed 760006 q +0.2177 +- 0.0686  49 s  elapsed 0.0 min
+[39/144] R0 session and complexity to seed 760006 q +0.1450 +- 0.0602  22 s  elapsed 0.0 min
+[40/144] R1 wrong session split (5 GH seed 760006 q +0.0747 +- 0.0632  58 s  elapsed 0.0 min
+[41/144] R2 strong near-degenerate co seed 760006 q +0.2059 +- 0.0539  43 s  elapsed 0.0 min
+[42/144] R3 session 30 + complexity 0 seed 760006 q -0.6973 +- 0.0623  30 s  elapsed 0.0 min
+[43/144] V2 session change only       seed 760007 q +0.1361 +- 0.0700  57 s  elapsed 0.0 min
+[44/144] V3 complexity only           seed 760007 q +0.2487 +- 0.0656  31 s  elapsed 0.0 min
+[45/144] R0 session and complexity to seed 760007 q +0.2470 +- 0.0646  33 s  elapsed 0.0 min
+[46/144] R1 wrong session split (5 GH seed 760007 q -0.0801 +- 0.0640  77 s  elapsed 0.0 min
+[47/144] R2 strong near-degenerate co seed 760007 q +0.1609 +- 0.0578  41 s  elapsed 0.0 min
+[48/144] R3 session 30 + complexity 0 seed 760007 q -0.4640 +- 0.0577  27 s  elapsed 0.0 min
+[49/144] V2 session change only       seed 760008 q +0.2200 +- 0.0688  66 s  elapsed 0.0 min
+[50/144] V3 complexity only           seed 760008 q +0.2016 +- 0.0643  32 s  elapsed 0.0 min
+[51/144] R0 session and complexity to seed 760008 q +0.3876 +- 0.0633  50 s  elapsed 0.0 min
+[52/144] R1 wrong session split (5 GH seed 760008 q +0.5000 +- 0.0660  63 s  elapsed 0.0 min
+[53/144] R2 strong near-degenerate co seed 760008 q +0.2283 +- 0.0517  35 s  elapsed 0.0 min
+[54/144] R3 session 30 + complexity 0 seed 760008 q +0.7095 +- 0.0572  40 s  elapsed 0.0 min
+[55/144] V2 session change only       seed 760009 q +0.2483 +- 0.0679  66 s  elapsed 0.0 min
+[56/144] V3 complexity only           seed 760009 q +0.2139 +- 0.0651  41 s  elapsed 0.0 min
+[57/144] R0 session and complexity to seed 760009 q +0.2416 +- 0.0624  34 s  elapsed 0.0 min
+[58/144] R1 wrong session split (5 GH seed 760009 q +0.1898 +- 0.0656  67 s  elapsed 0.0 min
+[59/144] R2 strong near-degenerate co seed 760009 q +0.2106 +- 0.0530  52 s  elapsed 0.0 min
+[60/144] R3 session 30 + complexity 0 seed 760009 q +0.3693 +- 0.0626  40 s  elapsed 0.0 min
+[61/144] V2 session change only       seed 760010 q +0.3103 +- 0.0684  66 s  elapsed 0.0 min
+[62/144] V3 complexity only           seed 760010 q +0.2156 +- 0.0619  43 s  elapsed 0.0 min
+[63/144] R0 session and complexity to seed 760010 q +0.4671 +- 0.0671  44 s  elapsed 0.0 min
+[64/144] R1 wrong session split (5 GH seed 760010 q +0.4681 +- 0.0633  80 s  elapsed 1.3 min
+[65/144] R2 strong near-degenerate co seed 760010 q +0.2543 +- 0.0497  33 s  elapsed 1.9 min
+[66/144] R3 session 30 + complexity 0 seed 760010 q +0.3737 +- 0.0572  30 s  elapsed 2.4 min
+[67/144] V2 session change only       seed 760011 q +0.1518 +- 0.0717  48 s  elapsed 3.2 min
+[68/144] V3 complexity only           seed 760011 q +0.2624 +- 0.0611  29 s  elapsed 3.7 min
+[69/144] R0 session and complexity to seed 760011 q +0.2069 +- 0.0653  33 s  elapsed 4.2 min
+[70/144] R1 wrong session split (5 GH seed 760011 q -0.1979 +- 0.0640  62 s  elapsed 5.2 min
+[71/144] R2 strong near-degenerate co seed 760011 q +0.2181 +- 0.0603  40 s  elapsed 5.9 min
+[72/144] R3 session 30 + complexity 0 seed 760011 q +0.2824 +- 0.0584  34 s  elapsed 6.5 min
+[73/144] V2 session change only       seed 760012 q +0.2277 +- 0.0694  57 s  elapsed 7.4 min
+[74/144] V3 complexity only           seed 760012 q +0.1818 +- 0.0642  24 s  elapsed 7.8 min
+[75/144] R0 session and complexity to seed 760012 q -0.0240 +- 0.0651  25 s  elapsed 8.2 min
+[76/144] R1 wrong session split (5 GH seed 760012 q +0.3956 +- 0.0626  59 s  elapsed 9.2 min
+[77/144] R2 strong near-degenerate co seed 760012 q +0.2381 +- 0.0553  40 s  elapsed 9.9 min
+[78/144] R3 session 30 + complexity 0 seed 760012 q -0.4249 +- 0.0598  32 s  elapsed 10.4 min
+[79/144] V2 session change only       seed 760013 q +0.2638 +- 0.0688  45 s  elapsed 11.2 min
+[80/144] V3 complexity only           seed 760013 q +0.2590 +- 0.0658  35 s  elapsed 11.8 min
+[81/144] R0 session and complexity to seed 760013 q +0.1678 +- 0.0677  26 s  elapsed 12.2 min
+[82/144] R1 wrong session split (5 GH seed 760013 q +0.4484 +- 0.0639  44 s  elapsed 12.9 min
+[83/144] R2 strong near-degenerate co seed 760013 q +0.2432 +- 0.0504  41 s  elapsed 13.6 min
+[84/144] R3 session 30 + complexity 0 seed 760013 q +0.1423 +- 0.0598  34 s  elapsed 14.2 min
+[85/144] V2 session change only       seed 760014 q +0.1870 +- 0.0672  43 s  elapsed 14.9 min
+[86/144] V3 complexity only           seed 760014 q +0.2501 +- 0.0616  31 s  elapsed 15.4 min
+[87/144] R0 session and complexity to seed 760014 q +0.2285 +- 0.0603  35 s  elapsed 16.0 min
+[88/144] R1 wrong session split (5 GH seed 760014 q +0.0070 +- 0.0626  61 s  elapsed 17.0 min
+[89/144] R2 strong near-degenerate co seed 760014 q +0.1789 +- 0.0514  43 s  elapsed 17.7 min
+[90/144] R3 session 30 + complexity 0 seed 760014 q -0.3390 +- 0.0592  32 s  elapsed 18.3 min
+[91/144] V2 session change only       seed 760015 q +0.1716 +- 0.0676  48 s  elapsed 19.1 min
+[92/144] V3 complexity only           seed 760015 q +0.2168 +- 0.0623  27 s  elapsed 19.5 min
+[93/144] R0 session and complexity to seed 760015 q +0.3956 +- 0.0645  27 s  elapsed 20.0 min
+[94/144] R1 wrong session split (5 GH seed 760015 q -0.3023 +- 0.0631  73 s  elapsed 21.2 min
+[95/144] R2 strong near-degenerate co seed 760015 q +0.1676 +- 0.0555  42 s  elapsed 21.9 min
+[96/144] R3 session 30 + complexity 0 seed 760015 q +0.5933 +- 0.0565  20 s  elapsed 22.2 min
+[97/144] V2 session change only       seed 760016 q +0.3649 +- 0.0692  48 s  elapsed 23.0 min
+[98/144] V3 complexity only           seed 760016 q +0.2572 +- 0.0636  38 s  elapsed 23.6 min
+[99/144] R0 session and complexity to seed 760016 q +0.0998 +- 0.0645  34 s  elapsed 24.2 min
+[100/144] R1 wrong session split (5 GH seed 760016 q +0.4541 +- 0.0632  50 s  elapsed 25.0 min
+[101/144] R2 strong near-degenerate co seed 760016 q +0.2873 +- 0.0550  37 s  elapsed 25.7 min
+[102/144] R3 session 30 + complexity 0 seed 760016 q +0.5662 +- 0.0585  22 s  elapsed 26.0 min
+[103/144] V2 session change only       seed 760017 q +0.2720 +- 0.0675  49 s  elapsed 26.8 min
+[104/144] V3 complexity only           seed 760017 q +0.1495 +- 0.0625  28 s  elapsed 27.3 min
+[105/144] R0 session and complexity to seed 760017 q +0.0537 +- 0.0617  36 s  elapsed 27.9 min
+[106/144] R1 wrong session split (5 GH seed 760017 q +0.5945 +- 0.0632  65 s  elapsed 29.0 min
+[107/144] R2 strong near-degenerate co seed 760017 q +0.1682 +- 0.0504  36 s  elapsed 29.6 min
+[108/144] R3 session 30 + complexity 0 seed 760017 q -0.0759 +- 0.0560  22 s  elapsed 30.0 min
+[109/144] V2 session change only       seed 760018 q +0.2382 +- 0.0708  49 s  elapsed 30.8 min
+[110/144] V3 complexity only           seed 760018 q +0.1776 +- 0.0652  24 s  elapsed 31.2 min
+[111/144] R0 session and complexity to seed 760018 q +0.1799 +- 0.0656  29 s  elapsed 31.7 min
+[112/144] R1 wrong session split (5 GH seed 760018 q +0.1183 +- 0.0653  63 s  elapsed 32.7 min
+[113/144] R2 strong near-degenerate co seed 760018 q +0.3533 +- 0.0582  34 s  elapsed 33.3 min
+[114/144] R3 session 30 + complexity 0 seed 760018 q +0.1584 +- 0.0563  35 s  elapsed 33.9 min
+[115/144] V2 session change only       seed 760019 q +0.4419 +- 0.0691  64 s  elapsed 34.9 min
+[116/144] V3 complexity only           seed 760019 q +0.2783 +- 0.0658  26 s  elapsed 35.4 min
+[117/144] R0 session and complexity to seed 760019 q +0.2097 +- 0.0685  36 s  elapsed 36.0 min
+[118/144] R1 wrong session split (5 GH seed 760019 q +0.5505 +- 0.0645  44 s  elapsed 36.7 min
+[119/144] R2 strong near-degenerate co seed 760019 q +0.2780 +- 0.0531  26 s  elapsed 37.2 min
+[120/144] R3 session 30 + complexity 0 seed 760019 q +0.1549 +- 0.0588  31 s  elapsed 37.7 min
+[121/144] V2 session change only       seed 760020 q +0.1514 +- 0.0681  578 s  elapsed 47.3 min
+[122/144] V3 complexity only           seed 760020 q +0.1811 +- 0.0642  27 s  elapsed 47.8 min
+[123/144] R0 session and complexity to seed 760020 q +0.1334 +- 0.0627  35 s  elapsed 48.3 min
+[124/144] R1 wrong session split (5 GH seed 760020 q +0.1338 +- 0.0629  199 s  elapsed 51.7 min
+[125/144] R2 strong near-degenerate co seed 760020 q +0.1645 +- 0.0542  43 s  elapsed 52.4 min
+[126/144] R3 session 30 + complexity 0 seed 760020 q +0.4877 +- 0.0550  21 s  elapsed 52.7 min
+[127/144] V2 session change only       seed 760021 q +0.1335 +- 0.0717  55 s  elapsed 53.6 min
+[128/144] V3 complexity only           seed 760021 q +0.1712 +- 0.0645  27 s  elapsed 54.1 min
+[129/144] R0 session and complexity to seed 760021 q +0.3914 +- 0.0617  37 s  elapsed 54.7 min
+[130/144] R1 wrong session split (5 GH seed 760021 q +0.2787 +- 0.0636  44 s  elapsed 55.4 min
+[131/144] R2 strong near-degenerate co seed 760021 q +0.1866 +- 0.0544  44 s  elapsed 56.2 min
+[132/144] R3 session 30 + complexity 0 seed 760021 q +0.4400 +- 0.0597  34 s  elapsed 56.7 min
+[133/144] V2 session change only       seed 760022 q +0.2204 +- 0.0711  44 s  elapsed 57.5 min
+[134/144] V3 complexity only           seed 760022 q +0.2277 +- 0.0623  23 s  elapsed 57.8 min
+[135/144] R0 session and complexity to seed 760022 q +0.4980 +- 0.0652  29 s  elapsed 58.3 min
+[136/144] R1 wrong session split (5 GH seed 760022 q +0.6480 +- 0.0634  44 s  elapsed 59.1 min
+[137/144] R2 strong near-degenerate co seed 760022 q +0.1232 +- 0.0620  42 s  elapsed 59.8 min
+[138/144] R3 session 30 + complexity 0 seed 760022 q +1.3491 +- 0.0594  35 s  elapsed 60.3 min
+[139/144] V2 session change only       seed 760023 q +0.1998 +- 0.0676  47 s  elapsed 61.1 min
+[140/144] V3 complexity only           seed 760023 q +0.2168 +- 0.0649  26 s  elapsed 61.6 min
+[141/144] R0 session and complexity to seed 760023 q +0.0918 +- 0.0649  31 s  elapsed 62.1 min
+[142/144] R1 wrong session split (5 GH seed 760023 q -0.3187 +- 0.0624  40 s  elapsed 62.7 min
+[143/144] R2 strong near-degenerate co seed 760023 q +0.2837 +- 0.0533  37 s  elapsed 63.4 min
+[144/144] R3 session 30 + complexity 0 seed 760023 q +0.0049 +- 0.0629  34 s  elapsed 63.9 min
+{
+ "truth_deg": 0.20905375191991882,
+ "noise": "thermal, 4 h per band per epoch, S+C+X+Ku, 12 epochs",
+ "cases": {
+  "V2 session change only": {
+   "n": 24,
+   "n_failed": 0,
+   "bias_deg": 0.02131590555722085,
+   "bias_err_deg": 0.01858407391175759,
+   "scatter_deg": 0.09104299685194933,
+   "median_err_deg": 0.06915943604851457,
+   "rms_pull": 1.3227356260391607,
+   "cov68": 0.6666666666666666,
+   "cov95": 0.875,
+   "frac_cx_selected": 0.02517361111111111
+  },
+  "V3 complexity only": {
+   "n": 24,
+   "n_failed": 0,
+   "bias_deg": 0.007134412833892684,
+   "bias_err_deg": 0.011280732196933308,
+   "scatter_deg": 0.05526407561494416,
+   "median_err_deg": 0.06423501774129718,
+   "rms_pull": 0.8733771399451831,
+   "cov68": 0.875,
+   "cov95": 0.9583333333333334,
+   "frac_cx_selected": 0.8420138888888888
+  },
+  "R0 session and complexity together": {
+   "n": 24,
+   "n_failed": 0,
+   "bias_deg": 0.03476786819810454,
+   "bias_err_deg": 0.028632892694611323,
+   "scatter_deg": 0.14027195392332364,
+   "median_err_deg": 0.064507980372479,
+   "rms_pull": 2.1872857998001094,
+   "cov68": 0.3333333333333333,
+   "cov95": 0.625,
+   "frac_cx_selected": 0.8012152777777777
+  },
+  "R1 wrong session split (5 GHz)": {
+   "n": 24,
+   "n_failed": 0,
+   "bias_deg": 0.02067904573266313,
+   "bias_err_deg": 0.06505033826734687,
+   "scatter_deg": 0.3186802727008844,
+   "median_err_deg": 0.06348928284953137,
+   "rms_pull": 4.92013433507941,
+   "cov68": 0.08333333333333333,
+   "cov95": 0.25,
+   "frac_cx_selected": 0.3984375
+  },
+  "R2 strong near-degenerate component": {
+   "n": 24,
+   "n_failed": 0,
+   "bias_deg": 0.005049739426360111,
+   "bias_err_deg": 0.012334072248827892,
+   "scatter_deg": 0.060424366920501134,
+   "median_err_deg": 0.05430259478389459,
+   "rms_pull": 1.0487024448425588,
+   "cov68": 0.7083333333333334,
+   "cov95": 0.9166666666666666,
+   "frac_cx_selected": 0.5868055555555555
+  },
+  "R3 session 30 + complexity 0.3/300": {
+   "n": 24,
+   "n_failed": 0,
+   "bias_deg": 0.06791864688013166,
+   "bias_err_deg": 0.10201404595603669,
+   "scatter_deg": 0.4997647183782472,
+   "median_err_deg": 0.05843480443799733,
+   "rms_pull": 8.408971195751924,
+   "cov68": 0.16666666666666666,
+   "cov95": 0.25,
+   "frac_cx_selected": 0.8802083333333334
+  }
+ }
+}

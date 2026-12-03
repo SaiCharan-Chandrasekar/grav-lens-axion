@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite the paper, this repository and, for the population banks, the Zenodo record."
+title: "gravlensax: axion-string birefringence in gravitationally lensed radio quasars (CLASS B1152+199 and CLASS B1608+656)"
+type: software
+authors:
+  - family-names: Chandrasekar
+    given-names: Sai Charan
+    affiliation: "Oklahoma State University"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-03"
+repository-code: "https://github.com/SaiCharan-Chandrasekar/grav-lens-axion"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24803299"
+    description: "Population banks of the survey analysis (Zenodo, CC BY 4.0)"
+keywords:
+  - axion strings
+  - cosmic birefringence
+  - gravitational lensing
+  - radio polarimetry
+  - CLASS B1152+199
+  - CLASS B1608+656

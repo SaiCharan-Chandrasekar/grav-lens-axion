@@ -1,0 +1,6 @@
+[hpc_env] python: <package>/.venv/bin/python3 (3.13.18 numpy 2.4.6 astropy 7.2.1)
+[hpc_run] Wed Nov 25 19:29:21 CST 2026 on n012.cluster: python3 run_population.py --designs N100_t16 N400_t4 N1600_t1 N1500_t16 --stage freeze
+[N100_t16] FROZEN T_0 threshold 7.710 (set by moderate; clean 6.110 [6.02, 6.24] n=75000, moderate 7.710 [7.63, 7.84] n=75000)
+[N400_t4] FROZEN T_0 threshold 9.303 (set by moderate; clean 6.964 [6.84, 7.19] n=75000, moderate 9.303 [9.21, 9.47] n=75000)
+[N1600_t1] FROZEN T_0 threshold 10.273 (set by moderate; clean 8.292 [8.16, 8.46] n=75000, moderate 10.273 [10.20, 10.42] n=75000)
+[N1500_t16] FROZEN T_0 threshold 10.620 (set by moderate; clean 8.985 [8.89, 9.15] n=75000, moderate 10.620 [10.56, 10.74] n=75000, adverse 10.159 [9.98, 10.29] n=75000)

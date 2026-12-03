@@ -1,0 +1,6 @@
+[hpc_env] python: <package>/.venv/bin/python3 (3.13.18 numpy 2.4.6 astropy 7.2.1)
+[hpc_run] Wed Nov 25 11:46:19 CST 2026 on n064.cluster: python3 run_population.py --designs N100_t16 N400_t4 N1600_t1 N1500_t16 --stage cal --chunk-index 0 && python3 run_population.py --designs N100_t16 N400_t4 N1600_t1 N1500_t16 --stage cal --chunk-index 1 && python3 run_population.py --designs N100_t16 N400_t4 N1600_t1 N1500_t16 --stage cal --chunk-index 2 && python3 run_population.py --designs N100_t16 N400_t4 N1600_t1 N1500_t16 --stage cal --chunk-index 3
+cal-clean_0000 0.0 s
+cal-moderate_0000 64.2 s
+cal-clean_0000 272.7 s
+cal-moderate_0000 473.7 s

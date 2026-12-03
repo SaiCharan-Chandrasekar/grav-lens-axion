@@ -1,0 +1,78 @@
+{
+ "truth_deg": 0.20905375191991882,
+ "noise": "thermal, 4 h per band per epoch, S+C+X+Ku, 12 epochs",
+ "cases": {
+  "V2 session change only": {
+   "n": 24,
+   "n_failed": 0,
+   "bias_deg": 0.02131590555722085,
+   "bias_err_deg": 0.01858407391175759,
+   "scatter_deg": 0.09104299685194933,
+   "median_err_deg": 0.06915943604851457,
+   "rms_pull": 1.3227356260391607,
+   "cov68": 0.6666666666666666,
+   "cov95": 0.875,
+   "frac_cx_selected": 0.02517361111111111
+  },
+  "V3 complexity only": {
+   "n": 24,
+   "n_failed": 0,
+   "bias_deg": 0.007134412833892684,
+   "bias_err_deg": 0.011280732196933308,
+   "scatter_deg": 0.05526407561494416,
+   "median_err_deg": 0.06423501774129718,
+   "rms_pull": 0.8733771399451831,
+   "cov68": 0.875,
+   "cov95": 0.9583333333333334,
+   "frac_cx_selected": 0.8420138888888888
+  },
+  "R0 session and complexity together": {
+   "n": 24,
+   "n_failed": 0,
+   "bias_deg": 0.03476786819810454,
+   "bias_err_deg": 0.028632892694611323,
+   "scatter_deg": 0.14027195392332364,
+   "median_err_deg": 0.064507980372479,
+   "rms_pull": 2.1872857998001094,
+   "cov68": 0.3333333333333333,
+   "cov95": 0.625,
+   "frac_cx_selected": 0.8012152777777777
+  },
+  "R1 wrong session split (5 GHz)": {
+   "n": 24,
+   "n_failed": 0,
+   "bias_deg": 0.02067904573266313,
+   "bias_err_deg": 0.06505033826734687,
+   "scatter_deg": 0.3186802727008844,
+   "median_err_deg": 0.06348928284953137,
+   "rms_pull": 4.92013433507941,
+   "cov68": 0.08333333333333333,
+   "cov95": 0.25,
+   "frac_cx_selected": 0.3984375
+  },
+  "R2 strong near-degenerate component": {
+   "n": 24,
+   "n_failed": 0,
+   "bias_deg": 0.005049739426360111,
+   "bias_err_deg": 0.012334072248827892,
+   "scatter_deg": 0.060424366920501134,
+   "median_err_deg": 0.05430259478389459,
+   "rms_pull": 1.0487024448425588,
+   "cov68": 0.7083333333333334,
+   "cov95": 0.9166666666666666,
+   "frac_cx_selected": 0.5868055555555555
+  },
+  "R3 session 30 + complexity 0.3/300": {
+   "n": 24,
+   "n_failed": 0,
+   "bias_deg": 0.06791864688013166,
+   "bias_err_deg": 0.10201404595603669,
+   "scatter_deg": 0.4997647183782472,
+   "median_err_deg": 0.05843480443799733,
+   "rms_pull": 8.408971195751924,
+   "cov68": 0.16666666666666666,
+   "cov95": 0.25,
+   "frac_cx_selected": 0.8802083333333334
+  }
+ }
+}

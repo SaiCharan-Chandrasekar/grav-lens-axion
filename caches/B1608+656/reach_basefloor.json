@@ -1,0 +1,14 @@
+{
+ "n": 120,
+ "n_epoch": 16,
+ "drift_deg_per_day": 0.05,
+ "drift_corr_days": 120.0,
+ "rms_paired_difference_deg": 0.016696215563389,
+ "rms_err_deg": 0.001077736080361578,
+ "scatter_on_deg": 0.033543773371018666,
+ "scatter_off_deg": 0.0297238747095033,
+ "mean_on_deg": 0.20595311146533182,
+ "mean_off_deg": 0.20688137807158563,
+ "sigma_base_deg": 0.016696215563389,
+ "previous_value_deg": 0.005
+}

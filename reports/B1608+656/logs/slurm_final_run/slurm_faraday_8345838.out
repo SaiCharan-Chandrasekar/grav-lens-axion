@@ -1,0 +1,261 @@
+[hpc_env] python: <package>/.venv/bin/python3 (3.13.18 numpy 2.4.6 astropy 7.2.1)
+[hpc_run] Wed Nov 25 11:46:20 CST 2026 on n155.cluster: cd B1608+656 && python3 run_faraday_forecast.py --stage v21 --n 40 --procs 32
+[1/240] R2 strong near-degenerate co seed 760000 S: +0.333 +- 0.059/0.049 chi2r 1.05  U: +0.353 +- 0.064/0.058 chi2r 1.06  101 s; left ~1 min
+[2/240] R3 session 30 + complexity 0 seed 760000 S: +1.410 +- 0.057/0.699 chi2r 79.11  U: +2.160 +- 0.076/1.252 chi2r 149.93  85 s; left ~0 min
+[3/240] V2 session change only       seed 760003 S: +0.151 +- 0.071/0.058 chi2r 1.11  U: +0.162 +- 0.071/0.054 chi2r 1.11  133 s; left ~0 min
+[4/240] R2 strong near-degenerate co seed 760003 S: +0.205 +- 0.062/0.065 chi2r 1.08  U: +0.204 +- 0.067/0.059 chi2r 1.08  101 s; left ~0 min
+[5/240] R2 strong near-degenerate co seed 760002 S: +0.141 +- 0.057/0.052 chi2r 1.02  U: +0.139 +- 0.063/0.045 chi2r 1.02  90 s; left ~0 min
+[6/240] V3 complexity only           seed 760002 S: +0.174 +- 0.064/0.056 chi2r 1.05  U: +0.149 +- 0.078/0.061 chi2r 1.05  87 s; left ~0 min
+[7/240] V2 session change only       seed 760005 S: +0.134 +- 0.069/0.065 chi2r 1.03  U: +0.110 +- 0.070/0.052 chi2r 1.03  144 s; left ~0 min
+[8/240] R1 wrong session split (5 GH seed 760004 S: +0.198 +- 0.078/0.065 chi2r 1.09  U: +0.223 +- 0.081/0.063 chi2r 1.09  118 s; left ~0 min
+[9/240] V2 session change only       seed 760000 S: +0.467 +- 0.069/0.065 chi2r 1.06  U: +0.454 +- 0.073/0.069 chi2r 1.07  101 s; left ~0 min
+[10/240] R1 wrong session split (5 GH seed 760000 S: +0.335 +- 0.078/0.077 chi2r 1.07  U: +0.365 +- 0.081/0.069 chi2r 1.07  134 s; left ~0 min
+[11/240] R0 session and complexity to seed 760005 S: +0.219 +- 0.071/0.085 chi2r 1.28  U: +0.296 +- 0.083/0.054 chi2r 1.00  61 s; left ~0 min
+[12/240] V3 complexity only           seed 760001 S: +0.222 +- 0.069/0.077 chi2r 1.07  U: +0.214 +- 0.082/0.084 chi2r 1.08  94 s; left ~0 min
+[13/240] V3 complexity only           seed 760000 S: +0.397 +- 0.061/0.052 chi2r 1.03  U: +0.455 +- 0.077/0.079 chi2r 1.04  71 s; left ~0 min
+[14/240] R2 strong near-degenerate co seed 760001 S: +0.156 +- 0.053/0.045 chi2r 1.10  U: +0.164 +- 0.056/0.046 chi2r 1.12  85 s; left ~0 min
+[15/240] R0 session and complexity to seed 760006 S: +0.145 +- 0.060/0.114 chi2r 1.35  U: +0.305 +- 0.080/0.058 chi2r 1.04  62 s; left ~0 min
+[16/240] V2 session change only       seed 760002 S: +0.169 +- 0.071/0.056 chi2r 1.06  U: +0.169 +- 0.071/0.056 chi2r 1.06  138 s; left ~0 min
+[17/240] R0 session and complexity to seed 760000 S: +0.309 +- 0.061/0.158 chi2r 1.47  U: +0.268 +- 0.077/0.067 chi2r 1.04  69 s; left ~0 min
+[18/240] V2 session change only       seed 760001 S: +0.207 +- 0.070/0.064 chi2r 1.11  U: +0.177 +- 0.071/0.059 chi2r 1.10  120 s; left ~0 min
+[19/240] R0 session and complexity to seed 760001 S: +0.451 +- 0.069/0.091 chi2r 1.28  U: +0.296 +- 0.081/0.070 chi2r 1.07  70 s; left ~0 min
+[20/240] R3 session 30 + complexity 0 seed 760006 S: -0.697 +- 0.062/0.381 chi2r 16.80  U: +0.766 +- 0.077/0.983 chi2r 15.32  84 s; left ~0 min
+[21/240] R0 session and complexity to seed 760003 S: +0.300 +- 0.064/0.087 chi2r 1.41  U: +0.249 +- 0.081/0.064 chi2r 1.09  72 s; left ~0 min
+[22/240] R1 wrong session split (5 GH seed 760001 S: +0.243 +- 0.079/0.076 chi2r 1.11  U: +0.221 +- 0.081/0.074 chi2r 1.10  118 s; left ~0 min
+[23/240] R3 session 30 + complexity 0 seed 760001 S: +0.710 +- 0.059/0.256 chi2r 3.57  U: +0.198 +- 0.077/0.065 chi2r 1.08  48 s; left ~0 min
+[24/240] R3 session 30 + complexity 0 seed 760007 S: -0.464 +- 0.058/0.413 chi2r 13.97  U: +0.336 +- 0.074/0.096 chi2r 3.88  75 s; left ~0 min
+[25/240] V3 complexity only           seed 760003 S: +0.194 +- 0.063/0.072 chi2r 1.08  U: +0.221 +- 0.078/0.062 chi2r 1.09  85 s; left ~0 min
+[26/240] R3 session 30 + complexity 0 seed 760003 S: +0.244 +- 0.058/0.324 chi2r 8.22  U: +0.174 +- 0.077/0.141 chi2r 2.89  94 s; left ~0 min
+[27/240] R3 session 30 + complexity 0 seed 760002 S: +0.078 +- 0.056/0.287 chi2r 6.43  U: +0.121 +- 0.072/0.091 chi2r 2.99  75 s; left ~0 min
+[28/240] V3 complexity only           seed 760004 S: +0.156 +- 0.063/0.052 chi2r 1.06  U: +0.206 +- 0.077/0.068 chi2r 1.07  54 s; left ~0 min
+[29/240] R0 session and complexity to seed 760004 S: +0.358 +- 0.064/0.116 chi2r 1.39  U: +0.206 +- 0.082/0.070 chi2r 1.05  66 s; left ~0 min
+[30/240] V2 session change only       seed 760008 S: +0.220 +- 0.069/0.059 chi2r 1.03  U: +0.197 +- 0.070/0.060 chi2r 1.03  150 s; left ~0 min
+[31/240] R1 wrong session split (5 GH seed 760008 S: +0.205 +- 0.081/0.076 chi2r 1.03  U: +0.184 +- 0.081/0.068 chi2r 1.01  126 s; left ~0 min
+[32/240] V2 session change only       seed 760004 S: +0.283 +- 0.070/0.071 chi2r 1.09  U: +0.276 +- 0.071/0.072 chi2r 1.08  118 s; left ~0 min
+[33/240] R2 strong near-degenerate co seed 760008 S: +0.228 +- 0.052/0.052 chi2r 1.04  U: +0.194 +- 0.058/0.050 chi2r 1.04  75 s; left ~0 min
+[34/240] R2 strong near-degenerate co seed 760004 S: +0.201 +- 0.054/0.046 chi2r 1.07  U: +0.228 +- 0.057/0.049 chi2r 1.08  109 s; left ~0 min
+[35/240] V2 session change only       seed 760009 S: +0.248 +- 0.068/0.049 chi2r 1.02  U: +0.241 +- 0.068/0.049 chi2r 1.02  128 s; left ~0 min
+[36/240] R1 wrong session split (5 GH seed 760005 S: +0.156 +- 0.080/0.086 chi2r 1.04  U: +0.156 +- 0.080/0.086 chi2r 1.04  119 s; left ~0 min
+[37/240] R3 session 30 + complexity 0 seed 760004 S: +0.231 +- 0.058/0.252 chi2r 4.57  U: +0.186 +- 0.077/0.073 chi2r 1.30  64 s; left ~0 min
+[38/240] V2 session change only       seed 760006 S: +0.181 +- 0.069/0.048 chi2r 1.05  U: +0.190 +- 0.070/0.051 chi2r 1.05  127 s; left ~0 min
+[39/240] R2 strong near-degenerate co seed 760005 S: +0.152 +- 0.060/0.053 chi2r 1.01  U: +0.162 +- 0.063/0.050 chi2r 1.01  105 s; left ~0 min
+[40/240] V3 complexity only           seed 760005 S: +0.120 +- 0.063/0.044 chi2r 1.02  U: +0.101 +- 0.077/0.048 chi2r 1.01  60 s; left ~0 min
+[41/240] R3 session 30 + complexity 0 seed 760005 S: +0.344 +- 0.062/0.257 chi2r 5.94  U: +0.275 +- 0.078/0.073 chi2r 1.20  58 s; left ~0 min
+[42/240] V3 complexity only           seed 760006 S: +0.218 +- 0.069/0.066 chi2r 1.05  U: +0.183 +- 0.082/0.076 chi2r 1.04  99 s; left ~0 min
+[43/240] R2 strong near-degenerate co seed 760006 S: +0.206 +- 0.054/0.040 chi2r 1.04  U: +0.176 +- 0.058/0.047 chi2r 1.06  93 s; left ~0 min
+[44/240] R1 wrong session split (5 GH seed 760006 S: +0.169 +- 0.081/0.087 chi2r 1.05  U: +0.174 +- 0.081/0.088 chi2r 1.05  98 s; left ~0 min
+[45/240] V3 complexity only           seed 760007 S: +0.249 +- 0.066/0.052 chi2r 1.04  U: +0.200 +- 0.080/0.063 chi2r 1.04  83 s; left ~0 min
+[46/240] V2 session change only       seed 760007 S: +0.136 +- 0.070/0.053 chi2r 1.06  U: +0.136 +- 0.070/0.053 chi2r 1.06  116 s; left ~0 min
+[47/240] R0 session and complexity to seed 760007 S: +0.247 +- 0.065/0.126 chi2r 1.43  U: +0.301 +- 0.079/0.074 chi2r 1.63  79 s; left ~0 min
+[48/240] R1 wrong session split (5 GH seed 760007 S: +0.182 +- 0.080/0.075 chi2r 1.05  U: +0.176 +- 0.080/0.076 chi2r 1.05  126 s; left ~0 min
+[49/240] V3 complexity only           seed 760008 S: +0.202 +- 0.064/0.076 chi2r 1.02  U: +0.197 +- 0.078/0.074 chi2r 1.01  74 s; left ~0 min
+[50/240] R2 strong near-degenerate co seed 760007 S: +0.161 +- 0.058/0.037 chi2r 1.03  U: +0.196 +- 0.063/0.042 chi2r 1.03  109 s; left ~0 min
+[51/240] R0 session and complexity to seed 760008 S: +0.388 +- 0.063/0.116 chi2r 1.27  U: +0.190 +- 0.077/0.067 chi2r 1.00  105 s; left ~0 min
+[52/240] R3 session 30 + complexity 0 seed 760008 S: +0.710 +- 0.057/0.287 chi2r 7.15  U: +0.136 +- 0.076/0.060 chi2r 0.98  79 s; left ~0 min
+[53/240] V3 complexity only           seed 760009 S: +0.214 +- 0.065/0.046 chi2r 0.99  U: +0.218 +- 0.077/0.075 chi2r 1.01  108 s; left ~0 min
+[54/240] R0 session and complexity to seed 760009 S: +0.242 +- 0.062/0.068 chi2r 1.26  U: +0.256 +- 0.077/0.048 chi2r 1.01  78 s; left ~0 min
+[55/240] R1 wrong session split (5 GH seed 760009 S: +0.203 +- 0.079/0.057 chi2r 1.02  U: +0.194 +- 0.079/0.057 chi2r 1.02  135 s; left ~0 min
+[56/240] R2 strong near-degenerate co seed 760009 S: +0.211 +- 0.053/0.032 chi2r 0.99  U: +0.216 +- 0.058/0.034 chi2r 1.00  117 s; left ~0 min
+[57/240] R3 session 30 + complexity 0 seed 760009 S: +0.369 +- 0.063/0.340 chi2r 7.19  U: +0.597 +- 0.078/0.319 chi2r 3.03  95 s; left ~0 min
+[58/240] R0 session and complexity to seed 760010 S: +0.467 +- 0.067/0.120 chi2r 1.47  U: +0.383 +- 0.081/0.070 chi2r 1.11  85 s; left ~0 min
+[59/240] V3 complexity only           seed 760010 S: +0.216 +- 0.062/0.053 chi2r 1.05  U: +0.241 +- 0.074/0.050 chi2r 1.05  80 s; left ~0 min
+[60/240] R1 wrong session split (5 GH seed 760010 S: +0.416 +- 0.080/0.068 chi2r 1.08  U: +0.417 +- 0.080/0.068 chi2r 1.08  115 s; left ~0 min
+[61/240] R2 strong near-degenerate co seed 760010 S: +0.254 +- 0.050/0.047 chi2r 1.05  U: +0.246 +- 0.052/0.047 chi2r 1.06  78 s; left ~0 min
+[62/240] R3 session 30 + complexity 0 seed 760010 S: +0.374 +- 0.057/0.311 chi2r 29.41  U: +0.367 +- 0.076/0.070 chi2r 6.34  1405 s; left ~0 min
+[63/240] V3 complexity only           seed 760011 S: +0.262 +- 0.061/0.051 chi2r 1.07  U: +0.214 +- 0.077/0.068 chi2r 1.08  83 s; left ~0 min
+[64/240] V2 session change only       seed 760011 S: +0.152 +- 0.072/0.058 chi2r 1.10  U: +0.152 +- 0.072/0.060 chi2r 1.10  133 s; left ~0 min
+[65/240] R1 wrong session split (5 GH seed 760002 S: +0.085 +- 0.081/0.051 chi2r 1.07  U: +0.084 +- 0.081/0.051 chi2r 1.07  128 s; left ~0 min
+[66/240] R0 session and complexity to seed 760002 S: +0.094 +- 0.060/0.115 chi2r 1.30  U: +0.056 +- 0.074/0.065 chi2r 1.05  72 s; left ~0 min
+[67/240] R1 wrong session split (5 GH seed 760011 S: +0.206 +- 0.081/0.061 chi2r 1.09  U: +0.202 +- 0.081/0.061 chi2r 1.09  122 s; left ~0 min
+[68/240] R0 session and complexity to seed 760011 S: +0.207 +- 0.065/0.120 chi2r 1.39  U: +0.235 +- 0.079/0.052 chi2r 1.09  83 s; left ~0 min
+[69/240] R2 strong near-degenerate co seed 760011 S: +0.218 +- 0.060/0.054 chi2r 1.08  U: +0.212 +- 0.067/0.058 chi2r 1.08  102 s; left ~0 min
+[70/240] R3 session 30 + complexity 0 seed 760011 S: +0.282 +- 0.058/0.339 chi2r 14.08  U: +0.258 +- 0.077/0.056 chi2r 2.53  105 s; left ~0 min
+[71/240] V2 session change only       seed 760010 S: +0.310 +- 0.068/0.057 chi2r 1.08  U: +0.312 +- 0.068/0.057 chi2r 1.08  120 s; left ~0 min
+[72/240] R1 wrong session split (5 GH seed 760003 S: +0.219 +- 0.081/0.066 chi2r 1.12  U: +0.215 +- 0.081/0.067 chi2r 1.12  160 s; left ~0 min
+[73/240] R3 session 30 + complexity 0 seed 760015 S: +0.593 +- 0.056/0.257 chi2r 4.82  U: +1.318 +- 0.075/1.013 chi2r 20.86  107 s; left ~4 min
+[74/240] R0 session and complexity to seed 760015 S: +0.396 +- 0.064/0.108 chi2r 1.48  U: +0.302 +- 0.078/0.065 chi2r 1.08  130 s; left ~5 min
+[75/240] V3 complexity only           seed 760012 S: +0.182 +- 0.064/0.058 chi2r 1.04  U: +0.201 +- 0.079/0.078 chi2r 1.05  139 s; left ~5 min
+[76/240] R3 session 30 + complexity 0 seed 760016 S: +0.566 +- 0.058/0.422 chi2r 16.92  U: +0.869 +- 0.078/0.482 chi2r 13.48  140 s; left ~5 min
+[77/240] R3 session 30 + complexity 0 seed 760012 S: -0.425 +- 0.060/0.255 chi2r 5.50  U: +0.105 +- 0.077/0.059 chi2r 1.21  142 s; left ~5 min
+[78/240] V3 complexity only           seed 760015 S: +0.217 +- 0.062/0.053 chi2r 1.08  U: +0.250 +- 0.077/0.057 chi2r 1.09  154 s; left ~5 min
+[79/240] R0 session and complexity to seed 760013 S: +0.168 +- 0.068/0.093 chi2r 1.38  U: +0.230 +- 0.081/0.059 chi2r 0.97  157 s; left ~5 min
+[80/240] R0 session and complexity to seed 760016 S: +0.100 +- 0.065/0.120 chi2r 1.42  U: +0.245 +- 0.079/0.088 chi2r 1.03  161 s; left ~5 min
+[81/240] V3 complexity only           seed 760016 S: +0.257 +- 0.064/0.077 chi2r 1.02  U: +0.253 +- 0.076/0.075 chi2r 1.03  167 s; left ~5 min
+[82/240] V3 complexity only           seed 760017 S: +0.149 +- 0.062/0.040 chi2r 1.02  U: +0.152 +- 0.076/0.052 chi2r 1.04  171 s; left ~5 min
+[83/240] R3 session 30 + complexity 0 seed 760014 S: -0.339 +- 0.059/0.304 chi2r 8.81  U: +0.179 +- 0.077/0.061 chi2r 1.02  175 s; left ~6 min
+[84/240] V3 complexity only           seed 760013 S: +0.259 +- 0.066/0.075 chi2r 0.96  U: +0.259 +- 0.079/0.091 chi2r 0.97  177 s; left ~5 min
+[85/240] R0 session and complexity to seed 760012 S: -0.024 +- 0.065/0.100 chi2r 1.38  U: +0.047 +- 0.079/0.066 chi2r 1.06  180 s; left ~5 min
+[86/240] R3 session 30 + complexity 0 seed 760013 S: +0.142 +- 0.060/0.237 chi2r 9.03  U: +0.277 +- 0.077/0.074 chi2r 2.79  181 s; left ~5 min
+[87/240] V3 complexity only           seed 760014 S: +0.250 +- 0.062/0.053 chi2r 1.02  U: +0.196 +- 0.073/0.059 chi2r 1.02  184 s; left ~5 min
+[88/240] R2 strong near-degenerate co seed 760014 S: +0.179 +- 0.051/0.049 chi2r 1.02  U: +0.164 +- 0.054/0.049 chi2r 1.03  198 s; left ~6 min
+[89/240] R2 strong near-degenerate co seed 760016 S: +0.287 +- 0.055/0.065 chi2r 1.04  U: +0.273 +- 0.062/0.061 chi2r 1.04  219 s; left ~6 min
+[90/240] R1 wrong session split (5 GH seed 760014 S: +0.127 +- 0.080/0.080 chi2r 1.05  U: +0.151 +- 0.080/0.073 chi2r 1.06  222 s; left ~6 min
+[91/240] R2 strong near-degenerate co seed 760015 S: +0.168 +- 0.056/0.040 chi2r 1.12  U: +0.217 +- 0.062/0.044 chi2r 1.12  225 s; left ~6 min
+[92/240] R2 strong near-degenerate co seed 760013 S: +0.243 +- 0.050/0.045 chi2r 0.98  U: +0.245 +- 0.051/0.045 chi2r 1.00  231 s; left ~6 min
+[93/240] R2 strong near-degenerate co seed 760012 S: +0.238 +- 0.055/0.054 chi2r 1.04  U: +0.263 +- 0.060/0.055 chi2r 1.05  233 s; left ~6 min
+[94/240] R0 session and complexity to seed 760014 S: +0.228 +- 0.060/0.099 chi2r 1.29  U: +0.237 +- 0.075/0.049 chi2r 1.03  234 s; left ~6 min
+[95/240] V2 session change only       seed 760017 S: +0.272 +- 0.067/0.059 chi2r 1.07  U: +0.262 +- 0.068/0.058 chi2r 1.06  241 s; left ~6 min
+[96/240] R1 wrong session split (5 GH seed 760015 S: +0.028 +- 0.080/0.077 chi2r 1.12  U: +0.065 +- 0.081/0.075 chi2r 1.12  261 s; left ~7 min
+[97/240] R1 wrong session split (5 GH seed 760013 S: +0.233 +- 0.079/0.067 chi2r 0.99  U: +0.221 +- 0.081/0.068 chi2r 0.99  264 s; left ~7 min
+[98/240] V2 session change only       seed 760013 S: +0.264 +- 0.069/0.066 chi2r 1.00  U: +0.256 +- 0.070/0.068 chi2r 0.99  270 s; left ~7 min
+[99/240] V2 session change only       seed 760015 S: +0.172 +- 0.068/0.048 chi2r 1.11  U: +0.188 +- 0.069/0.049 chi2r 1.12  279 s; left ~7 min
+[100/240] V2 session change only       seed 760014 S: +0.187 +- 0.067/0.063 chi2r 1.06  U: +0.185 +- 0.067/0.064 chi2r 1.06  281 s; left ~7 min
+[101/240] R1 wrong session split (5 GH seed 760016 S: +0.309 +- 0.080/0.069 chi2r 1.05  U: +0.307 +- 0.081/0.071 chi2r 1.05  297 s; left ~7 min
+[102/240] V2 session change only       seed 760016 S: +0.365 +- 0.069/0.070 chi2r 1.05  U: +0.335 +- 0.070/0.068 chi2r 1.05  306 s; left ~7 min
+[103/240] V3 complexity only           seed 760018 S: +0.174 +- 0.065/0.050 chi2r 1.00  U: +0.197 +- 0.078/0.051 chi2r 0.99  157 s; left ~7 min
+[104/240] R0 session and complexity to seed 760018 S: +0.180 +- 0.066/0.109 chi2r 1.34  U: +0.247 +- 0.080/0.077 chi2r 0.97  158 s; left ~7 min
+[105/240] R3 session 30 + complexity 0 seed 760017 S: -0.076 +- 0.056/0.282 chi2r 5.84  U: +0.127 +- 0.075/0.051 chi2r 6.96  176 s; left ~7 min
+[106/240] R2 strong near-degenerate co seed 760019 S: +0.278 +- 0.053/0.033 chi2r 1.07  U: +0.286 +- 0.057/0.037 chi2r 1.07  137 s; left ~7 min
+[107/240] R1 wrong session split (5 GH seed 760012 S: +0.335 +- 0.081/0.045 chi2r 1.07  U: +0.344 +- 0.081/0.044 chi2r 1.07  324 s; left ~7 min
+[108/240] R0 session and complexity to seed 760017 S: +0.054 +- 0.062/0.103 chi2r 1.40  U: +0.095 +- 0.074/0.051 chi2r 1.06  219 s; left ~7 min
+[109/240] V2 session change only       seed 760012 S: +0.228 +- 0.069/0.054 chi2r 1.08  U: +0.225 +- 0.069/0.054 chi2r 1.08  328 s; left ~7 min
+[110/240] R3 session 30 + complexity 0 seed 760019 S: +0.155 +- 0.059/0.269 chi2r 11.76  U: +0.297 +- 0.075/0.074 chi2r 1.21  135 s; left ~7 min
+[111/240] V3 complexity only           seed 760019 S: +0.278 +- 0.066/0.054 chi2r 1.05  U: +0.358 +- 0.079/0.059 chi2r 1.04  156 s; left ~6 min
+[112/240] R0 session and complexity to seed 760019 S: +0.210 +- 0.069/0.105 chi2r 1.30  U: +0.267 +- 0.081/0.079 chi2r 1.03  161 s; left ~6 min
+[113/240] R2 strong near-degenerate co seed 760017 S: +0.168 +- 0.050/0.039 chi2r 1.08  U: +0.173 +- 0.052/0.035 chi2r 1.09  202 s; left ~6 min
+[114/240] R3 session 30 + complexity 0 seed 760018 S: +0.158 +- 0.056/0.341 chi2r 13.76  U: +0.280 +- 0.075/0.079 chi2r 0.98  177 s; left ~6 min
+[115/240] V3 complexity only           seed 760020 S: +0.179 +- 0.064/0.047 chi2r 1.04  U: +0.167 +- 0.077/0.061 chi2r 1.04  145 s; left ~7 min
+[116/240] R2 strong near-degenerate co seed 760018 S: +0.353 +- 0.058/0.057 chi2r 0.99  U: +0.348 +- 0.064/0.050 chi2r 1.00  203 s; left ~7 min
+[117/240] V2 session change only       seed 760018 S: +0.238 +- 0.071/0.048 chi2r 1.02  U: +0.265 +- 0.071/0.053 chi2r 1.01  234 s; left ~7 min
+[118/240] R3 session 30 + complexity 0 seed 760020 S: +0.525 +- 0.055/0.423 chi2r 18.86  U: +1.273 +- 0.071/0.925 chi2r 22.53  146 s; left ~7 min
+[119/240] R1 wrong session split (5 GH seed 760017 S: +0.218 +- 0.079/0.059 chi2r 1.06  U: +0.209 +- 0.080/0.060 chi2r 1.06  273 s; left ~7 min
+[120/240] R1 wrong session split (5 GH seed 760019 S: +0.291 +- 0.081/0.078 chi2r 1.07  U: +0.292 +- 0.081/0.078 chi2r 1.07  225 s; left ~7 min
+[121/240] V2 session change only       seed 760019 S: +0.393 +- 0.069/0.068 chi2r 1.06  U: +0.389 +- 0.070/0.072 chi2r 1.06  242 s; left ~7 min
+[122/240] V3 complexity only           seed 760021 S: +0.171 +- 0.065/0.053 chi2r 1.05  U: +0.173 +- 0.080/0.061 chi2r 1.05  165 s; left ~7 min
+[123/240] R1 wrong session split (5 GH seed 760018 S: +0.287 +- 0.081/0.082 chi2r 1.04  U: +0.302 +- 0.081/0.081 chi2r 1.03  268 s; left ~7 min
+[124/240] R0 session and complexity to seed 760020 S: +0.133 +- 0.063/0.090 chi2r 1.28  U: +0.192 +- 0.077/0.047 chi2r 1.03  213 s; left ~7 min
+[125/240] V3 complexity only           seed 760022 S: +0.228 +- 0.062/0.051 chi2r 1.04  U: +0.159 +- 0.078/0.069 chi2r 1.04  139 s; left ~7 min
+[126/240] R3 session 30 + complexity 0 seed 760021 S: +0.436 +- 0.060/0.346 chi2r 10.98  U: +0.249 +- 0.074/0.253 chi2r 6.34  176 s; left ~7 min
+[127/240] R2 strong near-degenerate co seed 760020 S: +0.164 +- 0.054/0.041 chi2r 1.03  U: +0.150 +- 0.057/0.046 chi2r 1.04  230 s; left ~7 min
+[128/240] R0 session and complexity to seed 760022 S: +0.498 +- 0.065/0.112 chi2r 1.40  U: +0.295 +- 0.080/0.079 chi2r 1.05  158 s; left ~7 min
+[129/240] V3 complexity only           seed 760023 S: +0.217 +- 0.065/0.060 chi2r 1.07  U: +0.266 +- 0.078/0.060 chi2r 1.07  152 s; left ~7 min
+[130/240] R0 session and complexity to seed 760021 S: +0.391 +- 0.062/0.097 chi2r 1.47  U: +0.373 +- 0.080/0.060 chi2r 1.06  230 s; left ~7 min
+[131/240] R2 strong near-degenerate co seed 760021 S: +0.181 +- 0.054/0.043 chi2r 1.06  U: +0.177 +- 0.061/0.052 chi2r 1.06  225 s; left ~7 min
+[132/240] R3 session 30 + complexity 0 seed 760022 S: +1.349 +- 0.059/0.384 chi2r 20.36  U: +0.246 +- 0.079/0.066 chi2r 1.02  196 s; left ~7 min
+[133/240] R3 session 30 + complexity 0 seed 760023 S: +0.005 +- 0.063/0.717 chi2r 114.03  U: +0.417 +- 0.079/1.112 chi2r 73.14  178 s; left ~7 min
+[134/240] R0 session and complexity to seed 760024 S: +0.489 +- 0.064/0.095 chi2r 1.30  U: +0.329 +- 0.078/0.061 chi2r 1.03  158 s; left ~7 min
+[135/240] V2 session change only       seed 760021 S: +0.134 +- 0.072/0.065 chi2r 1.07  U: +0.132 +- 0.072/0.065 chi2r 1.07  289 s; left ~7 min
+[136/240] R1 wrong session split (5 GH seed 760022 S: +0.351 +- 0.081/0.088 chi2r 1.08  U: +0.354 +- 0.081/0.089 chi2r 1.08  219 s; left ~7 min
+[137/240] R2 strong near-degenerate co seed 760023 S: +0.284 +- 0.053/0.036 chi2r 1.07  U: +0.302 +- 0.060/0.032 chi2r 1.06  202 s; left ~7 min
+[138/240] V3 complexity only           seed 760024 S: +0.162 +- 0.068/0.053 chi2r 1.02  U: +0.123 +- 0.081/0.067 chi2r 1.02  191 s; left ~7 min
+[139/240] R1 wrong session split (5 GH seed 760021 S: +0.053 +- 0.082/0.074 chi2r 1.07  U: +0.053 +- 0.082/0.074 chi2r 1.07  270 s; left ~7 min
+[140/240] R2 strong near-degenerate co seed 760022 S: +0.123 +- 0.062/0.050 chi2r 1.06  U: +0.106 +- 0.067/0.056 chi2r 1.07  234 s; left ~7 min
+[141/240] V3 complexity only           seed 760025 S: +0.276 +- 0.062/0.049 chi2r 0.98  U: +0.275 +- 0.073/0.053 chi2r 0.99  168 s; left ~7 min
+[142/240] V2 session change only       seed 760023 S: +0.200 +- 0.068/0.060 chi2r 1.08  U: +0.206 +- 0.068/0.058 chi2r 1.08  252 s; left ~7 min
+[143/240] R1 wrong session split (5 GH seed 760023 S: +0.197 +- 0.079/0.078 chi2r 1.09  U: +0.196 +- 0.080/0.076 chi2r 1.09  245 s; left ~7 min
+[144/240] R3 session 30 + complexity 0 seed 760025 S: -0.235 +- 0.056/0.291 chi2r 8.06  U: +0.505 +- 0.077/0.276 chi2r 5.79  143 s; left ~6 min
+[145/240] V2 session change only       seed 760022 S: +0.220 +- 0.071/0.059 chi2r 1.07  U: +0.219 +- 0.071/0.059 chi2r 1.08  295 s; left ~6 min
+[146/240] R0 session and complexity to seed 760025 S: +0.041 +- 0.061/0.099 chi2r 1.22  U: +0.074 +- 0.075/0.060 chi2r 0.98  184 s; left ~6 min
+[147/240] R2 strong near-degenerate co seed 760024 S: +0.227 +- 0.052/0.044 chi2r 1.03  U: +0.232 +- 0.058/0.046 chi2r 1.03  231 s; left ~6 min
+[148/240] R0 session and complexity to seed 760026 S: +0.267 +- 0.061/0.112 chi2r 1.48  U: +0.227 +- 0.075/0.075 chi2r 1.08  148 s; left ~6 min
+[149/240] R1 wrong session split (5 GH seed 760024 S: +0.222 +- 0.081/0.072 chi2r 1.05  U: +0.227 +- 0.081/0.072 chi2r 1.05  257 s; left ~6 min
+[150/240] V2 session change only       seed 760024 S: +0.157 +- 0.071/0.067 chi2r 1.05  U: +0.173 +- 0.071/0.066 chi2r 1.05  286 s; left ~6 min
+[151/240] R3 session 30 + complexity 0 seed 760026 S: +0.161 +- 0.058/0.385 chi2r 5.89  U: +0.210 +- 0.072/0.084 chi2r 2.88  160 s; left ~6 min
+[152/240] V3 complexity only           seed 760026 S: +0.072 +- 0.064/0.067 chi2r 1.05  U: +0.107 +- 0.078/0.068 chi2r 1.05  197 s; left ~6 min
+[153/240] V3 complexity only           seed 760027 S: +0.155 +- 0.068/0.045 chi2r 1.04  U: +0.141 +- 0.081/0.060 chi2r 1.04  148 s; left ~6 min
+[154/240] R2 strong near-degenerate co seed 760025 S: +0.200 +- 0.052/0.039 chi2r 0.99  U: +0.223 +- 0.057/0.041 chi2r 1.00  239 s; left ~6 min
+[155/240] R1 wrong session split (5 GH seed 760025 S: +0.159 +- 0.081/0.070 chi2r 1.01  U: +0.181 +- 0.081/0.074 chi2r 1.00  242 s; left ~6 min
+[156/240] R2 strong near-degenerate co seed 760026 S: +0.131 +- 0.058/0.054 chi2r 1.05  U: +0.123 +- 0.062/0.055 chi2r 1.06  200 s; left ~6 min
+[157/240] V3 complexity only           seed 760028 S: +0.187 +- 0.067/0.059 chi2r 1.05  U: +0.241 +- 0.081/0.082 chi2r 1.05  156 s; left ~6 min
+[158/240] V2 session change only       seed 760025 S: +0.236 +- 0.069/0.041 chi2r 1.02  U: +0.261 +- 0.070/0.048 chi2r 1.02  296 s; left ~6 min
+[159/240] R3 session 30 + complexity 0 seed 760027 S: +0.055 +- 0.057/0.478 chi2r 17.14  U: +0.453 +- 0.076/0.423 chi2r 7.69  167 s; left ~6 min
+[160/240] R0 session and complexity to seed 760027 S: +0.336 +- 0.063/0.074 chi2r 1.23  U: +0.312 +- 0.078/0.068 chi2r 1.06  190 s; left ~6 min
+[161/240] R0 session and complexity to seed 760028 S: +0.233 +- 0.064/0.170 chi2r 1.43  U: +0.205 +- 0.080/0.062 chi2r 1.04  171 s; left ~6 min
+[162/240] R3 session 30 + complexity 0 seed 760028 S: +0.474 +- 0.060/0.408 chi2r 17.60  U: +0.304 +- 0.079/0.106 chi2r 10.55  147 s; left ~6 min
+[163/240] R1 wrong session split (5 GH seed 760026 S: +0.180 +- 0.080/0.063 chi2r 1.06  U: +0.163 +- 0.081/0.061 chi2r 1.07  255 s; left ~6 min
+[164/240] R2 strong near-degenerate co seed 760027 S: +0.210 +- 0.053/0.035 chi2r 1.03  U: +0.190 +- 0.059/0.037 chi2r 1.03  203 s; left ~6 min
+[165/240] V3 complexity only           seed 760029 S: +0.249 +- 0.065/0.066 chi2r 1.01  U: +0.327 +- 0.079/0.074 chi2r 1.01  172 s; left ~6 min
+[166/240] V2 session change only       seed 760026 S: +0.127 +- 0.069/0.053 chi2r 1.06  U: +0.130 +- 0.069/0.054 chi2r 1.07  309 s; left ~6 min
+[167/240] V2 session change only       seed 760027 S: +0.193 +- 0.070/0.060 chi2r 1.06  U: +0.221 +- 0.070/0.057 chi2r 1.06  255 s; left ~6 min
+[168/240] V3 complexity only           seed 760030 S: +0.330 +- 0.063/0.069 chi2r 0.99  U: +0.362 +- 0.076/0.073 chi2r 0.99  136 s; left ~5 min
+[169/240] R2 strong near-degenerate co seed 760028 S: +0.217 +- 0.053/0.039 chi2r 1.05  U: +0.256 +- 0.060/0.049 chi2r 1.06  202 s; left ~5 min
+[170/240] R0 session and complexity to seed 760029 S: +0.122 +- 0.063/0.113 chi2r 1.38  U: +0.250 +- 0.080/0.067 chi2r 1.02  195 s; left ~5 min
+[171/240] R3 session 30 + complexity 0 seed 760029 S: +0.002 +- 0.057/0.368 chi2r 18.41  U: +0.222 +- 0.075/0.059 chi2r 2.41  185 s; left ~5 min
+[172/240] R0 session and complexity to seed 760030 S: +0.038 +- 0.062/0.103 chi2r 1.25  U: +0.253 +- 0.076/0.054 chi2r 1.00  159 s; left ~5 min
+[173/240] R2 strong near-degenerate co seed 760029 S: +0.229 +- 0.052/0.050 chi2r 1.02  U: +0.246 +- 0.059/0.060 chi2r 1.02  222 s; left ~5 min
+[174/240] V2 session change only       seed 760028 S: +0.279 +- 0.070/0.081 chi2r 1.07  U: +0.275 +- 0.071/0.081 chi2r 1.08  296 s; left ~5 min
+[175/240] R1 wrong session split (5 GH seed 760027 S: +0.226 +- 0.081/0.058 chi2r 1.06  U: +0.230 +- 0.081/0.058 chi2r 1.07  318 s; left ~5 min
+[176/240] R2 strong near-degenerate co seed 760030 S: +0.277 +- 0.056/0.063 chi2r 1.00  U: +0.296 +- 0.061/0.064 chi2r 1.01  181 s; left ~5 min
+[177/240] R1 wrong session split (5 GH seed 760028 S: +0.219 +- 0.081/0.079 chi2r 1.06  U: +0.219 +- 0.081/0.079 chi2r 1.06  308 s; left ~5 min
+[178/240] R1 wrong session split (5 GH seed 760029 S: +0.304 +- 0.078/0.057 chi2r 1.05  U: +0.297 +- 0.081/0.058 chi2r 1.05  257 s; left ~5 min
+[179/240] R0 session and complexity to seed 760031 S: +0.219 +- 0.063/0.124 chi2r 1.42  U: +0.115 +- 0.076/0.068 chi2r 1.08  170 s; left ~5 min
+[180/240] V3 complexity only           seed 760031 S: +0.176 +- 0.063/0.043 chi2r 1.06  U: +0.206 +- 0.077/0.067 chi2r 1.07  190 s; left ~5 min
+[181/240] V3 complexity only           seed 760032 S: +0.162 +- 0.063/0.059 chi2r 1.02  U: +0.149 +- 0.076/0.072 chi2r 1.02  147 s; left ~5 min
+[182/240] V2 session change only       seed 760030 S: +0.332 +- 0.069/0.058 chi2r 1.03  U: +0.341 +- 0.070/0.055 chi2r 1.03  251 s; left ~5 min
+[183/240] R3 session 30 + complexity 0 seed 760031 S: +0.167 +- 0.062/0.339 chi2r 19.36  U: +0.137 +- 0.078/0.109 chi2r 1.31  177 s; left ~5 min
+[184/240] R0 session and complexity to seed 760032 S: +0.195 +- 0.064/0.079 chi2r 1.21  U: +0.222 +- 0.079/0.058 chi2r 1.00  169 s; left ~5 min
+[185/240] V2 session change only       seed 760029 S: +0.305 +- 0.070/0.064 chi2r 1.06  U: +0.293 +- 0.071/0.068 chi2r 1.06  316 s; left ~4 min
+[186/240] V3 complexity only           seed 760033 S: +0.250 +- 0.065/0.067 chi2r 1.05  U: +0.250 +- 0.079/0.081 chi2r 1.05  156 s; left ~4 min
+[187/240] R0 session and complexity to seed 760033 S: +0.242 +- 0.063/0.090 chi2r 1.24  U: +0.151 +- 0.079/0.056 chi2r 1.05  146 s; left ~4 min
+[188/240] R1 wrong session split (5 GH seed 760030 S: +0.298 +- 0.081/0.074 chi2r 1.02  U: +0.299 +- 0.081/0.074 chi2r 1.02  273 s; left ~4 min
+[189/240] R2 strong near-degenerate co seed 760032 S: +0.208 +- 0.051/0.045 chi2r 1.03  U: +0.224 +- 0.054/0.047 chi2r 1.04  190 s; left ~4 min
+[190/240] R2 strong near-degenerate co seed 760031 S: +0.229 +- 0.055/0.055 chi2r 1.07  U: +0.224 +- 0.060/0.055 chi2r 1.08  249 s; left ~4 min
+[191/240] R3 session 30 + complexity 0 seed 760032 S: -0.435 +- 0.057/0.315 chi2r 20.99  U: -0.453 +- 0.074/0.377 chi2r 14.58  204 s; left ~4 min
+[192/240] V2 session change only       seed 760032 S: +0.230 +- 0.070/0.073 chi2r 1.05  U: +0.217 +- 0.070/0.074 chi2r 1.05  249 s; left ~4 min
+[193/240] V2 session change only       seed 760031 S: +0.174 +- 0.070/0.070 chi2r 1.10  U: +0.176 +- 0.070/0.066 chi2r 1.09  305 s; left ~4 min
+[194/240] R0 session and complexity to seed 760023 S: +0.092 +- 0.065/0.114 chi2r 1.26  U: +0.181 +- 0.079/0.066 chi2r 1.05  665 s; left ~4 min
+[195/240] R3 session 30 + complexity 0 seed 760033 S: +0.197 +- 0.056/0.351 chi2r 15.22  U: +0.197 +- 0.076/0.049 chi2r 1.05  182 s; left ~4 min
+[196/240] R1 wrong session split (5 GH seed 760032 S: +0.312 +- 0.081/0.049 chi2r 1.04  U: +0.317 +- 0.081/0.047 chi2r 1.04  273 s; left ~4 min
+[197/240] R0 session and complexity to seed 760034 S: -0.143 +- 0.062/0.097 chi2r 1.42  U: +0.238 +- 0.076/0.062 chi2r 1.04  166 s; left ~4 min
+[198/240] R1 wrong session split (5 GH seed 760031 S: +0.109 +- 0.080/0.072 chi2r 1.09  U: +0.109 +- 0.080/0.073 chi2r 1.09  312 s; left ~4 min
+[199/240] R2 strong near-degenerate co seed 760033 S: +0.174 +- 0.056/0.069 chi2r 1.06  U: +0.153 +- 0.062/0.070 chi2r 1.06  222 s; left ~3 min
+[200/240] V3 complexity only           seed 760034 S: +0.156 +- 0.064/0.047 chi2r 1.03  U: +0.181 +- 0.079/0.061 chi2r 1.03  189 s; left ~3 min
+[201/240] R3 session 30 + complexity 0 seed 760034 S: -0.468 +- 0.056/0.378 chi2r 7.75  U: +0.410 +- 0.073/0.237 chi2r 4.54  164 s; left ~3 min
+[202/240] R2 strong near-degenerate co seed 760034 S: +0.165 +- 0.054/0.037 chi2r 1.05  U: +0.168 +- 0.060/0.043 chi2r 1.06  191 s; left ~3 min
+[203/240] R1 wrong session split (5 GH seed 760033 S: +0.124 +- 0.081/0.090 chi2r 1.08  U: +0.124 +- 0.081/0.090 chi2r 1.08  278 s; left ~3 min
+[204/240] R0 session and complexity to seed 760035 S: +0.100 +- 0.063/0.109 chi2r 1.32  U: +0.171 +- 0.078/0.056 chi2r 1.07  197 s; left ~3 min
+[205/240] R3 session 30 + complexity 0 seed 760035 S: +0.110 +- 0.060/0.263 chi2r 4.12  U: +1.482 +- 0.076/1.450 chi2r 75.19  175 s; left ~3 min
+[206/240] V2 session change only       seed 760033 S: +0.179 +- 0.071/0.091 chi2r 1.09  U: +0.181 +- 0.071/0.091 chi2r 1.09  310 s; left ~3 min
+[207/240] V3 complexity only           seed 760035 S: +0.229 +- 0.062/0.045 chi2r 1.06  U: +0.201 +- 0.077/0.062 chi2r 1.07  203 s; left ~3 min
+[208/240] R0 session and complexity to seed 760036 S: +0.023 +- 0.063/0.111 chi2r 1.29  U: +0.176 +- 0.077/0.059 chi2r 1.08  155 s; left ~3 min
+[209/240] R1 wrong session split (5 GH seed 760034 S: +0.195 +- 0.080/0.063 chi2r 1.06  U: +0.201 +- 0.080/0.064 chi2r 1.06  232 s; left ~3 min
+[210/240] V3 complexity only           seed 760036 S: +0.158 +- 0.065/0.058 chi2r 1.06  U: +0.136 +- 0.079/0.055 chi2r 1.06  162 s; left ~3 min
+[211/240] R3 session 30 + complexity 0 seed 760036 S: -0.203 +- 0.058/0.328 chi2r 4.53  U: +0.150 +- 0.075/0.076 chi2r 2.60  132 s; left ~2 min
+[212/240] V3 complexity only           seed 760037 S: +0.203 +- 0.064/0.052 chi2r 1.03  U: +0.234 +- 0.078/0.050 chi2r 1.04  146 s; left ~2 min
+[213/240] R1 wrong session split (5 GH seed 760035 S: +0.197 +- 0.080/0.087 chi2r 1.07  U: +0.196 +- 0.080/0.087 chi2r 1.07  246 s; left ~2 min
+[214/240] V2 session change only       seed 760035 S: +0.196 +- 0.069/0.067 chi2r 1.08  U: +0.196 +- 0.069/0.067 chi2r 1.08  260 s; left ~2 min
+[215/240] R0 session and complexity to seed 760037 S: +0.363 +- 0.062/0.081 chi2r 1.27  U: +0.279 +- 0.078/0.049 chi2r 1.04  166 s; left ~2 min
+[216/240] R2 strong near-degenerate co seed 760035 S: +0.221 +- 0.056/0.035 chi2r 1.07  U: +0.210 +- 0.058/0.035 chi2r 1.07  257 s; left ~2 min
+[217/240] V2 session change only       seed 760036 S: +0.108 +- 0.070/0.058 chi2r 1.08  U: +0.092 +- 0.070/0.054 chi2r 1.07  250 s; left ~2 min
+[218/240] V3 complexity only           seed 760038 S: +0.004 +- 0.063/0.051 chi2r 1.05  U: +0.012 +- 0.078/0.062 chi2r 1.05  158 s; left ~2 min
+[219/240] V2 session change only       seed 760034 S: +0.212 +- 0.069/0.111 chi2r 2.33  U: +0.218 +- 0.070/0.049 chi2r 1.06  345 s; left ~2 min
+[220/240] R3 session 30 + complexity 0 seed 760038 S: -0.044 +- 0.056/0.328 chi2r 18.99  U: +0.213 +- 0.077/0.085 chi2r 1.47  135 s; left ~2 min
+[221/240] R3 session 30 + complexity 0 seed 760037 S: +0.390 +- 0.059/0.225 chi2r 11.85  U: +0.251 +- 0.076/0.148 chi2r 7.16  179 s; left ~2 min
+[222/240] R0 session and complexity to seed 760038 S: +0.045 +- 0.063/0.102 chi2r 1.51  U: +0.159 +- 0.077/0.065 chi2r 1.05  169 s; left ~2 min
+[223/240] R2 strong near-degenerate co seed 760036 S: +0.192 +- 0.062/0.057 chi2r 1.07  U: +0.158 +- 0.066/0.055 chi2r 1.07  245 s; left ~2 min
+[224/240] R2 strong near-degenerate co seed 760037 S: +0.178 +- 0.055/0.055 chi2r 1.02  U: +0.199 +- 0.062/0.040 chi2r 1.01  201 s; left ~1 min
+[225/240] V2 session change only       seed 760037 S: +0.257 +- 0.069/0.048 chi2r 1.04  U: +0.253 +- 0.070/0.048 chi2r 1.04  244 s; left ~1 min
+[226/240] R1 wrong session split (5 GH seed 760036 S: +0.031 +- 0.081/0.066 chi2r 1.08  U: +0.033 +- 0.081/0.066 chi2r 1.07  280 s; left ~1 min
+[227/240] R0 session and complexity to seed 760039 S: +0.258 +- 0.060/0.096 chi2r 1.28  U: +0.289 +- 0.075/0.082 chi2r 0.99  151 s; left ~1 min
+[228/240] R2 strong near-degenerate co seed 760038 S: +0.042 +- 0.060/0.060 chi2r 1.05  U: +0.086 +- 0.065/0.061 chi2r 1.04  202 s; left ~1 min
+[229/240] R1 wrong session split (5 GH seed 760037 S: +0.261 +- 0.081/0.077 chi2r 1.05  U: +0.260 +- 0.081/0.076 chi2r 1.05  231 s; left ~1 min
+[230/240] R3 session 30 + complexity 0 seed 760039 S: -0.004 +- 0.059/0.339 chi2r 7.43  U: +0.162 +- 0.077/0.202 chi2r 3.76  156 s; left ~1 min
+[231/240] V3 complexity only           seed 760039 S: +0.263 +- 0.067/0.064 chi2r 1.00  U: +0.279 +- 0.080/0.066 chi2r 1.01  183 s; left ~1 min
+[232/240] R1 wrong session split (5 GH seed 760038 S: +0.176 +- 0.080/0.072 chi2r 1.08  U: +0.176 +- 0.080/0.072 chi2r 1.08  233 s; left ~1 min
+[233/240] V2 session change only       seed 760038 S: +0.135 +- 0.070/0.058 chi2r 1.08  U: +0.146 +- 0.070/0.064 chi2r 1.07  260 s; left ~1 min
+[234/240] R2 strong near-degenerate co seed 760039 S: +0.300 +- 0.056/0.046 chi2r 1.03  U: +0.307 +- 0.057/0.045 chi2r 1.05  221 s; left ~1 min
+[235/240] V2 session change only       seed 760039 S: +0.283 +- 0.067/0.061 chi2r 1.03  U: +0.279 +- 0.068/0.056 chi2r 1.04  241 s; left ~0 min
+[236/240] R1 wrong session split (5 GH seed 760039 S: +0.216 +- 0.078/0.061 chi2r 1.03  U: +0.222 +- 0.079/0.061 chi2r 1.03  247 s; left ~0 min
+[237/240] R3 session 30 + complexity 0 seed 760030 S: -0.313 +- 0.056/0.261 chi2r 6.15  U: +0.249 +- 0.073/0.064 chi2r 0.98  807 s; left ~0 min
+[238/240] R1 wrong session split (5 GH seed 760020 S: +0.276 +- 0.080/0.057 chi2r 1.05  U: +0.276 +- 0.080/0.055 chi2r 1.05  1362 s; left ~0 min
+[239/240] V2 session change only       seed 760020 S: +0.151 +- 0.068/0.063 chi2r 1.05  U: +0.154 +- 0.068/0.064 chi2r 1.05  1702 s; left ~0 min
+[240/240] R3 session 30 + complexity 0 seed 760024 S: +0.837 +- 0.058/0.273 chi2r 4.15  U: +0.290 +- 0.079/0.060 chi2r 1.19  1727 s; left ~0 min
+V2 session change only
+   S: n 40 bias +0.0130+-0.0124 scatter 0.0785 err GN 0.0693 CR 0.0598 | pull GN 1.13 CR 1.25 | cov68 GN 0.65 CR 0.57 | chi2r 1.06 acc 0.97
+   U: n 40 bias +0.0120+-0.0120 scatter 0.0762 err GN 0.0701 CR 0.0585 | pull GN 1.08 CR 1.23 | cov68 GN 0.70 CR 0.65 | chi2r 1.06 acc 1.00
+V3 complexity only
+   S: n 40 bias -0.0037+-0.0105 scatter 0.0665 err GN 0.0642 CR 0.0531 | pull GN 1.04 CR 1.23 | cov68 GN 0.82 CR 0.70 | chi2r 1.04 acc 1.00
+   U: n 40 bias +0.0023+-0.0124 scatter 0.0784 err GN 0.0780 CR 0.0646 | pull GN 1.00 CR 1.18 | cov68 GN 0.80 CR 0.68 | chi2r 1.04 acc 1.00
+R0 session and complexity together
+   S: n 40 bias +0.0079+-0.0236 scatter 0.1491 err GN 0.0633 CR 0.1041 | pull GN 2.31 CR 1.45 | cov68 GN 0.35 CR 0.47 | chi2r 1.34 acc 0.70
+   U: n 40 bias +0.0209+-0.0125 scatter 0.0792 err GN 0.0785 CR 0.0643 | pull GN 1.04 CR 1.29 | cov68 GN 0.60 CR 0.57 | chi2r 1.04 acc 0.97
+R1 wrong session split (5 GHz)
+   S: n 40 bias +0.0047+-0.0137 scatter 0.0866 err GN 0.0804 CR 0.0722 | pull GN 1.07 CR 1.29 | cov68 GN 0.60 CR 0.60 | chi2r 1.06 acc 1.00
+   U: n 40 bias +0.0068+-0.0136 scatter 0.0860 err GN 0.0808 CR 0.0712 | pull GN 1.06 CR 1.31 | cov68 GN 0.60 CR 0.60 | chi2r 1.07 acc 1.00
+R2 strong near-degenerate component
+   S: n 40 bias -0.0007+-0.0094 scatter 0.0594 err GN 0.0546 CR 0.0464 | pull GN 1.02 CR 1.18 | cov68 GN 0.72 CR 0.55 | chi2r 1.04 acc 1.00
+   U: n 40 bias +0.0031+-0.0097 scatter 0.0611 err GN 0.0598 CR 0.0480 | pull GN 0.98 CR 1.23 | cov68 GN 0.70 CR 0.68 | chi2r 1.05 acc 0.97
+R3 session 30 + complexity 0.3/300
+   S: n 40 bias -0.0248+-0.0718 scatter 0.4544 err GN 0.0582 CR 0.3279 | pull GN 7.72 CR 1.28 | cov68 GN 0.17 CR 0.60 | chi2r 10.00 acc 0.00
+   U: n 40 bias +0.1907+-0.0717 scatter 0.4537 err GN 0.0762 CR 0.0882 | pull GN 6.47 CR 0.99 | cov68 GN 0.50 CR 0.65 | chi2r 2.94 acc 0.17
+GoF: {'S': {'n_cal': 80, 'mean': 1.0643140936939939, 'sd': 0.14650657727780514, 'threshold': 1.4050883924421687}, 'U': {'n_cal': 80, 'mean': 1.050096426883616, 'sd': 0.029635362634065323, 'threshold': 1.1190282803704519}}

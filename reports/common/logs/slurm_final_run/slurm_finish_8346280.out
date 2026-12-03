@@ -1,0 +1,84 @@
+[hpc_env] python: <package>/.venv/bin/python3 (3.13.18 numpy 2.4.6 astropy 7.2.1)
+[hpc_run] Wed Nov 25 20:48:11 CST 2026 on n006.cluster: while squeue -h -j 8346279 2>/dev/null | grep -q .; do sleep 60; done; python3 run_population.py --designs N100_t16 N400_t4 N1600_t1 N1500_t16 --summary && (cd B1608+656 && python3 run_faraday_forecast.py --stage summary21) && python3 make_figures_unified.py && (cd supplemental/build && python3 fill_supplemental_v2.py)
+[N100_t16] N=100 t=16 h: frozen threshold 7.71 (set by moderate)
+        clean        21 /  135.00 expected (n=100000); FAP 2.10e-04 68% [1.65e-04, 2.67e-04] 95% [1.30e-04, 3.21e-04]
+        moderate    117 /  135.00 expected (n=100000); FAP 1.17e-03 68% [1.06e-03, 1.29e-03] 95% [9.68e-04, 1.40e-03]
+        shared       54 /  135.00 expected (n=100000); FAP 5.40e-04 68% [4.67e-04, 6.24e-04] 95% [4.06e-04, 7.05e-04]
+        xi50 clean: 0.6: -, 0.86: -, 1.22: 2.9e+04 [2.85e+04, 2.95e+04], 1.75: 1.77e+04 [1.74e+04, 1.8e+04], 2.49: 1.29e+04 [1.26e+04, 1.31e+04], 3.56: 1.08e+04 [1.06e+04, 1.11e+04], 5.08: 1.05e+04 [1.02e+04, 1.07e+04], 7.24: 9.05e+03 [8.86e+03, 9.24e+03], 10.4: 9.06e+03 [8.9e+03, 9.2e+03], 14.9: 8.46e+03 [8.33e+03, 8.62e+03]
+[N400_t4] N=400 t=4 h: frozen threshold 9.30 (set by moderate)
+        clean        25 /  135.00 expected (n=100000); FAP 2.50e-04 68% [2.00e-04, 3.11e-04] 95% [1.62e-04, 3.69e-04]
+        moderate    130 /  135.00 expected (n=100000); FAP 1.30e-03 68% [1.19e-03, 1.42e-03] 95% [1.09e-03, 1.54e-03]
+        shared       19 /  135.00 expected (n=100000); FAP 1.90e-04 68% [1.47e-04, 2.44e-04] 95% [1.14e-04, 2.97e-04]
+        xi50 clean: 0.6: -, 0.86: -, 1.22: -, 1.75: 1.57e+04 [1.55e+04, 1.6e+04], 2.49: 7.7e+03 [7.59e+03, 7.79e+03], 3.56: 5.14e+03 [5.05e+03, 5.23e+03], 5.08: 3.66e+03 [3.57e+03, 3.73e+03], 7.24: 2.96e+03 [2.9e+03, 3.02e+03], 10.4: 2.67e+03 [2.61e+03, 2.73e+03], 14.9: 2.57e+03 [2.52e+03, 2.62e+03]
+[N1600_t1] N=1600 t=1 h: frozen threshold 10.27 (set by moderate)
+        clean        30 /  135.00 expected (n=100000); FAP 3.00e-04 68% [2.46e-04, 3.65e-04] 95% [2.02e-04, 4.28e-04]
+        moderate    148 /  135.00 expected (n=100000); FAP 1.48e-03 68% [1.36e-03, 1.61e-03] 95% [1.25e-03, 1.74e-03]
+        shared       30 /  135.00 expected (n=100000); FAP 3.00e-04 68% [2.46e-04, 3.65e-04] 95% [2.02e-04, 4.28e-04]
+        xi50 clean: 0.6: -, 0.86: -, 1.22: -, 1.75: -, 2.49: 1.39e+04 [1.36e+04, 1.41e+04], 3.56: 4.7e+03 [4.62e+03, 4.77e+03], 5.08: 2.4e+03 [2.36e+03, 2.43e+03], 7.24: 1.5e+03 [1.47e+03, 1.53e+03], 10.4: 1.01e+03 [989, 1.03e+03], 14.9: 776 [759, 793]
+[N1500_t16] N=1500 t=16 h: frozen threshold 10.62 (set by moderate)
+        clean        42 /  135.00 expected (n=100000); FAP 4.20e-04 68% [3.55e-04, 4.95e-04] 95% [3.03e-04, 5.68e-04]
+        moderate    140 /  135.00 expected (n=100000); FAP 1.40e-03 68% [1.28e-03, 1.53e-03] 95% [1.18e-03, 1.65e-03]
+        adverse      97 /  135.00 expected (n=100000); FAP 9.70e-04 68% [8.72e-04, 1.08e-03] 95% [7.87e-04, 1.18e-03]
+        shared      292 /  135.00 expected (n=100000); FAP 2.92e-03 68% [2.75e-03, 3.10e-03] 95% [2.60e-03, 3.27e-03]
+        xi50 clean: 0.6: -, 0.86: 9.4e+03 [9.25e+03, 9.57e+03], 1.22: 3.11e+03 [3.06e+03, 3.16e+03], 1.75: 1.65e+03 [1.63e+03, 1.68e+03], 2.49: 1.1e+03 [1.08e+03, 1.12e+03], 3.56: 843 [825, 863], 5.08: 763 [749, 780], 7.24: 712 [697, 728], 10.4: 697 [681, 712], 14.9: 658 [644, 672]
+V2 session change only
+   S: n 40 bias +0.0130+-0.0124 scatter 0.0785 err GN 0.0693 CR 0.0598 | pull GN 1.13 CR 1.25 | cov68 GN 0.65 CR 0.57 | chi2r 1.06 acc 0.97
+   U: n 40 bias +0.0120+-0.0120 scatter 0.0762 err GN 0.0701 CR 0.0585 | pull GN 1.08 CR 1.23 | cov68 GN 0.70 CR 0.65 | chi2r 1.06 acc 1.00
+V3 complexity only
+   S: n 40 bias -0.0037+-0.0105 scatter 0.0665 err GN 0.0642 CR 0.0531 | pull GN 1.04 CR 1.23 | cov68 GN 0.82 CR 0.70 | chi2r 1.04 acc 1.00
+   U: n 40 bias +0.0023+-0.0124 scatter 0.0784 err GN 0.0780 CR 0.0646 | pull GN 1.00 CR 1.18 | cov68 GN 0.80 CR 0.68 | chi2r 1.04 acc 1.00
+R0 session and complexity together
+   S: n 40 bias +0.0079+-0.0236 scatter 0.1491 err GN 0.0633 CR 0.1041 | pull GN 2.31 CR 1.45 | cov68 GN 0.35 CR 0.47 | chi2r 1.34 acc 0.70
+   U: n 40 bias +0.0209+-0.0125 scatter 0.0792 err GN 0.0785 CR 0.0643 | pull GN 1.04 CR 1.29 | cov68 GN 0.60 CR 0.57 | chi2r 1.04 acc 0.97
+R1 wrong session split (5 GHz)
+   S: n 40 bias +0.0047+-0.0137 scatter 0.0866 err GN 0.0804 CR 0.0722 | pull GN 1.07 CR 1.29 | cov68 GN 0.60 CR 0.60 | chi2r 1.06 acc 1.00
+   U: n 40 bias +0.0068+-0.0136 scatter 0.0860 err GN 0.0808 CR 0.0712 | pull GN 1.06 CR 1.31 | cov68 GN 0.60 CR 0.60 | chi2r 1.07 acc 1.00
+R2 strong near-degenerate component
+   S: n 40 bias -0.0007+-0.0094 scatter 0.0594 err GN 0.0546 CR 0.0464 | pull GN 1.02 CR 1.18 | cov68 GN 0.72 CR 0.55 | chi2r 1.04 acc 1.00
+   U: n 40 bias +0.0031+-0.0097 scatter 0.0611 err GN 0.0598 CR 0.0480 | pull GN 0.98 CR 1.23 | cov68 GN 0.70 CR 0.68 | chi2r 1.05 acc 0.97
+R3 session 30 + complexity 0.3/300
+   S: n 40 bias -0.0248+-0.0718 scatter 0.4544 err GN 0.0582 CR 0.3279 | pull GN 7.72 CR 1.28 | cov68 GN 0.17 CR 0.60 | chi2r 10.00 acc 0.00
+   U: n 40 bias +0.1907+-0.0717 scatter 0.4537 err GN 0.0762 CR 0.0882 | pull GN 6.47 CR 0.99 | cov68 GN 0.50 CR 0.65 | chi2r 2.94 acc 0.17
+GoF: {'S': {'n_cal': 80, 'mean': 1.0643140936939939, 'sd': 0.14650657727780514, 'threshold': 1.4050883924421687}, 'U': {'n_cal': 80, 'mean': 1.050096426883616, 'sd': 0.029635362634065323, 'threshold': 1.1190282803704519}}
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+wrote figS_axion_background
+wrote figS_faraday
+wrote figS_micro_validation
+wrote figS_single_quad
+wrote figS_population
+unfilled placeholders: []
+no microlensing & $2.89$ & $1.46$ & $0.75$ & $0.18$ & $1.57$ & $2.21$ \\
+(a) two components, $\sigma = 1$~pc & $2.91$ & $1.48$ & $0.79$ & $0.32$ & $1.60$ & $2.22$ \\
+(a) two components, $\sigma = 0.1$~pc & $3.95$ & $3.05$ & $2.78$ & $2.68$ & $3.11$ & $3.47$ \\
+(c) tangled, $0.2$, $\sigma = 1$~pc & $3.70$ & $2.71$ & $2.40$ & $2.29$ & $2.78$ & $3.18$ \\
+(d) tangled, $0.03$, $\sigma = 1$~pc & $14.6$ & $14.4$ & $14.3$ & $14.3$ & $14.4$ & $14.5$ \\
+At $1008$~h on source the efficiency reaches $0.5$ at $\mathcal{A}_{E,50} = 1.08$, $1.18$, $4.61$, $4.04$ and $23.32$ for the five scenarios of Table~\ref{tab:reach}, and at $1.70$ and $3.35$ for the ordered region of width $1$~pc with $\tau = 0.25^{\circ}$ and $0.7^{\circ}$. For the ordered region of width $1$~pc a DFSZ string is detected with probability $0.5$ from $T\approx136$~h. Identifying the pattern as well requires $\mathcal{A}_{E} = 1.33$ at $1008$~h: the pattern isolating the faint image $D$, which carries $26\%$ of the Crofton measure, has the largest error, so detection and identification separate. The floor lies at $\mathcal{A}_{E} = 0.32$ for an ordered region of width $1$~pc and rises to $2.68$ at $0.1$~pc; for the strongly tangled field it lies above the DFSZ value at every allowed width. The reach of this system is set by what is not known about its polarized emission rather than by integration time.

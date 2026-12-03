@@ -1,0 +1,230 @@
+{
+ "B|two|base": {
+  "n": 40,
+  "mean": 2.050575389901693,
+  "sd": 0.491896000249605
+ },
+ "B|two|W=48": {
+  "n": 40,
+  "comparison": "field redrawn (vs base mean)",
+  "ratio_to_base_mean": 0.9972581589324899,
+  "z_vs_field_scatter": -0.07228941701703198
+ },
+ "B|two|margin=15": {
+  "n": 40,
+  "comparison": "field redrawn (vs base mean)",
+  "ratio_to_base_mean": 0.9610397834957174,
+  "z_vs_field_scatter": -1.0271971527910724
+ },
+ "B|two|margin=60": {
+  "n": 40,
+  "comparison": "field redrawn (vs base mean)",
+  "ratio_to_base_mean": 0.9729537874719854,
+  "z_vs_field_scatter": -0.7130810605096348
+ },
+ "B|two|pix=0.031": {
+  "n": 40,
+  "comparison": "paired (same star field)",
+  "rel_mean": 6.290971409066148e-05,
+  "rel_max_abs": 0.0003372268233241549,
+  "rel_sem": 1.5586181048599374e-05
+ },
+ "B|two|pix=0.125": {
+  "n": 40,
+  "comparison": "paired (same star field)",
+  "rel_mean": -0.0003012124459086385,
+  "rel_max_abs": 0.0011676449459665506,
+  "rel_sem": 5.636055284886318e-05
+ },
+ "B|two|rays=10": {
+  "n": 40,
+  "comparison": "paired (same star field)",
+  "rel_mean": -4.072405692095993e-06,
+  "rel_max_abs": 0.0005563714135083941,
+  "rel_sem": 3.3249696731924094e-05
+ },
+ "B|two|rays=100": {
+  "n": 40,
+  "comparison": "paired (same star field)",
+  "rel_mean": -1.2811587847053051e-05,
+  "rel_max_abs": 0.00018951716919490824,
+  "rel_sem": 1.2500634742066381e-05
+ },
+ "B|two|salpeter": {
+  "n": 40,
+  "comparison": "field redrawn (vs base mean)",
+  "ratio_to_base_mean": 1.0957935309566451,
+  "z_vs_field_scatter": 2.5256235997470107
+ },
+ "B|tangled|base": {
+  "n": 40,
+  "mean": 3.959578339336512,
+  "sd": 1.127928445037011
+ },
+ "B|tangled|W=48": {
+  "n": 40,
+  "comparison": "field redrawn (vs base mean)",
+  "ratio_to_base_mean": 1.0290040414559596,
+  "z_vs_field_scatter": 0.6439555691380097
+ },
+ "B|tangled|margin=15": {
+  "n": 40,
+  "comparison": "field redrawn (vs base mean)",
+  "ratio_to_base_mean": 0.9911335047560192,
+  "z_vs_field_scatter": -0.19685632430800015
+ },
+ "B|tangled|margin=60": {
+  "n": 40,
+  "comparison": "field redrawn (vs base mean)",
+  "ratio_to_base_mean": 0.952702484378433,
+  "z_vs_field_scatter": -1.0501122278820167
+ },
+ "B|tangled|pix=0.031": {
+  "n": 40,
+  "comparison": "paired (same star field)",
+  "rel_mean": -4.726446790351002e-05,
+  "rel_max_abs": 0.0008030097724434082,
+  "rel_sem": 6.550799259913164e-05
+ },
+ "B|tangled|pix=0.125": {
+  "n": 40,
+  "comparison": "paired (same star field)",
+  "rel_mean": -0.0026260239199173254,
+  "rel_max_abs": 0.006400653488420782,
+  "rel_sem": 0.0002742066936044559
+ },
+ "B|tangled|rays=10": {
+  "n": 40,
+  "comparison": "paired (same star field)",
+  "rel_mean": 5.183045925882534e-05,
+  "rel_max_abs": 0.0015726550170647169,
+  "rel_sem": 9.374134584276703e-05
+ },
+ "B|tangled|rays=100": {
+  "n": 40,
+  "comparison": "paired (same star field)",
+  "rel_mean": -1.3540204389675404e-05,
+  "rel_max_abs": 0.0005203878618652569,
+  "rel_sem": 3.4732704219832085e-05
+ },
+ "B|tangled|salpeter": {
+  "n": 40,
+  "comparison": "field redrawn (vs base mean)",
+  "ratio_to_base_mean": 1.0223624503222128,
+  "z_vs_field_scatter": 0.49649716734914495
+ },
+ "C|two|base": {
+  "n": 40,
+  "mean": 2.9763691873318896,
+  "sd": 0.6978747116392402
+ },
+ "C|two|W=48": {
+  "n": 40,
+  "comparison": "field redrawn (vs base mean)",
+  "ratio_to_base_mean": 1.026087117127443,
+  "z_vs_field_scatter": 0.703664145015878
+ },
+ "C|two|margin=15": {
+  "n": 40,
+  "comparison": "field redrawn (vs base mean)",
+  "ratio_to_base_mean": 1.03648204588514,
+  "z_vs_field_scatter": 0.984053067297027
+ },
+ "C|two|margin=60": {
+  "n": 40,
+  "comparison": "field redrawn (vs base mean)",
+  "ratio_to_base_mean": 1.0581406171033436,
+  "z_vs_field_scatter": 1.5682632705199127
+ },
+ "C|two|pix=0.031": {
+  "n": 40,
+  "comparison": "paired (same star field)",
+  "rel_mean": 0.00012703626894205455,
+  "rel_max_abs": 0.00036970332783670123,
+  "rel_sem": 2.105455630201766e-05
+ },
+ "C|two|pix=0.125": {
+  "n": 40,
+  "comparison": "paired (same star field)",
+  "rel_mean": -0.00040616403100213747,
+  "rel_max_abs": 0.0015353941092431933,
+  "rel_sem": 7.99344249711338e-05
+ },
+ "C|two|rays=10": {
+  "n": 40,
+  "comparison": "paired (same star field)",
+  "rel_mean": 8.27914130039964e-05,
+  "rel_max_abs": 0.0005715135677859529,
+  "rel_sem": 2.917925861909677e-05
+ },
+ "C|two|rays=100": {
+  "n": 40,
+  "comparison": "paired (same star field)",
+  "rel_mean": 9.032272705450372e-06,
+  "rel_max_abs": 0.00020320643569649022,
+  "rel_sem": 1.1115029911176186e-05
+ },
+ "C|two|salpeter": {
+  "n": 40,
+  "comparison": "field redrawn (vs base mean)",
+  "ratio_to_base_mean": 1.2188115709659728,
+  "z_vs_field_scatter": 5.902141514954129
+ },
+ "C|tangled|base": {
+  "n": 40,
+  "mean": 7.2828383081089925,
+  "sd": 1.6889188520576242
+ },
+ "C|tangled|W=48": {
+  "n": 40,
+  "comparison": "field redrawn (vs base mean)",
+  "ratio_to_base_mean": 1.0045518127593258,
+  "z_vs_field_scatter": 0.12413843588790736
+ },
+ "C|tangled|margin=15": {
+  "n": 40,
+  "comparison": "field redrawn (vs base mean)",
+  "ratio_to_base_mean": 1.059337477980564,
+  "z_vs_field_scatter": 1.6182699279421822
+ },
+ "C|tangled|margin=60": {
+  "n": 40,
+  "comparison": "field redrawn (vs base mean)",
+  "ratio_to_base_mean": 0.9727789295080045,
+  "z_vs_field_scatter": -0.7423813967627585
+ },
+ "C|tangled|pix=0.031": {
+  "n": 40,
+  "comparison": "paired (same star field)",
+  "rel_mean": 0.00011181558772474509,
+  "rel_max_abs": 0.00206519480981604,
+  "rel_sem": 0.0001028018609172616
+ },
+ "C|tangled|pix=0.125": {
+  "n": 40,
+  "comparison": "paired (same star field)",
+  "rel_mean": -0.00502966624966254,
+  "rel_max_abs": 0.014754734333628505,
+  "rel_sem": 0.00046160945854164387
+ },
+ "C|tangled|rays=10": {
+  "n": 40,
+  "comparison": "paired (same star field)",
+  "rel_mean": 6.322217367178417e-05,
+  "rel_max_abs": 0.0007941744062330836,
+  "rel_sem": 5.798205024959266e-05
+ },
+ "C|tangled|rays=100": {
+  "n": 40,
+  "comparison": "paired (same star field)",
+  "rel_mean": 2.089000425120613e-06,
+  "rel_max_abs": 0.0003415833397637513,
+  "rel_sem": 2.7473541720445055e-05
+ },
+ "C|tangled|salpeter": {
+  "n": 40,
+  "comparison": "field redrawn (vs base mean)",
+  "ratio_to_base_mean": 1.121856201076331,
+  "z_vs_field_scatter": 3.3232997499437658
+ }
+}

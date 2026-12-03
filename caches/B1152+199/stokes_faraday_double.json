@@ -1,0 +1,136 @@
+{
+ "lam2_m2": [
+  0.02224586467505303,
+  0.018298723794062253,
+  0.015315978375505144,
+  0.013007252235107989,
+  0.011183766864490567,
+  0.009718488306478545,
+  0.008523388040299236,
+  0.007535906378252528,
+  0.006710595684019912,
+  0.006013796064238772,
+  0.005420148138616934,
+  0.004910252633052722,
+  0.004469065178212228,
+  0.004084773740362707,
+  0.0037479996943976545,
+  0.0034512201332285754,
+  0.0031883440698879436,
+  0.0029543974025083197,
+  0.002745285873260276,
+  0.002557614709521837,
+  0.0023885499699259575,
+  0.0022357109274285174,
+  0.0020970857960584846,
+  0.0019709651887508004,
+  0.0018558891674016562,
+  0.0017506048022749015,
+  0.0016540319227870736,
+  0.0015652353013990478,
+  0.0014834019258123604,
+  0.0014078223228610508
+ ],
+ "cases": {
+  "A|fine|uniform, RM gradient 30 rad/m2 per sigma": {
+   "sigma_RE": 1.0,
+   "fit_theta0_rms_deg": 0.20798458341503362,
+   "lambda0_rms_deg": 7.371002745225765e-15
+  },
+  "A|fine|uniform, RM gradient 100 rad/m2 per sigma": {
+   "sigma_RE": 1.0,
+   "fit_theta0_rms_deg": 2.9808234362216655,
+   "lambda0_rms_deg": 7.371002745225765e-15
+  },
+  "A|fine|uniform, random RM 100 rad/m2, cells sigma": {
+   "sigma_RE": 1.0,
+   "fit_theta0_rms_deg": 3.5303853387303765,
+   "lambda0_rms_deg": 7.371002745225765e-15
+  },
+  "A|fine|two components, no screen": {
+   "sigma_RE": 1.0,
+   "fit_theta0_rms_deg": 1.9394530130677743,
+   "lambda0_rms_deg": 1.9394530130677738
+  },
+  "A|fine|two components, random RM 100 rad/m2, cells sigma": {
+   "sigma_RE": 1.0,
+   "fit_theta0_rms_deg": 1.8494503229009642,
+   "lambda0_rms_deg": 1.9394530130677738
+  },
+  "A|wide|uniform, RM gradient 30 rad/m2 per sigma": {
+   "sigma_RE": 4.0,
+   "fit_theta0_rms_deg": 0.11467648662567798,
+   "lambda0_rms_deg": 6.390529155283467e-15
+  },
+  "A|wide|uniform, RM gradient 100 rad/m2 per sigma": {
+   "sigma_RE": 4.0,
+   "fit_theta0_rms_deg": 1.9555566285643455,
+   "lambda0_rms_deg": 6.390529155283467e-15
+  },
+  "A|wide|uniform, random RM 100 rad/m2, cells sigma": {
+   "sigma_RE": 4.0,
+   "fit_theta0_rms_deg": 0.6170089170281741,
+   "lambda0_rms_deg": 6.390529155283467e-15
+  },
+  "A|wide|two components, no screen": {
+   "sigma_RE": 4.0,
+   "fit_theta0_rms_deg": 0.7278873023855089,
+   "lambda0_rms_deg": 0.7278873023855088
+  },
+  "A|wide|two components, random RM 100 rad/m2, cells sigma": {
+   "sigma_RE": 4.0,
+   "fit_theta0_rms_deg": 3.4521065765775307,
+   "lambda0_rms_deg": 0.7278873023855088
+  },
+  "B|fine|uniform, RM gradient 30 rad/m2 per sigma": {
+   "sigma_RE": 1.0,
+   "fit_theta0_rms_deg": 0.3547739936807801,
+   "lambda0_rms_deg": 6.969279448791875e-15
+  },
+  "B|fine|uniform, RM gradient 100 rad/m2 per sigma": {
+   "sigma_RE": 1.0,
+   "fit_theta0_rms_deg": 3.681800466093443,
+   "lambda0_rms_deg": 6.969279448791875e-15
+  },
+  "B|fine|uniform, random RM 100 rad/m2, cells sigma": {
+   "sigma_RE": 1.0,
+   "fit_theta0_rms_deg": 3.8384591058785587,
+   "lambda0_rms_deg": 6.969279448791875e-15
+  },
+  "B|fine|two components, no screen": {
+   "sigma_RE": 1.0,
+   "fit_theta0_rms_deg": 3.0474878706518327,
+   "lambda0_rms_deg": 3.0474878706518322
+  },
+  "B|fine|two components, random RM 100 rad/m2, cells sigma": {
+   "sigma_RE": 1.0,
+   "fit_theta0_rms_deg": 5.526807795156957,
+   "lambda0_rms_deg": 3.0474878706518322
+  },
+  "B|wide|uniform, RM gradient 30 rad/m2 per sigma": {
+   "sigma_RE": 4.0,
+   "fit_theta0_rms_deg": 0.15483827706643422,
+   "lambda0_rms_deg": 6.004020718344684e-15
+  },
+  "B|wide|uniform, RM gradient 100 rad/m2 per sigma": {
+   "sigma_RE": 4.0,
+   "fit_theta0_rms_deg": 2.9108445755194317,
+   "lambda0_rms_deg": 6.004020718344684e-15
+  },
+  "B|wide|uniform, random RM 100 rad/m2, cells sigma": {
+   "sigma_RE": 4.0,
+   "fit_theta0_rms_deg": 3.3545610078696333,
+   "lambda0_rms_deg": 6.004020718344684e-15
+  },
+  "B|wide|two components, no screen": {
+   "sigma_RE": 4.0,
+   "fit_theta0_rms_deg": 0.9180683562175805,
+   "lambda0_rms_deg": 0.9180683562175807
+  },
+  "B|wide|two components, random RM 100 rad/m2, cells sigma": {
+   "sigma_RE": 4.0,
+   "fit_theta0_rms_deg": 0.9786764741791725,
+   "lambda0_rms_deg": 0.9180683562175807
+  }
+ }
+}
